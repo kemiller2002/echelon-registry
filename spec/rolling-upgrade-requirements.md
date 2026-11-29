@@ -17,8 +17,8 @@ release that qualifies Ordo 1.6.0.
 REG-RU-001 to REG-RU-006 are captured from Conditor's
 `docs/requirements/rolling-upgrade-notes.md` (conditor `b61c3d9e`), where
 Conditor routed them to the Registry. The program lead directed their capture
-on 2026-10-13. This section records them only; none is implemented by this
-change. The status notes give each one's state on the date of capture.
+on 2026-10-13. This section records them. Each status note gives that
+requirement's current state; at capture none was implemented.
 
 **REG-RU-001** Each library's release workflow SHALL open a Registry
 registration pull request automatically when it publishes a stable release.
@@ -43,8 +43,13 @@ links the GitHub release page. Without `releasedAt`, Conditor derives
 registration time from Registry Git history, which a shallow clone does not
 have.
 
-Status: not implemented. Neither field exists in
-`schemas/release-manifest-v2.schema.json`, so adding them is a schema change.
+Status: implemented (WI-0044) as an additive schema change. Both fields are
+optional in `schemas/release-manifest-v2.schema.json`, so existing release
+records stay valid and unchanged. `releasedAt` is an RFC 3339 UTC timestamp;
+`migrationNotes` is an absolute `https` URL.
+`conformance/validate-release-metadata.fsx` checks the schema declaration, the
+absent, valid and invalid cases, and any record that carries either field. No
+published record carries them yet; they are added as releases are registered.
 
 **REG-RU-003** The Registry SHOULD keep one channel bump per registered
 release line (no two minor lines of one system in a single bump). It MAY

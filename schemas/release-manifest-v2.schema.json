@@ -45,6 +45,17 @@
       "type": "string",
       "pattern": "^[0-9a-f]{40}$"
     },
+    "releasedAt": {
+      "description": "REG-RU-002. Optional. The publication time of the release, an RFC 3339 UTC timestamp. Absent on records registered before the field existed; consumers then derive registration time from Registry history.",
+      "type": "string",
+      "pattern": "^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])T([01]\\d|2[0-3]):[0-5]\\d:([0-5]\\d|60)(\\.\\d+)?Z$"
+    },
+    "migrationNotes": {
+      "description": "REG-RU-002. Optional. An absolute https URL to the notes for consumers moving to this release. Absent when the release has none; consumers then link the release page.",
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://[^\\s/?#]+[^\\s]*$"
+    },
     "releaseStage": {
       "enum": [
         "stable",

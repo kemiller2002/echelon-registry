@@ -73,3 +73,14 @@ manifest that does not exist. Both are described in `spec/capability-pairing.md`
 dotnet fsi conformance/validate-capability-pairing.fsx
 dotnet fsi conformance/validate-manifest-references.fsx
 ```
+
+## Release metadata (REG-RU-002)
+
+`validate-release-metadata.fsx` checks that `releasedAt` and `migrationNotes`
+are declared as optional fields of `echelon.release/v2`, that the schema's
+patterns accept and reject the expected values (absent fields included), and
+that any release record carrying either field carries a valid value.
+
+```bash
+dotnet fsi conformance/validate-release-metadata.fsx
+```
