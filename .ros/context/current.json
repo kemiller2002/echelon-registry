@@ -3955,7 +3955,27 @@
       "updatedAt": "2026-11-29T09:05:30Z",
       "telemetryExecutionIds": [
         "EXE-20261129T090531588Z-8b5d9f08"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "47aa771295d0a42242e59a2c",
+        "recordedAt": "2026-11-29T09:09:32Z",
+        "executionId": "EXE-20261129T090531588Z-8b5d9f08",
+        "repository": "echelon-registry",
+        "branch": "claude/registry-rolling-upgrade",
+        "commit": "d3c32d0676fb66c57c5472ae03b52e951ab7a78a",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/echelon-registry"
+        },
+        "remoteBranch": "claude/registry-rolling-upgrade",
+        "remoteCommit": "d3c32d0676fb66c57c5472ae03b52e951ab7a78a",
+        "summary": "Resolver, schemas, fixture, conformance check and CI step done; echelon-current declares no policy yet",
+        "nextAction": "Complete WI-0045; owner-approved next profile version declares the portfolio defaults",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      }
     }
   ]
 }
