@@ -4,7 +4,7 @@
   "repository": "echelon-registry",
   "actor": "anthropic/claude-code",
   "startedAt": "2026-10-06T12:28:34.761Z",
-  "updatedAt": "2026-11-29T09:05:22Z",
+  "updatedAt": "2026-11-29T09:05:30Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -3945,6 +3945,17 @@
       },
       "completedAt": "2026-11-29T09:05:22Z",
       "conclusion": "releasedAt and migrationNotes added as optional fields of echelon.release/v2 (additive, no record changed); conformance/validate-release-metadata.fsx (14 self-test cases, all releases/examples records) wired into distribution-conformance; baseline checks still pass"
+    },
+    {
+      "id": "WI-0045",
+      "type": "task",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-11-29T09:05:30Z",
+      "telemetryExecutionIds": [
+        "EXE-20261129T090531588Z-8b5d9f08"
+      ]
     }
   ]
 }

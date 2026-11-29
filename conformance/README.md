@@ -84,3 +84,16 @@ that any release record carrying either field carries a valid value.
 ```bash
 dotnet fsi conformance/validate-release-metadata.fsx
 ```
+
+## Staleness policy (REG-RU-004)
+
+`validate-staleness-policy.fsx` resolves `examples/staleness-policy/` and
+requires the resolver to copy a profile's `stalenessPolicy` to the resolved
+set unchanged, to accept a partial policy and none at all, and to refuse an
+unknown field or a malformed threshold. It also checks that every
+`echelon-current` resolved set carries exactly the policy the current profile
+declares.
+
+```bash
+dotnet fsi conformance/validate-staleness-policy.fsx
+```

@@ -1,0 +1,29 @@
+{
+  "schema": "echelon.profile/v1",
+  "id": "staleness-policy-proof",
+  "version": "1.0.0",
+  "description": "REG-RU-004 conformance fixture: a profile that declares a stalenessPolicy in the shape Conditor reads. Not a channel.",
+  "supportedPlatforms": [
+    "linux-x64"
+  ],
+  "allowedReleaseStages": [
+    "stable"
+  ],
+  "components": [
+    {
+      "systemId": "praxis",
+      "role": "host-tool",
+      "required": true,
+      "version": {
+        "range": ">=3.0.0 <4.0.0"
+      }
+    }
+  ],
+  "stalenessPolicy": {
+    "warnAfterMinorsBehind": 2,
+    "warnAfterMajorsBehind": 0,
+    "warnAfterReleasesBehind": null,
+    "warnAfterPinAgeDays": 90,
+    "failBelowSupportedRange": true
+  }
+}

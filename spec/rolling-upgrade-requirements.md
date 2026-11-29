@@ -67,7 +67,23 @@ resolved sets, using the shape Conditor reads (Conditor
 `docs/drift-advisory.md`). The portfolio's default thresholds are then
 Registry data, not Conditor's built-in default.
 
-Status: not implemented. Resolved sets carry no `stalenessPolicy`.
+Status: mechanism implemented (WI-0045); no channel declares a policy yet. A
+profile may declare an optional `stalenessPolicy` (`schemas/profile.schema.json`).
+`tools/resolve-profile.fsx` validates it and copies it, in Conditor's field
+order, to the top level of each resolved set
+(`schemas/resolved-release-set.schema.json`). The five fields are
+`warnAfterMinorsBehind`, `warnAfterMajorsBehind`, `warnAfterReleasesBehind`,
+`warnAfterPinAgeDays` (each a non-negative integer, or `null` to disable) and
+`failBelowSupportedRange` (boolean). Every field is optional, because Conditor
+takes an absent field from its built-in default. A profile that declares none
+resolves to byte-identical sets, so no published set or channel pin changes.
+`conformance/validate-staleness-policy.fsx` proves this on the fixture in
+`examples/staleness-policy/` and on the `echelon-current` sets.
+
+Declaring the portfolio defaults in `echelon-current` itself changes its
+profile, and therefore its resolved sets and release-set record. That is a new
+profile version, which the owner approves like any other channel move; it is
+not part of this change.
 
 **REG-RU-005** A profile's `version.range` lower bound is Conditor's
 "minimum supported" line (CON-318). The Registry SHOULD raise those lower

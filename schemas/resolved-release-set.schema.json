@@ -80,6 +80,9 @@
         "$ref": "#/$defs/component"
       }
     },
+    "stalenessPolicy": {
+      "$ref": "#/$defs/stalenessPolicy"
+    },
     "capabilities": {
       "description": "REG-PAIR-001: the state of each capability pairing the profile declares, on this platform. Present only when the profile declares capabilityPairings. enabled: the host and paired selections both satisfy their ranges. inactive: the host selection does not enable the capability. disabled: the catalog snapshot records the capability as disabled (reason given). A set that would enable the host side without the paired side is never produced.",
       "type": "array",
@@ -184,6 +187,32 @@
     }
   },
   "$defs": {
+    "stalenessPolicy": {
+      "description": "REG-RU-004 (spec/rolling-upgrade-requirements.md): the thresholds Conditor's drift advisory (docs/drift-advisory.md) applies, as Registry data. Each field is optional; an absent field leaves Conditor's built-in default, and conditor.json overrides the Registry value per field. A null threshold disables that threshold. Every threshold is 'more than'.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "warnAfterMinorsBehind": {
+          "type": ["integer", "null"],
+          "minimum": 0
+        },
+        "warnAfterMajorsBehind": {
+          "type": ["integer", "null"],
+          "minimum": 0
+        },
+        "warnAfterReleasesBehind": {
+          "type": ["integer", "null"],
+          "minimum": 0
+        },
+        "warnAfterPinAgeDays": {
+          "type": ["integer", "null"],
+          "minimum": 0
+        },
+        "failBelowSupportedRange": {
+          "type": "boolean"
+        }
+      }
+    },
     "artifact": {
       "type": "object",
       "additionalProperties": false,

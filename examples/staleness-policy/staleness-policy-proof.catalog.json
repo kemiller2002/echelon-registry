@@ -1,0 +1,26 @@
+{
+  "schema": "echelon.catalog-snapshot/v1",
+  "systems": [
+    {
+      "id": "praxis",
+      "repository": "kemiller2002/praxis",
+      "manifest": "../registry/systems-v2.json"
+    }
+  ],
+  "releases": [
+    {
+      "systemId": "praxis",
+      "version": "3.20.0",
+      "manifest": "../releases/praxis/3.20.0.release.json",
+      "sha256": "40bbfefac8a0d0c74e02dd0a1efe18562a63ee7ed9dcb8ba0a1e200701c9bbb8"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "staleness-policy-proof",
+      "version": "1.0.0",
+      "manifest": "staleness-policy/staleness-policy-proof.profile.json",
+      "sha256": "a1ec96f3c11ba5693d6cfb05d7175d45e5d36029e425e64e3b79938a67248380"
+    }
+  ]
+}

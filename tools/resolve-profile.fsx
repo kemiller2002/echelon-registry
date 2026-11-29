@@ -630,6 +630,56 @@ let capabilityNode (pairing: CapabilityPairing, state: Result<CapabilityState, s
     node["requires"] <- side pairing.Requires
     node
 
+// REG-RU-004 (spec/rolling-upgrade-requirements.md): the profile may declare the
+// staleness thresholds that Conditor's drift advisory reads
+// (docs/drift-advisory.md). They are copied to every resolved set, in the
+// fixed field order below, and only when the profile declares them, so the
+// resolved sets of every other profile stay byte-identical. Each field is
+// optional: Conditor falls back to its default for an absent field.
+let stalenessThresholds =
+    [ "warnAfterMinorsBehind"; "warnAfterMajorsBehind"; "warnAfterReleasesBehind"; "warnAfterPinAgeDays" ]
+
+let stalenessPolicyFields = stalenessThresholds @ [ "failBelowSupportedRange" ]
+
+let stalenessPolicy =
+    tryProperty "stalenessPolicy" profile
+    |> Option.map (fun policy ->
+        if policy.ValueKind <> JsonValueKind.Object then fail "stalenessPolicy must be an object"
+
+        let declared = policy.EnumerateObject() |> Seq.toList
+
+        declared
+        |> List.iter (fun field ->
+            if not (List.contains field.Name stalenessPolicyFields) then
+                fail $"stalenessPolicy declares unknown field '{field.Name}'")
+
+        let threshold (field: JsonProperty) =
+            match field.Value.ValueKind with
+            | JsonValueKind.Null -> ()
+            | JsonValueKind.Number ->
+                match field.Value.TryGetInt32() with
+                | true, value when value >= 0 -> ()
+                | _ -> fail $"stalenessPolicy.{field.Name} must be a non-negative integer or null"
+            | _ -> fail $"stalenessPolicy.{field.Name} must be a non-negative integer or null"
+
+        declared
+        |> List.iter (fun field ->
+            if field.Name = "failBelowSupportedRange" then
+                if field.Value.ValueKind <> JsonValueKind.True && field.Value.ValueKind <> JsonValueKind.False then
+                    fail "stalenessPolicy.failBelowSupportedRange must be a boolean"
+            else
+                threshold field)
+
+        let node = JsonObject()
+
+        stalenessPolicyFields
+        |> List.iter (fun name ->
+            declared
+            |> List.tryFind (fun field -> field.Name = name)
+            |> Option.iter (fun field -> node[name] <- JsonNode.Parse(field.Value.GetRawText())))
+
+        node)
+
 let output = JsonObject()
 output["schema"] <- JsonValue.Create "echelon.resolved-release-set/v1"
 
@@ -659,6 +709,8 @@ if not capabilityPairings.IsEmpty then
     let capabilities = JsonArray()
     capabilityStates |> List.iter (capabilityNode >> capabilities.Add)
     output["capabilities"] <- capabilities
+
+stalenessPolicy |> Option.iter (fun policy -> output["stalenessPolicy"] <- policy)
 
 let outputDirectory = Path.GetDirectoryName outputPath
 if not (String.IsNullOrWhiteSpace outputDirectory) then Directory.CreateDirectory outputDirectory |> ignore

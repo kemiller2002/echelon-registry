@@ -110,6 +110,11 @@ jobs:
       - name: Validate release metadata fields (REG-RU-002)
         run: dotnet fsi conformance/validate-release-metadata.fsx
 
+      # REG-RU-004: a profile's stalenessPolicy reaches its resolved sets in the
+      # shape Conditor reads; a profile without one resolves unchanged.
+      - name: Validate staleness policy (REG-RU-004)
+        run: dotnet fsi conformance/validate-staleness-policy.fsx
+
       # REG-RU-007 (spec/rolling-upgrade-requirements.md): the channel must not
       # select a version of a consumer-declared component that the latest
       # released Conditor refuses. The binary is checked against its release
