@@ -17,8 +17,8 @@ release that qualifies Ordo 1.6.0.
 REG-RU-001 to REG-RU-006 are captured from Conditor's
 `docs/requirements/rolling-upgrade-notes.md` (conditor `b61c3d9e`), where
 Conditor routed them to the Registry. The program lead directed their capture
-on 2026-10-13. This section records them only; none is implemented by this
-change. The status notes give each one's state on the date of capture.
+on 2026-10-13. This section records them. Each status note gives that
+requirement's current state; at capture none was implemented.
 
 **REG-RU-001** Each library's release workflow SHALL open a Registry
 registration pull request automatically when it publishes a stable release.
@@ -43,8 +43,13 @@ links the GitHub release page. Without `releasedAt`, Conditor derives
 registration time from Registry Git history, which a shallow clone does not
 have.
 
-Status: not implemented. Neither field exists in
-`schemas/release-manifest-v2.schema.json`, so adding them is a schema change.
+Status: implemented (WI-0044) as an additive schema change. Both fields are
+optional in `schemas/release-manifest-v2.schema.json`, so existing release
+records stay valid and unchanged. `releasedAt` is an RFC 3339 UTC timestamp;
+`migrationNotes` is an absolute `https` URL.
+`conformance/validate-release-metadata.fsx` checks the schema declaration, the
+absent, valid and invalid cases, and any record that carries either field. No
+published record carries them yet; they are added as releases are registered.
 
 **REG-RU-003** The Registry SHOULD keep one channel bump per registered
 release line (no two minor lines of one system in a single bump). It MAY
@@ -62,7 +67,23 @@ resolved sets, using the shape Conditor reads (Conditor
 `docs/drift-advisory.md`). The portfolio's default thresholds are then
 Registry data, not Conditor's built-in default.
 
-Status: not implemented. Resolved sets carry no `stalenessPolicy`.
+Status: mechanism implemented (WI-0045); no channel declares a policy yet. A
+profile may declare an optional `stalenessPolicy` (`schemas/profile.schema.json`).
+`tools/resolve-profile.fsx` validates it and copies it, in Conditor's field
+order, to the top level of each resolved set
+(`schemas/resolved-release-set.schema.json`). The five fields are
+`warnAfterMinorsBehind`, `warnAfterMajorsBehind`, `warnAfterReleasesBehind`,
+`warnAfterPinAgeDays` (each a non-negative integer, or `null` to disable) and
+`failBelowSupportedRange` (boolean). Every field is optional, because Conditor
+takes an absent field from its built-in default. A profile that declares none
+resolves to byte-identical sets, so no published set or channel pin changes.
+`conformance/validate-staleness-policy.fsx` proves this on the fixture in
+`examples/staleness-policy/` and on the `echelon-current` sets.
+
+Declaring the portfolio defaults in `echelon-current` itself changes its
+profile, and therefore its resolved sets and release-set record. That is a new
+profile version, which the owner approves like any other channel move; it is
+not part of this change.
 
 **REG-RU-005** A profile's `version.range` lower bound is Conditor's
 "minimum supported" line (CON-318). The Registry SHOULD raise those lower

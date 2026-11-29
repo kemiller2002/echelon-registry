@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "repository": "echelon-registry",
-  "nextSeq": 99,
+  "nextSeq": 100,
   "items": [
     {
       "id": "WI-0001",
@@ -927,10 +927,10 @@
       "description": null,
       "tags": [],
       "priority": "medium",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-10-13T16:30:13.442Z",
-      "updatedAt": "2026-10-13T16:30:18Z",
+      "updatedAt": "2026-11-29T09:05:22Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -948,10 +948,10 @@
       "description": null,
       "tags": [],
       "priority": "medium",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-10-13T16:30:14.351Z",
-      "updatedAt": "2026-10-13T16:30:18Z",
+      "updatedAt": "2026-11-29T09:09:35Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -1553,10 +1553,10 @@
         "channel"
       ],
       "priority": "high",
-      "status": "ready",
+      "status": "abandoned",
       "attachments": [],
       "createdAt": "2026-11-03T19:56:15Z",
-      "updatedAt": "2026-11-03T19:56:20Z",
+      "updatedAt": "2026-11-29T09:01:23Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -1566,7 +1566,8 @@
         "runtime": "claude-code"
       },
       "source": "manual",
-      "sourceReference": null
+      "sourceReference": null,
+      "abandonedReason": "Superseded: approved echelon-current 1.43.0 (WI-0095) already selects Praxis 3.26.0 and Dokimos 0.11.1 on every platform, newer than the proposed 1.36.0 (Praxis 3.25.0, Dokimos 0.11.0); verified in channels/echelon-current/*.json, profiles/echelon-current.profile.json 1.43.0"
     },
     {
       "id": "WI-0075",
@@ -2094,6 +2095,27 @@
         "id": "anthropic/claude-code",
         "provider": "anthropic",
         "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0099",
+      "title": "Declare the portfolio stalenessPolicy defaults in echelon-current (REG-RU-004) in the next owner-approved profile version; the mechanism exists since WI-0045",
+      "description": null,
+      "tags": [],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-11-29T09:09:38.579Z",
+      "updatedAt": "2026-11-29T09:09:38.579Z",
+      "createdBy": "anthropic/claude-code",
+      "createdByActor": {
+        "kind": "unknown",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "claude-opus-5-5",
         "runtime": "claude-code"
       },
       "source": "manual",

@@ -4,7 +4,7 @@
   "repository": "echelon-registry",
   "actor": "anthropic/claude-code",
   "startedAt": "2026-10-06T12:28:34.761Z",
-  "updatedAt": "2026-11-26T20:03:48.000Z",
+  "updatedAt": "2026-11-29T09:09:35Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -3016,10 +3016,10 @@
     {
       "id": "WI-0074",
       "type": "task",
-      "state": "active",
-      "semanticState": "active",
+      "state": "abandoned",
+      "semanticState": "abandoned",
       "evidence": [],
-      "updatedAt": "2026-11-03T19:56:20Z",
+      "updatedAt": "2026-11-29T09:01:23Z",
       "telemetryExecutionIds": [
         "EXE-20261103T195620960Z-cd7a1dc8"
       ],
@@ -3042,7 +3042,9 @@
           "status": "verified",
           "mechanism": "git-remote-observation"
         }
-      }
+      },
+      "abandonedAt": "2026-11-29T09:01:23Z",
+      "abandonedReason": "Superseded: approved echelon-current 1.43.0 (WI-0095) already selects Praxis 3.26.0 and Dokimos 0.11.1 on every platform, newer than the proposed 1.36.0 (Praxis 3.25.0, Dokimos 0.11.0); verified in channels/echelon-current/*.json, profiles/echelon-current.profile.json 1.43.0"
     },
     {
       "id": "WI-0075",
@@ -3901,6 +3903,90 @@
       },
       "completedAt": "2026-11-26T20:03:48.000Z",
       "conclusion": "Transitus registered at requirements maturity (replaces PR #123)"
+    },
+    {
+      "id": "WI-0044",
+      "type": "task",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "schemas/release-manifest-v2.schema.json"
+        },
+        {
+          "type": "tests",
+          "path": "conformance/validate-release-metadata.fsx"
+        }
+      ],
+      "updatedAt": "2026-11-29T09:05:22Z",
+      "telemetryExecutionIds": [
+        "EXE-20261129T090305079Z-411f3949"
+      ],
+      "latestCheckpoint": {
+        "id": "c3bd73e2ecf432079ed463a8",
+        "recordedAt": "2026-11-29T09:05:10Z",
+        "executionId": "EXE-20261129T090305079Z-411f3949",
+        "repository": "echelon-registry",
+        "branch": "claude/registry-rolling-upgrade",
+        "commit": "c5ce0d36a88c717d69091bd960f5dd7b9ab50eef",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/echelon-registry"
+        },
+        "remoteBranch": "claude/registry-rolling-upgrade",
+        "remoteCommit": "c5ce0d36a88c717d69091bd960f5dd7b9ab50eef",
+        "summary": "Schema, conformance check, CI step and spec status done",
+        "nextAction": "Complete WI-0044",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-11-29T09:05:22Z",
+      "conclusion": "releasedAt and migrationNotes added as optional fields of echelon.release/v2 (additive, no record changed); conformance/validate-release-metadata.fsx (14 self-test cases, all releases/examples records) wired into distribution-conformance; baseline checks still pass"
+    },
+    {
+      "id": "WI-0045",
+      "type": "task",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "tools/resolve-profile.fsx"
+        },
+        {
+          "type": "tests",
+          "path": "conformance/validate-staleness-policy.fsx"
+        }
+      ],
+      "updatedAt": "2026-11-29T09:09:35Z",
+      "telemetryExecutionIds": [
+        "EXE-20261129T090531588Z-8b5d9f08"
+      ],
+      "latestCheckpoint": {
+        "id": "47aa771295d0a42242e59a2c",
+        "recordedAt": "2026-11-29T09:09:32Z",
+        "executionId": "EXE-20261129T090531588Z-8b5d9f08",
+        "repository": "echelon-registry",
+        "branch": "claude/registry-rolling-upgrade",
+        "commit": "d3c32d0676fb66c57c5472ae03b52e951ab7a78a",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/echelon-registry"
+        },
+        "remoteBranch": "claude/registry-rolling-upgrade",
+        "remoteCommit": "d3c32d0676fb66c57c5472ae03b52e951ab7a78a",
+        "summary": "Resolver, schemas, fixture, conformance check and CI step done; echelon-current declares no policy yet",
+        "nextAction": "Complete WI-0045; owner-approved next profile version declares the portfolio defaults",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-11-29T09:09:35Z",
+      "conclusion": "Mechanism complete: optional stalenessPolicy in profile and resolved-set schemas, validated and copied by the resolver in Conditor's field order, byte-identical output when undeclared, fixture and conformance check wired into CI. echelon-current declares no policy: that needs a new owner-approved profile version (recorded as a follow-up item)."
     }
   ]
 }

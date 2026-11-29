@@ -76,6 +76,9 @@
         "$ref": "#/$defs/component"
       }
     },
+    "stalenessPolicy": {
+      "$ref": "#/$defs/stalenessPolicy"
+    },
     "capabilityPairings": {
       "description": "REG-PAIR-001 (spec/capability-pairing.md): a named capability that the host component's versions enable only together with the paired component's versions. Resolution fails when a set selects a host version inside host.range without a paired version inside requires.range, unless the catalog snapshot records the capability in disabledCapabilities.",
       "type": "array",
@@ -139,6 +142,32 @@
               "nightly"
             ]
           }
+        }
+      }
+    },
+    "stalenessPolicy": {
+      "description": "REG-RU-004 (spec/rolling-upgrade-requirements.md): the thresholds Conditor's drift advisory (docs/drift-advisory.md) applies, as Registry data. Each field is optional; an absent field leaves Conditor's built-in default, and conditor.json overrides the Registry value per field. A null threshold disables that threshold. Every threshold is 'more than'.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "warnAfterMinorsBehind": {
+          "type": ["integer", "null"],
+          "minimum": 0
+        },
+        "warnAfterMajorsBehind": {
+          "type": ["integer", "null"],
+          "minimum": 0
+        },
+        "warnAfterReleasesBehind": {
+          "type": ["integer", "null"],
+          "minimum": 0
+        },
+        "warnAfterPinAgeDays": {
+          "type": ["integer", "null"],
+          "minimum": 0
+        },
+        "failBelowSupportedRange": {
+          "type": "boolean"
         }
       }
     },

@@ -73,3 +73,27 @@ manifest that does not exist. Both are described in `spec/capability-pairing.md`
 dotnet fsi conformance/validate-capability-pairing.fsx
 dotnet fsi conformance/validate-manifest-references.fsx
 ```
+
+## Release metadata (REG-RU-002)
+
+`validate-release-metadata.fsx` checks that `releasedAt` and `migrationNotes`
+are declared as optional fields of `echelon.release/v2`, that the schema's
+patterns accept and reject the expected values (absent fields included), and
+that any release record carrying either field carries a valid value.
+
+```bash
+dotnet fsi conformance/validate-release-metadata.fsx
+```
+
+## Staleness policy (REG-RU-004)
+
+`validate-staleness-policy.fsx` resolves `examples/staleness-policy/` and
+requires the resolver to copy a profile's `stalenessPolicy` to the resolved
+set unchanged, to accept a partial policy and none at all, and to refuse an
+unknown field or a malformed threshold. It also checks that every
+`echelon-current` resolved set carries exactly the policy the current profile
+declares.
+
+```bash
+dotnet fsi conformance/validate-staleness-policy.fsx
+```

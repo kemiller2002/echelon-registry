@@ -47,8 +47,8 @@
 | WI-0041 | Add a requirements work type to workProtocol.completionEvidence and capture the REG-SIG/REG-RU implementation items | complete |  | medium |
 | WI-0042 | PROPOSAL-REQUIRED: implement REG-SIG-001..008 and REG-SIG-CT-001..008 (signing key and protected signing workflow, releaseAttestation in resolved sets, conformance checks). Key custody and workflow design go to the program lead as a proposal before any build. | ready | proposal-required, reg-sig | high |
 | WI-0043 | Implement REG-RU-001: library release workflows open the Registry registration PR automatically (needs coordination with each library repository) | ready |  | medium |
-| WI-0044 | Implement REG-RU-002: releasedAt and migrationNotes in the release manifest schema (echelon.release/v2 or successor) | ready |  | medium |
-| WI-0045 | Implement REG-RU-004: stalenessPolicy in echelon-current resolved sets, in the shape Conditor reads | ready |  | medium |
+| WI-0044 | Implement REG-RU-002: releasedAt and migrationNotes in the release manifest schema (echelon.release/v2 or successor) | complete |  | medium |
+| WI-0045 | Implement REG-RU-004: stalenessPolicy in echelon-current resolved sets, in the shape Conditor reads | complete |  | medium |
 | WI-0046 | Implement REG-RU-006: consumerContracts claims checked at registration and backfilled on active web-package and NuGet-library releases; depends on the REG-SIG implementation (WI-0042) | ready | depends-on-WI-0042 | medium |
 | WI-0047 | Record Conditor 0.10.1 | complete |  | medium |
 | WI-0048 | Record Conditor 0.10.2 (workstation host tools from the Registry; downgrade refusal) | complete |  | medium |
@@ -76,7 +76,7 @@
 | WI-0071 | Register Forma 0.13.0 (layout reliability release) | complete |  | medium |
 | WI-0072 | Register Ordo 1.20.0 and cut echelon-current 1.34.0 (Ordo 1.20.0, Forma 0.13.0) | complete |  | medium |
 | WI-0073 | WI-0073 | complete |  |  |
-| WI-0074 | Register Praxis 3.25.0 and Dokimos 0.11.0 and cut echelon-current 1.36.0 (proposed); the owner's approval follows Conditor qualification (OD-INDY-8) | active | release, channel | high |
+| WI-0074 | Register Praxis 3.25.0 and Dokimos 0.11.0 and cut echelon-current 1.36.0 (proposed); the owner's approval follows Conditor qualification (OD-INDY-8) | abandoned | release, channel | high |
 | WI-0075 | Record the owner's approval of echelon-current 1.36.0 (OD-INDY-8) | complete |  | high |
 | WI-0076 | Register Dokimos 0.11.1 and cut echelon-current 1.37.0 (proposed); the owner's approval follows Conditor qualification (OD-INDY-8) | complete | release,channel | high |
 | WI-0077 | Record the owner's approval of echelon-current 1.37.0 (OD-INDY-8) | complete |  | high |
@@ -101,3 +101,4 @@
 | WI-0096 | Upgrade the registry's own toolchain to echelon-current 1.43.0 (Praxis 3.25.0 -> 3.26.0) | complete |  | medium |
 | WI-0097 | Record controlled file ingestion (INIT-030) as an unowned portfolio capability and project INIT-030 | complete |  | medium |
 | WI-0098 | Register Transitus in the portfolio inventory (replaces PR #123 after work-item ID collision) | complete |  | medium |
+| WI-0099 | Declare the portfolio stalenessPolicy defaults in echelon-current (REG-RU-004) in the next owner-approved profile version; the mechanism exists since WI-0045 | captured |  | medium |
