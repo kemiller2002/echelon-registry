@@ -4,7 +4,7 @@
   "repository": "echelon-registry",
   "actor": "anthropic/claude-code",
   "startedAt": "2026-10-06T12:28:34.761Z",
-  "updatedAt": "2026-11-29T09:05:30Z",
+  "updatedAt": "2026-11-29T09:09:35Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -3949,10 +3949,19 @@
     {
       "id": "WI-0045",
       "type": "task",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-11-29T09:05:30Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "tools/resolve-profile.fsx"
+        },
+        {
+          "type": "tests",
+          "path": "conformance/validate-staleness-policy.fsx"
+        }
+      ],
+      "updatedAt": "2026-11-29T09:09:35Z",
       "telemetryExecutionIds": [
         "EXE-20261129T090531588Z-8b5d9f08"
       ],
@@ -3975,7 +3984,9 @@
           "status": "verified",
           "mechanism": "git-remote-observation"
         }
-      }
+      },
+      "completedAt": "2026-11-29T09:09:35Z",
+      "conclusion": "Mechanism complete: optional stalenessPolicy in profile and resolved-set schemas, validated and copied by the resolver in Conditor's field order, byte-identical output when undeclared, fixture and conformance check wired into CI. echelon-current declares no policy: that needs a new owner-approved profile version (recorded as a follow-up item)."
     }
   ]
 }
