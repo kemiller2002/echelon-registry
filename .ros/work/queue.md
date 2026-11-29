@@ -47,7 +47,7 @@
 | WI-0041 | Add a requirements work type to workProtocol.completionEvidence and capture the REG-SIG/REG-RU implementation items | complete |  | medium |
 | WI-0042 | PROPOSAL-REQUIRED: implement REG-SIG-001..008 and REG-SIG-CT-001..008 (signing key and protected signing workflow, releaseAttestation in resolved sets, conformance checks). Key custody and workflow design go to the program lead as a proposal before any build. | ready | proposal-required, reg-sig | high |
 | WI-0043 | Implement REG-RU-001: library release workflows open the Registry registration PR automatically (needs coordination with each library repository) | ready |  | medium |
-| WI-0044 | Implement REG-RU-002: releasedAt and migrationNotes in the release manifest schema (echelon.release/v2 or successor) | active |  | medium |
+| WI-0044 | Implement REG-RU-002: releasedAt and migrationNotes in the release manifest schema (echelon.release/v2 or successor) | complete |  | medium |
 | WI-0045 | Implement REG-RU-004: stalenessPolicy in echelon-current resolved sets, in the shape Conditor reads | ready |  | medium |
 | WI-0046 | Implement REG-RU-006: consumerContracts claims checked at registration and backfilled on active web-package and NuGet-library releases; depends on the REG-SIG implementation (WI-0042) | ready | depends-on-WI-0042 | medium |
 | WI-0047 | Record Conditor 0.10.1 | complete |  | medium |
