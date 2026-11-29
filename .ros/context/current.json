@@ -3913,7 +3913,27 @@
       "updatedAt": "2026-11-29T09:03:04Z",
       "telemetryExecutionIds": [
         "EXE-20261129T090305079Z-411f3949"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "c3bd73e2ecf432079ed463a8",
+        "recordedAt": "2026-11-29T09:05:10Z",
+        "executionId": "EXE-20261129T090305079Z-411f3949",
+        "repository": "echelon-registry",
+        "branch": "claude/registry-rolling-upgrade",
+        "commit": "c5ce0d36a88c717d69091bd960f5dd7b9ab50eef",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/echelon-registry"
+        },
+        "remoteBranch": "claude/registry-rolling-upgrade",
+        "remoteCommit": "c5ce0d36a88c717d69091bd960f5dd7b9ab50eef",
+        "summary": "Schema, conformance check, CI step and spec status done",
+        "nextAction": "Complete WI-0044",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      }
     }
   ]
 }
