@@ -4,7 +4,7 @@
   "repository": "echelon-registry",
   "actor": "anthropic/claude-code",
   "startedAt": "2026-10-06T12:28:34.761Z",
-  "updatedAt": "2026-11-26T20:03:48.000Z",
+  "updatedAt": "2026-11-29T09:01:23Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -3016,10 +3016,10 @@
     {
       "id": "WI-0074",
       "type": "task",
-      "state": "active",
-      "semanticState": "active",
+      "state": "abandoned",
+      "semanticState": "abandoned",
       "evidence": [],
-      "updatedAt": "2026-11-03T19:56:20Z",
+      "updatedAt": "2026-11-29T09:01:23Z",
       "telemetryExecutionIds": [
         "EXE-20261103T195620960Z-cd7a1dc8"
       ],
@@ -3042,7 +3042,9 @@
           "status": "verified",
           "mechanism": "git-remote-observation"
         }
-      }
+      },
+      "abandonedAt": "2026-11-29T09:01:23Z",
+      "abandonedReason": "Superseded: approved echelon-current 1.43.0 (WI-0095) already selects Praxis 3.26.0 and Dokimos 0.11.1 on every platform, newer than the proposed 1.36.0 (Praxis 3.25.0, Dokimos 0.11.0); verified in channels/echelon-current/*.json, profiles/echelon-current.profile.json 1.43.0"
     },
     {
       "id": "WI-0075",

@@ -1553,10 +1553,10 @@
         "channel"
       ],
       "priority": "high",
-      "status": "ready",
+      "status": "abandoned",
       "attachments": [],
       "createdAt": "2026-11-03T19:56:15Z",
-      "updatedAt": "2026-11-03T19:56:20Z",
+      "updatedAt": "2026-11-29T09:01:23Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
@@ -1566,7 +1566,8 @@
         "runtime": "claude-code"
       },
       "source": "manual",
-      "sourceReference": null
+      "sourceReference": null,
+      "abandonedReason": "Superseded: approved echelon-current 1.43.0 (WI-0095) already selects Praxis 3.26.0 and Dokimos 0.11.1 on every platform, newer than the proposed 1.36.0 (Praxis 3.25.0, Dokimos 0.11.0); verified in channels/echelon-current/*.json, profiles/echelon-current.profile.json 1.43.0"
     },
     {
       "id": "WI-0075",
