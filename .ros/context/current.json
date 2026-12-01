@@ -4,7 +4,7 @@
   "repository": "echelon-registry",
   "actor": "anthropic/claude-code",
   "startedAt": "2026-10-06T12:28:34.761Z",
-  "updatedAt": "2026-11-29T09:09:35Z",
+  "updatedAt": "2026-12-01T18:31:27Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -3987,6 +3987,47 @@
       },
       "completedAt": "2026-11-29T09:09:35Z",
       "conclusion": "Mechanism complete: optional stalenessPolicy in profile and resolved-set schemas, validated and copied by the resolver in Conditor's field order, byte-identical output when undeclared, fixture and conformance check wired into CI. echelon-current declares no policy: that needs a new owner-approved profile version (recorded as a follow-up item)."
+    },
+    {
+      "id": "WI-0100",
+      "type": "task",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "releases/conditor/0.10.32.release.json"
+        },
+        {
+          "type": "tests",
+          "path": "releases/dokimos/0.12.0.release.json"
+        }
+      ],
+      "updatedAt": "2026-12-01T18:31:27Z",
+      "telemetryExecutionIds": [
+        "EXE-20261201T182829741Z-bfae30e6"
+      ],
+      "latestCheckpoint": {
+        "id": "29de7a2a9d8a597ada8aaa6a",
+        "recordedAt": "2026-12-01T18:31:24Z",
+        "executionId": "EXE-20261201T182829741Z-bfae30e6",
+        "repository": "echelon-registry",
+        "branch": "claude/register-conditor-0.10.32-dokimos-0.12.0",
+        "commit": "56b89ceadf41678cf69a3bad66994497484a7423",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/echelon-registry"
+        },
+        "remoteBranch": "claude/register-conditor-0.10.32-dokimos-0.12.0",
+        "remoteCommit": "56b89ceadf41678cf69a3bad66994497484a7423",
+        "summary": "Added byte-for-byte release records for Conditor 0.10.32 and Dokimos 0.12.0; conformance scripts pass; clean-consumer resolve and install verified",
+        "nextAction": "Merge after CI; cut an echelon-current channel version separately if wanted",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-01T18:31:27Z"
     }
   ]
 }
