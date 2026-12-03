@@ -1,0 +1,78 @@
+{
+  "schema": "echelon.release/v2",
+  "systemId": "fides",
+  "version": "0.3.0",
+  "repository": "kemiller2002/fides",
+  "tag": "v0.3.0",
+  "commit": "c15e9c00c49b2f242eb8d280253c7cbdba9f43d1",
+  "releaseStage": "stable",
+  "lifecycleState": "active",
+  "distributionClass": "nuget-library",
+  "executable": null,
+  "compatibilityAliases": [],
+  "provides": [],
+  "distributions": [
+    {
+      "mechanism": "github-release",
+      "package": null,
+      "url": "https://github.com/kemiller2002/fides/releases/tag/v0.3.0"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "EchelonFoundry.Fides.0.3.0.nupkg",
+      "purpose": "package",
+      "platform": null,
+      "sha256": "7fd9ccc9e322b1037872328921898a4a6951c2ef160954eccdd0d3638f51e945",
+      "mediaType": "application/zip"
+    },
+    {
+      "name": "EchelonFoundry.Fides.Arca.0.3.0.nupkg",
+      "purpose": "package",
+      "platform": null,
+      "sha256": "72383596a71dd95e11ac5ae24db462c887f94ad14bda9d10e181a93452f86181",
+      "mediaType": "application/zip"
+    },
+    {
+      "name": "EchelonFoundry.Fides.Client.0.3.0.nupkg",
+      "purpose": "package",
+      "platform": null,
+      "sha256": "a057e209304a8e1af344f01a83f4cbb47140de906eccac7499bf37385a2bb75c",
+      "mediaType": "application/zip"
+    },
+    {
+      "name": "EchelonFoundry.Fides.Hosting.0.3.0.nupkg",
+      "purpose": "package",
+      "platform": null,
+      "sha256": "395fca1f9ecdd36db3931f3ceed39cb66ef3bae838e4cf8cad23dc9b63238a7f",
+      "mediaType": "application/zip"
+    },
+    {
+      "name": "fides-exchange-linux-arm64.zip",
+      "purpose": "application",
+      "platform": "linux-arm64",
+      "sha256": "fad50ebe6ed63227e49103cfdae9795aa3b69330ebe231ef55688336c7ce446d",
+      "mediaType": "application/zip"
+    },
+    {
+      "name": "fides-sbom.cdx.json",
+      "purpose": "sbom",
+      "platform": null,
+      "sha256": "272dcd356d74ecf11ff2ae9f2b6931debe9eb4a771e876bdd6e9a3614e8d3620",
+      "mediaType": "application/vnd.cyclonedx\u002Bjson"
+    },
+    {
+      "name": "checksums.txt",
+      "purpose": "checksums",
+      "platform": null,
+      "sha256": "1463928ef1e9cc79081a1753638d901f32eec3e389539457b4b811f62ec3233a",
+      "mediaType": "text/plain"
+    }
+  ],
+  "evidence": {
+    "sbom": {
+      "artifactName": "fides-sbom.cdx.json",
+      "sha256": "272dcd356d74ecf11ff2ae9f2b6931debe9eb4a771e876bdd6e9a3614e8d3620"
+    }
+  }
+}

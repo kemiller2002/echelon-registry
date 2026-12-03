@@ -1,0 +1,63 @@
+{
+  "schema": "echelon.release/v2",
+  "systemId": "strata",
+  "version": "0.1.2",
+  "repository": "kemiller2002/strata",
+  "tag": "v0.1.2",
+  "commit": "df8aeecc5e8d23d88515b10082d139f5ab02592a",
+  "releaseStage": "stable",
+  "lifecycleState": "active",
+  "distributionClass": "self-contained-native-cli",
+  "executable": "strata",
+  "compatibilityAliases": [],
+  "provides": [
+    {
+      "id": "echelon.repository-lifecycle",
+      "contractVersion": 1
+    }
+  ],
+  "distributions": [
+    {
+      "mechanism": "github-release",
+      "package": null,
+      "url": "https://github.com/kemiller2002/strata/releases/tag/v0.1.2"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "strata-linux-x64.tar.gz",
+      "purpose": "executable",
+      "platform": "linux-x64",
+      "sha256": "f20d6caf50e1c77d7070c6feb351958b7c7472b33da2ca72365a0db7e1dae63f",
+      "mediaType": "application/gzip"
+    },
+    {
+      "name": "strata-osx-x64.tar.gz",
+      "purpose": "executable",
+      "platform": "osx-x64",
+      "sha256": "868c4885e2cbce59c462a838d05b7413c147caac6611bb65304571ee93f8c4f9",
+      "mediaType": "application/gzip"
+    },
+    {
+      "name": "strata-osx-arm64.tar.gz",
+      "purpose": "executable",
+      "platform": "osx-arm64",
+      "sha256": "89406506cb630aabd62b82b3bd6ec2a8dd8478ef163305cd3fc0c8ee2cc236f2",
+      "mediaType": "application/gzip"
+    },
+    {
+      "name": "strata-win-x64.zip",
+      "purpose": "executable",
+      "platform": "win-x64",
+      "sha256": "898ee57ee72f0c4889983e0d304da2e9b3c7f7114df3144a2f86d66cb9c4762f",
+      "mediaType": "application/zip"
+    },
+    {
+      "name": "native-checksums.txt",
+      "purpose": "checksums",
+      "platform": null,
+      "sha256": "f8975a6b4aec55806c55584e4feb72fb150691972ddf92d5acbf9757a5255a6f",
+      "mediaType": "text/plain"
+    }
+  ]
+}
