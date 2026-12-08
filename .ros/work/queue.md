@@ -105,3 +105,4 @@
 | WI-0100 | Register Conditor 0.10.32 and Dokimos 0.12.0 release records (owner decision 20c) | complete |  | medium |
 | WI-0101 | Register Fides 0.3.0 and Strata 0.1.2 release records | complete |  | medium |
 | WI-0102 | Portfolio completion program: evidence-gated completion projection (portfolio/completion.json) validated and rendered by tools/portfolio | complete |  | medium |
+| WI-0103 | Register Praxis 3.26.1, Forma 1.3.1, Folio 0.4.3, Limen F# 0.9.1 and Echelon theme 1.1.3; propose echelon-current 1.44.0 with the REG-RU-007-eligible releases | ready |  | medium |
