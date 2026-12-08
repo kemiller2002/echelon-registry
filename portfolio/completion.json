@@ -353,19 +353,21 @@
           "nextAction": "bound total provider time below the function timeout and revoke on abort; add a test"
         },
         {
-          "id": "FIDES-ORG-MEMBERS-PERMISSION",
+          "id": "FIDES-FEED-LOCK",
           "class": "technical",
-          "requirement": "tenanted applications can list organization memberships",
+          "requirement": "vendored Limen F# feed is canonical and Conditor-verifiable",
           "evidence": [
-            "kemiller2002/fides:docs/hosting/AWS.md says to grant no organization permissions"
+            "kemiller2002/fides:vendor/nuget/limen-fsharp.lock (hand-written under WI-0031)",
+            "portfolio/evidence/2026-12-08-modernization-snapshot.erratum.json"
           ],
           "requiredInput": "none",
-          "nextAction": "verify whether GET /user/memberships/orgs needs Members: read and correct the documentation"
+          "nextAction": "regenerate the feed with `conditor upgrade --current` where the communication-engineering source is reachable, replacing the hand-written lock"
         }
       ],
       "evidence": [
         "kemiller2002/fides#49",
-        "kemiller2002/fides:.ros/work/queue.json WI-0074"
+        "kemiller2002/fides:.ros/work/queue.json WI-0074",
+        "GitHub REST docs: GET /user/memberships/orgs needs no permissions for GitHub App user tokens (FIDES-ORG-MEMBERS-PERMISSION closed; kemiller2002/fides#50 cites it in docs/hosting/AWS.md)"
       ],
       "release": {
         "version": "0.3.0",
