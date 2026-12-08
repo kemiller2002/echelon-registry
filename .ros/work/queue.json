@@ -2211,10 +2211,10 @@
       "description": null,
       "tags": [],
       "priority": "medium",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-08T11:25:53.372Z",
-      "updatedAt": "2026-12-08T11:25:58.019Z",
+      "updatedAt": "2026-12-08T11:27:24.642Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
