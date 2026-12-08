@@ -1,0 +1,12 @@
+Conditor v0.10.34 registration evidence (2026-12-08T13:54:49.322Z)
+tag v0.10.34 -> 05ad80d11170e85d0aedd251cb00f66cffddacef (Release v0.10.34, parent 8829ef4 = merge of conditor#154)
+release run: workflow_dispatch release v0.10.34 success
+sha256sum -c --ignore-missing checksums.txt:
+conditor-linux-x64: OK
+echelon-release.json sha256: 78a71478f135184e63abd94723d0c67ebbf0bd64511b66f3de71511bb3a8c819 (byte copy of release asset)
+conformance:
+  validate-release-metadata:   records carrying releasedAt or migrationNotes: 0
+  validate-manifest-references:   self-test: 3 findings on a tree with dangling references, as expected
+  validate-staleness-policy:   echelon-current declares a policy: false
+  validate-release-sets:   current: echelon-current@1.43.0 approved, 19 record(s), 5 self-tests
+  validate-capability-pairing: Capability pairing PASS
