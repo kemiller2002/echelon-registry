@@ -4,7 +4,7 @@
   "repository": "echelon-registry",
   "actor": "anthropic/claude-code",
   "startedAt": "2026-10-06T12:28:34.761Z",
-  "updatedAt": "2026-12-08T12:52:08.961Z",
+  "updatedAt": "2026-12-08T13:22:59.777Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -4267,6 +4267,47 @@
         }
       },
       "completedAt": "2026-12-08T12:52:08.961Z"
+    },
+    {
+      "id": "WI-0107",
+      "type": "task",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "releases/praxis/3.27.0.release.json"
+        },
+        {
+          "type": "tests",
+          "path": "/tmp/claude-0/s/089935512306/scratchpad/p327/conformance.txt"
+        }
+      ],
+      "updatedAt": "2026-12-08T13:22:59.777Z",
+      "telemetryExecutionIds": [
+        "EXE-20261208T132028451Z-00cfb9ce"
+      ],
+      "latestCheckpoint": {
+        "id": "0fb9798326453fc728240b68",
+        "recordedAt": "2026-12-08T13:22:55.661Z",
+        "executionId": "EXE-20261208T132028451Z-00cfb9ce",
+        "repository": "echelon-registry",
+        "branch": "claude/register-praxis-3.27.0",
+        "commit": "c9e621d160bba2939d5d37bb2c14f1451c2ce7e7",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/echelon-registry.git"
+        },
+        "remoteBranch": "claude/register-praxis-3.27.0",
+        "remoteCommit": "c9e621d160bba2939d5d37bb2c14f1451c2ce7e7",
+        "summary": "Praxis 3.27.0 record added; conformance passes",
+        "nextAction": "complete and open PR",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-08T13:22:59.777Z"
     }
   ]
 }
