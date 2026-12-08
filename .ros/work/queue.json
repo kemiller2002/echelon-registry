@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "repository": "echelon-registry",
-  "nextSeq": 102,
+  "nextSeq": 103,
   "items": [
     {
       "id": "WI-0001",
@@ -2152,6 +2152,27 @@
       "attachments": [],
       "createdAt": "2026-12-03T09:49:45.403Z",
       "updatedAt": "2026-12-03T09:52:58Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0102",
+      "title": "Portfolio completion program: evidence-gated completion projection (portfolio/completion.json) validated and rendered by tools/portfolio",
+      "description": null,
+      "tags": [],
+      "priority": "medium",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-08T10:15:30.535Z",
+      "updatedAt": "2026-12-08T10:25:23Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",

@@ -104,3 +104,4 @@
 | WI-0099 | Declare the portfolio stalenessPolicy defaults in echelon-current (REG-RU-004) in the next owner-approved profile version; the mechanism exists since WI-0045 | captured |  | medium |
 | WI-0100 | Register Conditor 0.10.32 and Dokimos 0.12.0 release records (owner decision 20c) | complete |  | medium |
 | WI-0101 | Register Fides 0.3.0 and Strata 0.1.2 release records | complete |  | medium |
+| WI-0102 | Portfolio completion program: evidence-gated completion projection (portfolio/completion.json) validated and rendered by tools/portfolio | complete |  | medium |
