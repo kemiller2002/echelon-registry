@@ -1,0 +1,1377 @@
+{
+  "schema": "echelon.portfolio-modernization-snapshot/v1",
+  "classification": "public",
+  "observedOn": "2026-12-08",
+  "method": "conditor drift --json (kemiller2002/conditor main@76c7a91) against echelon-current 1.43.0 linux-x64 for each shallow-cloned default branch; vendoredCopies/unpinned from a file scan of package.json, lock files, project files and copied assets. Conditor does not detect vendored copies; those rows are scan-only.",
+  "channelLagsPublishedReleases": {
+    "praxis": [
+      "3.26.0",
+      "3.26.1"
+    ],
+    "forma": [
+      "1.0.1",
+      "1.3.1"
+    ],
+    "folio": [
+      "0.4.1",
+      "0.4.3"
+    ],
+    "strata": [
+      "0.1.1",
+      "0.1.2"
+    ],
+    "fides": [
+      "0.2.0",
+      "0.3.0"
+    ],
+    "limen-fsharp": [
+      "0.9.0",
+      "0.9.1"
+    ],
+    "echelon-theme": [
+      "1.1.0",
+      "1.1.3"
+    ]
+  },
+  "repositories": [
+    {
+      "repository": "kemiller2002/AI-Engineering",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/Echelon-AI-Native-Enterprise-Design-Framework",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/Helix-Note-Website",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/Indy-init",
+      "conditorLevel": "fail",
+      "behind": [
+        {
+          "component": "aegis",
+          "pinned": "1.0.0",
+          "channel": "2.0.2",
+          "level": "fail",
+          "nextStep": {
+            "version": "2.0.2",
+            "crosses": [
+              {
+                "version": "2.0.0",
+                "migrationNotes": "https://github.com/kemiller2002/aegis/releases/tag/nuget:EchelonFoundry.Aegis.Core@2.0.0"
+              },
+              {
+                "version": "2.0.1",
+                "migrationNotes": "https://github.com/kemiller2002/aegis/releases/tag/nuget:EchelonFoundry.Aegis.Core@2.0.1"
+              },
+              {
+                "version": "2.0.2",
+                "migrationNotes": "https://github.com/kemiller2002/aegis/releases/tag/nuget:EchelonFoundry.Aegis.Core@2.0.2"
+              }
+            ],
+            "pinUpdates": [
+              {
+                "source": "msbuild",
+                "path": "tools/requirements-compiler/tests/fixtures/conditor-0.10.18-scaffold/src/engine/App.Engine.fsproj",
+                "line": 9,
+                "from": "EchelonFoundry.Aegis.Core 1.0.0",
+                "to": "EchelonFoundry.Aegis.Core 2.0.2"
+              }
+            ],
+            "command": null,
+            "declare": null
+          }
+        },
+        {
+          "component": "forma",
+          "pinned": "0.10.0",
+          "channel": "1.0.1",
+          "level": "fail",
+          "nextStep": {
+            "version": "0.11.0",
+            "crosses": [
+              {
+                "version": "0.11.0",
+                "migrationNotes": "https://github.com/kemiller2002/forma/releases/tag/v0.11.0"
+              }
+            ],
+            "pinUpdates": [
+              {
+                "source": "package.json",
+                "path": "experiments/exp-indy-002/web/package.json",
+                "line": 8,
+                "from": "https://github.com/kemiller2002/forma/releases/download/v0.10.0/echelon-foundry-design-system-0.10.0.tgz",
+                "to": "https://github.com/kemiller2002/forma/releases/download/v0.11.0/echelon-foundry-design-system-0.11.0.tgz"
+              },
+              {
+                "source": "package.json",
+                "path": "preview/causa/web/package.json",
+                "line": 8,
+                "from": "https://github.com/kemiller2002/forma/releases/download/v0.10.0/echelon-foundry-design-system-0.10.0.tgz",
+                "to": "https://github.com/kemiller2002/forma/releases/download/v0.11.0/echelon-foundry-design-system-0.11.0.tgz"
+              },
+              {
+                "source": "package.json",
+                "path": "proposals/r10-contract-first-ui/prototype/web/package.json",
+                "line": 8,
+                "from": "0.12.0",
+                "to": "0.11.0"
+              },
+              {
+                "source": "package.json",
+                "path": "tools/requirements-compiler/tests/fixtures/conditor-0.10.18-scaffold/package.json",
+                "line": 10,
+                "from": "0.12.0",
+                "to": "0.11.0"
+              },
+              {
+                "source": "package.json",
+                "path": "verification/harness/fixture-app/package.json",
+                "line": 5,
+                "from": "0.13.0",
+                "to": "0.11.0"
+              }
+            ],
+            "command": null,
+            "declare": "{ \"id\": \"forma\", \"version\": \"0.10.0\", \"required\": true }"
+          }
+        }
+      ],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/aegis",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/agile-assessment",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/arca",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [
+        "arca/vendor/nuget/EchelonFoundry.Limen.Contract.0.9.0.nupkg",
+        "arca/vendor/nuget/EchelonFoundry.Limen.Guest.0.9.0.nupkg",
+        "arca/vendor/nuget/EchelonFoundry.Limen.Routing.0.9.0.nupkg",
+        "arca/vendor/nuget/EchelonFoundry.Limen.Store.0.9.0.nupkg"
+      ],
+      "unpinned": [
+        "limen None (arca/verification/browser/web/limen-queue.js)"
+      ]
+    },
+    {
+      "repository": "kemiller2002/armamentarium",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/causa-data",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/causa-testing-repo",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/causa-write-test",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/causa",
+      "conditorLevel": "fail",
+      "behind": [
+        {
+          "component": "aegis",
+          "pinned": "1.0.0",
+          "channel": "2.0.2",
+          "level": "fail",
+          "nextStep": {
+            "version": "2.0.2",
+            "crosses": [
+              {
+                "version": "2.0.0",
+                "migrationNotes": "https://github.com/kemiller2002/aegis/releases/tag/nuget:EchelonFoundry.Aegis.Core@2.0.0"
+              },
+              {
+                "version": "2.0.1",
+                "migrationNotes": "https://github.com/kemiller2002/aegis/releases/tag/nuget:EchelonFoundry.Aegis.Core@2.0.1"
+              },
+              {
+                "version": "2.0.2",
+                "migrationNotes": "https://github.com/kemiller2002/aegis/releases/tag/nuget:EchelonFoundry.Aegis.Core@2.0.2"
+              }
+            ],
+            "pinUpdates": [
+              {
+                "source": "foundations",
+                "path": ".echelon/foundations.json",
+                "line": 7,
+                "from": "1.0.0",
+                "to": "2.0.2"
+              },
+              {
+                "source": "msbuild",
+                "path": "src/engine/App.Engine.fsproj",
+                "line": 9,
+                "from": "EchelonFoundry.Aegis.Core 1.0.0",
+                "to": "EchelonFoundry.Aegis.Core 2.0.2"
+              }
+            ],
+            "command": "conditor upgrade --current --check --stepwise --registry \"/home/user/echelon-registry\" --channel echelon-current --resolved-set \"/home/user/echelon-registry/channels/echelon-current/linux-x64.json\" --resolved-set-sha256 4851c24d52cf3a7ef6dd2ccec26ef7a97c769dd06076b51dfede387c5a8cf8c9 --target \"/tmp/claude-0/s/089935512306/scratchpad/inventory/repos/causa/\"",
+            "declare": null
+          }
+        },
+        {
+          "component": "forma",
+          "pinned": "0.13.0",
+          "channel": "1.0.1",
+          "level": "fail",
+          "nextStep": {
+            "version": "0.14.0",
+            "crosses": [
+              {
+                "version": "0.13.1",
+                "migrationNotes": "https://github.com/kemiller2002/forma/releases/tag/v0.13.1"
+              },
+              {
+                "version": "0.14.0",
+                "migrationNotes": "https://github.com/kemiller2002/forma/releases/tag/v0.14.0"
+              }
+            ],
+            "pinUpdates": [
+              {
+                "source": "package.json",
+                "path": "package.json",
+                "line": 11,
+                "from": "0.13.0",
+                "to": "0.14.0"
+              },
+              {
+                "source": "foundations",
+                "path": ".echelon/foundations.json",
+                "line": 12,
+                "from": "0.13.0",
+                "to": "0.14.0"
+              }
+            ],
+            "command": "conditor upgrade --current --check --stepwise --registry \"/home/user/echelon-registry\" --channel echelon-current --resolved-set \"/home/user/echelon-registry/channels/echelon-current/linux-x64.json\" --resolved-set-sha256 4851c24d52cf3a7ef6dd2ccec26ef7a97c769dd06076b51dfede387c5a8cf8c9 --target \"/tmp/claude-0/s/089935512306/scratchpad/inventory/repos/causa/\"",
+            "declare": null
+          }
+        },
+        {
+          "component": "forma-workflow",
+          "pinned": "1.2.0",
+          "channel": null,
+          "level": "info",
+          "nextStep": null
+        },
+        {
+          "component": "praxis",
+          "pinned": "3.25.0",
+          "channel": "3.26.0",
+          "level": "info",
+          "nextStep": {
+            "version": "3.26.0",
+            "crosses": [
+              {
+                "version": "3.26.0",
+                "migrationNotes": "https://github.com/kemiller2002/praxis/releases/tag/v3.26.0"
+              }
+            ],
+            "pinUpdates": [
+              {
+                "source": "foundations",
+                "path": ".echelon/foundations.json",
+                "line": 28,
+                "from": "3.25.0",
+                "to": "3.26.0"
+              }
+            ],
+            "command": "conditor upgrade --current --check --stepwise --registry \"/home/user/echelon-registry\" --channel echelon-current --resolved-set \"/home/user/echelon-registry/channels/echelon-current/linux-x64.json\" --resolved-set-sha256 4851c24d52cf3a7ef6dd2ccec26ef7a97c769dd06076b51dfede387c5a8cf8c9 --target \"/tmp/claude-0/s/089935512306/scratchpad/inventory/repos/causa/\"",
+            "declare": null
+          }
+        }
+      ],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/chrona",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [
+        "chrona/vendor/nuget/EchelonFoundry.Arca.Core.0.7.1.nupkg",
+        "chrona/vendor/nuget/EchelonFoundry.Arca.GitHub.0.7.1.nupkg",
+        "chrona/vendor/nuget/EchelonFoundry.Arca.Limen.0.7.1.nupkg",
+        "chrona/vendor/nuget/EchelonFoundry.Fides.0.2.0.nupkg",
+        "chrona/vendor/nuget/EchelonFoundry.Fides.Arca.0.2.0.nupkg",
+        "chrona/vendor/nuget/EchelonFoundry.Fides.Client.0.2.0.nupkg",
+        "chrona/vendor/nuget/EchelonFoundry.Fides.Hosting.0.2.0.nupkg",
+        "chrona/vendor/nuget/EchelonFoundry.Limen.Contract.0.9.0.nupkg",
+        "chrona/vendor/nuget/EchelonFoundry.Limen.Guest.0.9.0.nupkg",
+        "chrona/vendor/nuget/EchelonFoundry.Limen.Routing.0.9.0.nupkg",
+        "chrona/vendor/nuget/EchelonFoundry.Limen.Store.0.9.0.nupkg",
+        "chrona/vendor/nuget/EchelonFoundry.Summa.Contracts.0.1.0.nupkg"
+      ],
+      "unpinned": [
+        "limen None (chrona/web-kernel/limen-wasm.js)"
+      ]
+    },
+    {
+      "repository": "kemiller2002/clarity-framework-training",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/cohort-based-engineering",
+      "conditorLevel": "fail",
+      "behind": [
+        {
+          "component": "aegis",
+          "pinned": "1.0.0",
+          "channel": "2.0.2",
+          "level": "fail",
+          "nextStep": {
+            "version": "2.0.2",
+            "crosses": [
+              {
+                "version": "2.0.0",
+                "migrationNotes": "https://github.com/kemiller2002/aegis/releases/tag/nuget:EchelonFoundry.Aegis.Core@2.0.0"
+              },
+              {
+                "version": "2.0.1",
+                "migrationNotes": "https://github.com/kemiller2002/aegis/releases/tag/nuget:EchelonFoundry.Aegis.Core@2.0.1"
+              },
+              {
+                "version": "2.0.2",
+                "migrationNotes": "https://github.com/kemiller2002/aegis/releases/tag/nuget:EchelonFoundry.Aegis.Core@2.0.2"
+              }
+            ],
+            "pinUpdates": [
+              {
+                "source": "msbuild",
+                "path": "research/architectural-correctness/arch-002/fixtures/summa/repo/Directory.Packages.props",
+                "line": 14,
+                "from": "EchelonFoundry.Aegis.Core 1.0.0",
+                "to": "EchelonFoundry.Aegis.Core 2.0.2"
+              }
+            ],
+            "command": null,
+            "declare": null
+          }
+        },
+        {
+          "component": "arca",
+          "pinned": "0.5.0",
+          "channel": "0.7.1",
+          "level": "warn",
+          "nextStep": {
+            "version": "0.6.0",
+            "crosses": [
+              {
+                "version": "0.6.0",
+                "migrationNotes": "https://github.com/kemiller2002/arca/releases/tag/v0.6.0"
+              }
+            ],
+            "pinUpdates": [
+              {
+                "source": "msbuild",
+                "path": "research/architectural-correctness/arch-002/fixtures/summa/repo/Directory.Packages.props",
+                "line": 17,
+                "from": "EchelonFoundry.Arca.Core 0.5.0",
+                "to": "EchelonFoundry.Arca.Core 0.6.0"
+              },
+              {
+                "source": "msbuild",
+                "path": "research/architectural-correctness/arch-002/fixtures/summa/repo/Directory.Packages.props",
+                "line": 18,
+                "from": "EchelonFoundry.Arca.GitHub 0.5.0",
+                "to": "EchelonFoundry.Arca.GitHub 0.6.0"
+              }
+            ],
+            "command": null,
+            "declare": null
+          }
+        }
+      ],
+      "vendoredCopies": [],
+      "unpinned": [
+        "FSharp.Compiler.Service [43.12.402] (cohort-based-engineering/research/architectural-correctness/arch-002/verifier/src/Archcheck/Archcheck.fsproj)",
+        "FSharp.Compiler.Service [43.12.402] (cohort-based-engineering/research/architectural-correctness/verifier/src/Archcheck/Archcheck.fsproj)"
+      ]
+    },
+    {
+      "repository": "kemiller2002/communication-engineering",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/conditor",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/construct-010-trials",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/daf-landscape",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/decision-posture",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/dokimos",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/echelon-assurance",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/echelon-culinary",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/echelon-design-system",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": [
+        "kemiller2002/forma $ref (echelon-design-system/.github/workflows/validate.yml)"
+      ]
+    },
+    {
+      "repository": "kemiller2002/echelon-diagnostic-framework",
+      "conditorLevel": "warn",
+      "behind": [
+        {
+          "component": "ordo",
+          "pinned": "1.5.0",
+          "channel": "1.20.0",
+          "level": "warn",
+          "nextStep": {
+            "version": "1.6.0",
+            "crosses": [
+              {
+                "version": "1.6.0",
+                "migrationNotes": "https://github.com/kemiller2002/ordo/releases/tag/v1.6.0"
+              }
+            ],
+            "pinUpdates": [],
+            "command": "conditor upgrade --current --check --stepwise --registry \"/home/user/echelon-registry\" --channel echelon-current --resolved-set \"/home/user/echelon-registry/channels/echelon-current/linux-x64.json\" --resolved-set-sha256 4851c24d52cf3a7ef6dd2ccec26ef7a97c769dd06076b51dfede387c5a8cf8c9 --target \"/tmp/claude-0/s/089935512306/scratchpad/inventory/repos/echelon-diagnostic-framework/\"",
+            "declare": null
+          }
+        },
+        {
+          "component": "praxis",
+          "pinned": "3.7.2",
+          "channel": "3.26.0",
+          "level": "warn",
+          "nextStep": {
+            "version": "3.9.1",
+            "crosses": [
+              {
+                "version": "3.9.1",
+                "migrationNotes": "https://github.com/kemiller2002/praxis/releases/tag/v3.9.1"
+              }
+            ],
+            "pinUpdates": [],
+            "command": "conditor upgrade --current --check --stepwise --registry \"/home/user/echelon-registry\" --channel echelon-current --resolved-set \"/home/user/echelon-registry/channels/echelon-current/linux-x64.json\" --resolved-set-sha256 4851c24d52cf3a7ef6dd2ccec26ef7a97c769dd06076b51dfede387c5a8cf8c9 --target \"/tmp/claude-0/s/089935512306/scratchpad/inventory/repos/echelon-diagnostic-framework/\"",
+            "declare": null
+          }
+        }
+      ],
+      "vendoredCopies": [],
+      "unpinned": [
+        "kemiller2002/forma v${FORMA_VERSION} (echelon-diagnostic-framework/.github/workflows/quality.yml)"
+      ]
+    },
+    {
+      "repository": "kemiller2002/echelon-due-diligence",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/echelon-engineering-system",
+      "conditorLevel": "fail",
+      "behind": [
+        {
+          "component": "forma",
+          "pinned": "0.9.0",
+          "channel": "1.0.1",
+          "level": "fail",
+          "nextStep": {
+            "version": "0.10.0",
+            "crosses": [
+              {
+                "version": "0.10.0",
+                "migrationNotes": "https://github.com/kemiller2002/forma/releases/tag/v0.10.0"
+              }
+            ],
+            "pinUpdates": [
+              {
+                "source": "package.json",
+                "path": "package.json",
+                "line": 14,
+                "from": "0.9.0",
+                "to": "0.10.0"
+              }
+            ],
+            "command": null,
+            "declare": "{ \"id\": \"forma\", \"version\": \"0.9.0\", \"required\": true }"
+          }
+        }
+      ],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/echelon-foundry",
+      "conditorLevel": "fail",
+      "behind": [
+        {
+          "component": "folio",
+          "pinned": "0.3.0",
+          "channel": "0.4.1",
+          "level": "info",
+          "nextStep": {
+            "version": "0.4.1",
+            "crosses": [
+              {
+                "version": "0.4.0",
+                "migrationNotes": "https://github.com/kemiller2002/folio/releases/tag/v0.4.0"
+              },
+              {
+                "version": "0.4.1",
+                "migrationNotes": "https://github.com/kemiller2002/folio/releases/tag/v0.4.1"
+              }
+            ],
+            "pinUpdates": [
+              {
+                "source": "package.json",
+                "path": "package.json",
+                "line": 17,
+                "from": "https://github.com/kemiller2002/folio/releases/download/v0.3.0/echelon-foundry-print-components-0.3.0.tgz",
+                "to": "https://github.com/kemiller2002/folio/releases/download/v0.4.1/echelon-foundry-print-components-0.4.1.tgz"
+              }
+            ],
+            "command": null,
+            "declare": "{ \"id\": \"folio\", \"version\": \"0.3.0\", \"required\": true }"
+          }
+        },
+        {
+          "component": "forma",
+          "pinned": "0.2.0",
+          "channel": "1.0.1",
+          "level": "fail",
+          "nextStep": {
+            "version": "0.3.0",
+            "crosses": [
+              {
+                "version": "0.3.0",
+                "migrationNotes": "https://github.com/kemiller2002/forma/releases/tag/v0.3.0"
+              }
+            ],
+            "pinUpdates": [
+              {
+                "source": "package.json",
+                "path": "package.json",
+                "line": 16,
+                "from": "0.2.0",
+                "to": "0.3.0"
+              }
+            ],
+            "command": null,
+            "declare": "{ \"id\": \"forma\", \"version\": \"0.2.0\", \"required\": true }"
+          }
+        },
+        {
+          "component": "ordo",
+          "pinned": "1.5.0",
+          "channel": "1.20.0",
+          "level": "warn",
+          "nextStep": {
+            "version": "1.6.0",
+            "crosses": [
+              {
+                "version": "1.6.0",
+                "migrationNotes": "https://github.com/kemiller2002/ordo/releases/tag/v1.6.0"
+              }
+            ],
+            "pinUpdates": [],
+            "command": "conditor upgrade --current --check --stepwise --registry \"/home/user/echelon-registry\" --channel echelon-current --resolved-set \"/home/user/echelon-registry/channels/echelon-current/linux-x64.json\" --resolved-set-sha256 4851c24d52cf3a7ef6dd2ccec26ef7a97c769dd06076b51dfede387c5a8cf8c9 --target \"/tmp/claude-0/s/089935512306/scratchpad/inventory/repos/echelon-foundry/\"",
+            "declare": null
+          }
+        },
+        {
+          "component": "praxis",
+          "pinned": "3.7.2",
+          "channel": "3.26.0",
+          "level": "warn",
+          "nextStep": {
+            "version": "3.9.1",
+            "crosses": [
+              {
+                "version": "3.9.1",
+                "migrationNotes": "https://github.com/kemiller2002/praxis/releases/tag/v3.9.1"
+              }
+            ],
+            "pinUpdates": [],
+            "command": "conditor upgrade --current --check --stepwise --registry \"/home/user/echelon-registry\" --channel echelon-current --resolved-set \"/home/user/echelon-registry/channels/echelon-current/linux-x64.json\" --resolved-set-sha256 4851c24d52cf3a7ef6dd2ccec26ef7a97c769dd06076b51dfede387c5a8cf8c9 --target \"/tmp/claude-0/s/089935512306/scratchpad/inventory/repos/echelon-foundry/\"",
+            "declare": null
+          }
+        },
+        {
+          "component": "visual-engineering",
+          "pinned": "1.0.0",
+          "channel": "1.0.1",
+          "level": "info",
+          "nextStep": {
+            "version": "1.0.1",
+            "crosses": [
+              {
+                "version": "1.0.1",
+                "migrationNotes": "https://github.com/kemiller2002/visual-engineering/releases/tag/visual-engineering-v1.0.1"
+              }
+            ],
+            "pinUpdates": [
+              {
+                "source": "package.json",
+                "path": "package.json",
+                "line": 18,
+                "from": "1.0.0",
+                "to": "1.0.1"
+              }
+            ],
+            "command": null,
+            "declare": "{ \"id\": \"visual-engineering\", \"version\": \"1.0.0\", \"required\": true }"
+          }
+        }
+      ],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/echelon-knowledge-store",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/echelon-registry",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/fides",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [
+        "fides/vendor/nuget/EchelonFoundry.Arca.Core.0.7.1.nupkg",
+        "fides/vendor/nuget/EchelonFoundry.Arca.GitHub.0.7.1.nupkg",
+        "fides/vendor/nuget/EchelonFoundry.Arca.Limen.0.7.1.nupkg",
+        "fides/vendor/nuget/EchelonFoundry.Limen.Contract.0.9.0.nupkg",
+        "fides/vendor/nuget/EchelonFoundry.Limen.Guest.0.9.0.nupkg",
+        "fides/vendor/nuget/EchelonFoundry.Limen.Routing.0.9.0.nupkg"
+      ],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/folio",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/forma-studio",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [
+        "forma-studio/vendor/echelon-theme/MANIFEST.json",
+        "forma-studio/vendor/forma/MANIFEST.json"
+      ],
+      "unpinned": [
+        "forma None (forma-studio/contracts/forma)"
+      ]
+    },
+    {
+      "repository": "kemiller2002/forma",
+      "conditorLevel": "warn",
+      "behind": [
+        {
+          "component": "forma",
+          "pinned": null,
+          "channel": "1.0.1",
+          "level": "warn",
+          "nextStep": null
+        }
+      ],
+      "vendoredCopies": [],
+      "unpinned": [
+        "@echelon-foundry/design-system 1.0.0 (forma/packages/workflow/package.json)"
+      ]
+    },
+    {
+      "repository": "kemiller2002/framework-engineering",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/gate-proof-r10",
+      "conditorLevel": "fail",
+      "behind": [
+        {
+          "component": "aegis",
+          "pinned": "1.0.0",
+          "channel": "2.0.2",
+          "level": "fail",
+          "nextStep": {
+            "version": "2.0.2",
+            "crosses": [
+              {
+                "version": "2.0.0",
+                "migrationNotes": "https://github.com/kemiller2002/aegis/releases/tag/nuget:EchelonFoundry.Aegis.Core@2.0.0"
+              },
+              {
+                "version": "2.0.1",
+                "migrationNotes": "https://github.com/kemiller2002/aegis/releases/tag/nuget:EchelonFoundry.Aegis.Core@2.0.1"
+              },
+              {
+                "version": "2.0.2",
+                "migrationNotes": "https://github.com/kemiller2002/aegis/releases/tag/nuget:EchelonFoundry.Aegis.Core@2.0.2"
+              }
+            ],
+            "pinUpdates": [],
+            "command": "conditor upgrade --current --check --stepwise --registry \"/home/user/echelon-registry\" --channel echelon-current --resolved-set \"/home/user/echelon-registry/channels/echelon-current/linux-x64.json\" --resolved-set-sha256 4851c24d52cf3a7ef6dd2ccec26ef7a97c769dd06076b51dfede387c5a8cf8c9 --target \"/tmp/claude-0/s/089935512306/scratchpad/inventory/repos/gate-proof-r10/\"",
+            "declare": null
+          }
+        },
+        {
+          "component": "forma",
+          "pinned": "0.13.0",
+          "channel": "1.0.1",
+          "level": "fail",
+          "nextStep": {
+            "version": "0.14.0",
+            "crosses": [
+              {
+                "version": "0.13.1",
+                "migrationNotes": "https://github.com/kemiller2002/forma/releases/tag/v0.13.1"
+              },
+              {
+                "version": "0.14.0",
+                "migrationNotes": "https://github.com/kemiller2002/forma/releases/tag/v0.14.0"
+              }
+            ],
+            "pinUpdates": [],
+            "command": "conditor upgrade --current --check --stepwise --registry \"/home/user/echelon-registry\" --channel echelon-current --resolved-set \"/home/user/echelon-registry/channels/echelon-current/linux-x64.json\" --resolved-set-sha256 4851c24d52cf3a7ef6dd2ccec26ef7a97c769dd06076b51dfede387c5a8cf8c9 --target \"/tmp/claude-0/s/089935512306/scratchpad/inventory/repos/gate-proof-r10/\"",
+            "declare": null
+          }
+        },
+        {
+          "component": "praxis",
+          "pinned": "3.25.0",
+          "channel": "3.26.0",
+          "level": "info",
+          "nextStep": {
+            "version": "3.26.0",
+            "crosses": [
+              {
+                "version": "3.26.0",
+                "migrationNotes": "https://github.com/kemiller2002/praxis/releases/tag/v3.26.0"
+              }
+            ],
+            "pinUpdates": [],
+            "command": "conditor upgrade --current --check --stepwise --registry \"/home/user/echelon-registry\" --channel echelon-current --resolved-set \"/home/user/echelon-registry/channels/echelon-current/linux-x64.json\" --resolved-set-sha256 4851c24d52cf3a7ef6dd2ccec26ef7a97c769dd06076b51dfede387c5a8cf8c9 --target \"/tmp/claude-0/s/089935512306/scratchpad/inventory/repos/gate-proof-r10/\"",
+            "declare": null
+          }
+        }
+      ],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/indy-init-rehearsal-001",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/iter",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/limen",
+      "conditorLevel": "warn",
+      "behind": [
+        {
+          "component": "limen",
+          "pinned": null,
+          "channel": "0.9.1",
+          "level": "warn",
+          "nextStep": null
+        }
+      ],
+      "vendoredCopies": [],
+      "unpinned": [
+        "@echelon-foundry/limen 0.9.1 (limen/examples/minimal/package.json)",
+        "@echelon-foundry/repository-operating-system 1.2.1 (limen/package.json)"
+      ]
+    },
+    {
+      "repository": "kemiller2002/mercatus",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/ordo",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/percepta",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/praxis",
+      "conditorLevel": "warn",
+      "behind": [
+        {
+          "component": "ordo",
+          "pinned": "1.8.2",
+          "channel": "1.20.0",
+          "level": "warn",
+          "nextStep": {
+            "version": "1.17.0",
+            "crosses": [
+              {
+                "version": "1.17.0",
+                "migrationNotes": "https://github.com/kemiller2002/ordo/releases/tag/v1.17.0"
+              }
+            ],
+            "pinUpdates": [
+              {
+                "source": "foundations",
+                "path": ".echelon/foundations.json",
+                "line": 17,
+                "from": "1.8.2",
+                "to": "1.17.0"
+              }
+            ],
+            "command": null,
+            "declare": null
+          }
+        }
+      ],
+      "vendoredCopies": [
+        "praxis/vendor/echelon-theme/echelon-foundry-echelon-theme-1.1.0.tgz",
+        "praxis/vendor/forma/echelon-foundry-design-system-1.0.1.tgz",
+        "praxis/vendor/nuget/echelonfoundry.limen.routing.0.9.0.nupkg",
+        "praxis/vendor/nuget/echelonfoundry.ordo.construction.1.8.2.nupkg",
+        "praxis/vendor/nuget/echelonfoundry.ordo.core.1.8.2.nupkg"
+      ],
+      "unpinned": [
+        "kemiller2002/dokimos dokimos-v$DOKIMOS_VERSION (praxis/.github/workflows/praxis-validation.yml)"
+      ]
+    },
+    {
+      "repository": "kemiller2002/project-administration",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/sales-and-marketing",
+      "conditorLevel": "fail",
+      "behind": [
+        {
+          "component": "aegis",
+          "pinned": "1.0.0",
+          "channel": "2.0.2",
+          "level": "fail",
+          "nextStep": {
+            "version": "2.0.2",
+            "crosses": [
+              {
+                "version": "2.0.0",
+                "migrationNotes": "https://github.com/kemiller2002/aegis/releases/tag/nuget:EchelonFoundry.Aegis.Core@2.0.0"
+              },
+              {
+                "version": "2.0.1",
+                "migrationNotes": "https://github.com/kemiller2002/aegis/releases/tag/nuget:EchelonFoundry.Aegis.Core@2.0.1"
+              },
+              {
+                "version": "2.0.2",
+                "migrationNotes": "https://github.com/kemiller2002/aegis/releases/tag/nuget:EchelonFoundry.Aegis.Core@2.0.2"
+              }
+            ],
+            "pinUpdates": [
+              {
+                "source": "foundations",
+                "path": ".echelon/foundations.json",
+                "line": 7,
+                "from": "1.0.0",
+                "to": "2.0.2"
+              }
+            ],
+            "command": null,
+            "declare": null
+          }
+        },
+        {
+          "component": "folio",
+          "pinned": "0.3.0",
+          "channel": "0.4.1",
+          "level": "info",
+          "nextStep": {
+            "version": "0.4.1",
+            "crosses": [
+              {
+                "version": "0.4.0",
+                "migrationNotes": "https://github.com/kemiller2002/folio/releases/tag/v0.4.0"
+              },
+              {
+                "version": "0.4.1",
+                "migrationNotes": "https://github.com/kemiller2002/folio/releases/tag/v0.4.1"
+              }
+            ],
+            "pinUpdates": [
+              {
+                "source": "foundations",
+                "path": ".echelon/foundations.json",
+                "line": 16,
+                "from": "0.3.0",
+                "to": "0.4.1"
+              }
+            ],
+            "command": null,
+            "declare": null
+          }
+        },
+        {
+          "component": "forma",
+          "pinned": "0.2.0",
+          "channel": "1.0.1",
+          "level": "fail",
+          "nextStep": {
+            "version": "0.3.0",
+            "crosses": [
+              {
+                "version": "0.3.0",
+                "migrationNotes": "https://github.com/kemiller2002/forma/releases/tag/v0.3.0"
+              }
+            ],
+            "pinUpdates": [
+              {
+                "source": "foundations",
+                "path": ".echelon/foundations.json",
+                "line": 12,
+                "from": "0.2.0",
+                "to": "0.3.0"
+              }
+            ],
+            "command": null,
+            "declare": null
+          }
+        },
+        {
+          "component": "limen",
+          "pinned": "0.6.1",
+          "channel": "0.9.1",
+          "level": "warn",
+          "nextStep": {
+            "version": "0.7.1",
+            "crosses": [
+              {
+                "version": "0.6.2",
+                "migrationNotes": "https://github.com/kemiller2002/limen/releases/tag/npm:@echelon-foundry/typescript-wasm-kernel@0.6.2"
+              },
+              {
+                "version": "0.7.0",
+                "migrationNotes": "https://github.com/kemiller2002/limen/releases/tag/v0.7.0"
+              },
+              {
+                "version": "0.7.1",
+                "migrationNotes": "https://github.com/kemiller2002/limen/releases/tag/v0.7.1"
+              }
+            ],
+            "pinUpdates": [
+              {
+                "source": "foundations",
+                "path": ".echelon/foundations.json",
+                "line": 21,
+                "from": "0.6.1",
+                "to": "0.7.1"
+              }
+            ],
+            "command": null,
+            "declare": null
+          }
+        },
+        {
+          "component": "ordo",
+          "pinned": "1.3.0",
+          "channel": "1.20.0",
+          "level": "warn",
+          "nextStep": {
+            "version": "1.4.2",
+            "crosses": [
+              {
+                "version": "1.4.0",
+                "migrationNotes": "https://github.com/kemiller2002/ordo/releases/tag/v1.4.0"
+              },
+              {
+                "version": "1.4.1",
+                "migrationNotes": "https://github.com/kemiller2002/ordo/releases/tag/v1.4.1"
+              },
+              {
+                "version": "1.4.2",
+                "migrationNotes": "https://github.com/kemiller2002/ordo/releases/tag/v1.4.2"
+              }
+            ],
+            "pinUpdates": [
+              {
+                "source": "foundations",
+                "path": ".echelon/foundations.json",
+                "line": 25,
+                "from": "1.3.0",
+                "to": "1.4.2"
+              }
+            ],
+            "command": null,
+            "declare": null
+          }
+        },
+        {
+          "component": "praxis",
+          "pinned": "3.1.4",
+          "channel": "3.26.0",
+          "level": "warn",
+          "nextStep": {
+            "version": "3.6.0",
+            "crosses": [
+              {
+                "version": "3.6.0",
+                "migrationNotes": "https://github.com/kemiller2002/praxis/releases/tag/v3.6.0"
+              }
+            ],
+            "pinUpdates": [
+              {
+                "source": "foundations",
+                "path": ".echelon/foundations.json",
+                "line": 29,
+                "from": "3.1.4",
+                "to": "3.6.0"
+              }
+            ],
+            "command": null,
+            "declare": null
+          }
+        }
+      ],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/signal",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [
+        "signal/vendor/nuget/EchelonFoundry.Arca.Core.0.7.1.nupkg",
+        "signal/vendor/nuget/EchelonFoundry.Arca.GitHub.0.7.1.nupkg",
+        "signal/vendor/nuget/EchelonFoundry.Arca.Limen.0.7.1.nupkg",
+        "signal/vendor/nuget/EchelonFoundry.Fides.0.2.0.nupkg",
+        "signal/vendor/nuget/EchelonFoundry.Fides.Arca.0.2.0.nupkg",
+        "signal/vendor/nuget/EchelonFoundry.Fides.Client.0.2.0.nupkg",
+        "signal/vendor/nuget/EchelonFoundry.Fides.Hosting.0.2.0.nupkg",
+        "signal/vendor/nuget/EchelonFoundry.Limen.Contract.0.9.0.nupkg",
+        "signal/vendor/nuget/EchelonFoundry.Limen.Guest.0.9.0.nupkg",
+        "signal/vendor/nuget/EchelonFoundry.Limen.Routing.0.9.0.nupkg",
+        "signal/vendor/nuget/EchelonFoundry.Limen.Store.0.9.0.nupkg"
+      ],
+      "unpinned": [
+        "limen None (signal/web-kernel/limen-wasm.js)"
+      ]
+    },
+    {
+      "repository": "kemiller2002/software-engineering",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/specula",
+      "conditorLevel": "fail",
+      "behind": [
+        {
+          "component": "forma",
+          "pinned": "0.13.0",
+          "channel": "1.0.1",
+          "level": "fail",
+          "nextStep": {
+            "version": "0.14.0",
+            "crosses": [
+              {
+                "version": "0.13.1",
+                "migrationNotes": "https://github.com/kemiller2002/forma/releases/tag/v0.13.1"
+              },
+              {
+                "version": "0.14.0",
+                "migrationNotes": "https://github.com/kemiller2002/forma/releases/tag/v0.14.0"
+              }
+            ],
+            "pinUpdates": [
+              {
+                "source": "package.json",
+                "path": "package.json",
+                "line": 22,
+                "from": "0.13.0",
+                "to": "0.14.0"
+              }
+            ],
+            "command": null,
+            "declare": "{ \"id\": \"forma\", \"version\": \"0.13.0\", \"required\": true }"
+          }
+        },
+        {
+          "component": "limen-fsharp",
+          "pinned": "0.9.1",
+          "channel": "0.9.0",
+          "level": "warn",
+          "nextStep": null
+        }
+      ],
+      "vendoredCopies": [
+        "specula/vendor/nuget/EchelonFoundry.Limen.Contract.0.9.1.nupkg",
+        "specula/vendor/nuget/EchelonFoundry.Limen.Guest.0.9.1.nupkg"
+      ],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/strata",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/summa",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [
+        "summa/vendor/nuget/EchelonFoundry.Arca.Core.0.7.1.nupkg",
+        "summa/vendor/nuget/EchelonFoundry.Arca.GitHub.0.7.1.nupkg",
+        "summa/vendor/nuget/EchelonFoundry.Arca.Limen.0.7.1.nupkg",
+        "summa/vendor/nuget/EchelonFoundry.Fides.0.2.0.nupkg",
+        "summa/vendor/nuget/EchelonFoundry.Fides.Arca.0.2.0.nupkg",
+        "summa/vendor/nuget/EchelonFoundry.Fides.Client.0.2.0.nupkg",
+        "summa/vendor/nuget/EchelonFoundry.Fides.Hosting.0.2.0.nupkg",
+        "summa/vendor/nuget/EchelonFoundry.Limen.Contract.0.9.0.nupkg",
+        "summa/vendor/nuget/EchelonFoundry.Limen.Guest.0.9.0.nupkg",
+        "summa/vendor/nuget/EchelonFoundry.Limen.Routing.0.9.0.nupkg",
+        "summa/vendor/nuget/EchelonFoundry.Limen.Store.0.9.0.nupkg"
+      ],
+      "unpinned": [
+        "limen None (summa/web-kernel/limen-wasm.js)"
+      ]
+    },
+    {
+      "repository": "kemiller2002/tekmerion",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/time-tracking-application",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/transitus",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/tutela",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/unbound",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/vigila",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/visual-engineering",
+      "conditorLevel": "ok",
+      "behind": [],
+      "vendoredCopies": [],
+      "unpinned": []
+    },
+    {
+      "repository": "kemiller2002/vitium",
+      "conditorLevel": "fail",
+      "behind": [
+        {
+          "component": "forma",
+          "pinned": "0.3.0",
+          "channel": "1.0.1",
+          "level": "fail",
+          "nextStep": {
+            "version": "0.4.1",
+            "crosses": [
+              {
+                "version": "0.4.1",
+                "migrationNotes": "https://github.com/kemiller2002/forma/releases/tag/v0.4.1"
+              }
+            ],
+            "pinUpdates": [
+              {
+                "source": "package.json",
+                "path": "package.json",
+                "line": 15,
+                "from": "0.3.0",
+                "to": "0.4.1"
+              }
+            ],
+            "command": null,
+            "declare": "{ \"id\": \"forma\", \"version\": \"0.3.0\", \"required\": true }"
+          }
+        },
+        {
+          "component": "ordo",
+          "pinned": "1.5.0",
+          "channel": "1.20.0",
+          "level": "warn",
+          "nextStep": {
+            "version": "1.6.0",
+            "crosses": [
+              {
+                "version": "1.6.0",
+                "migrationNotes": "https://github.com/kemiller2002/ordo/releases/tag/v1.6.0"
+              }
+            ],
+            "pinUpdates": [],
+            "command": "conditor upgrade --current --check --stepwise --registry \"/home/user/echelon-registry\" --channel echelon-current --resolved-set \"/home/user/echelon-registry/channels/echelon-current/linux-x64.json\" --resolved-set-sha256 4851c24d52cf3a7ef6dd2ccec26ef7a97c769dd06076b51dfede387c5a8cf8c9 --target \"/tmp/claude-0/s/089935512306/scratchpad/inventory/repos/vitium/\"",
+            "declare": null
+          }
+        },
+        {
+          "component": "praxis",
+          "pinned": "3.7.2",
+          "channel": "3.26.0",
+          "level": "warn",
+          "nextStep": {
+            "version": "3.9.1",
+            "crosses": [
+              {
+                "version": "3.9.1",
+                "migrationNotes": "https://github.com/kemiller2002/praxis/releases/tag/v3.9.1"
+              }
+            ],
+            "pinUpdates": [],
+            "command": "conditor upgrade --current --check --stepwise --registry \"/home/user/echelon-registry\" --channel echelon-current --resolved-set \"/home/user/echelon-registry/channels/echelon-current/linux-x64.json\" --resolved-set-sha256 4851c24d52cf3a7ef6dd2ccec26ef7a97c769dd06076b51dfede387c5a8cf8c9 --target \"/tmp/claude-0/s/089935512306/scratchpad/inventory/repos/vitium/\"",
+            "declare": null
+          }
+        }
+      ],
+      "vendoredCopies": [],
+      "unpinned": []
+    }
+  ]
+}
