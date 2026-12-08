@@ -2295,10 +2295,10 @@
       "description": null,
       "tags": [],
       "priority": "medium",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-08T13:53:29.776Z",
-      "updatedAt": "2026-12-08T13:53:34.334Z",
+      "updatedAt": "2026-12-08T13:55:52.595Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
