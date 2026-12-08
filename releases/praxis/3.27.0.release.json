@@ -1,0 +1,83 @@
+{
+  "schema": "echelon.release/v2",
+  "systemId": "praxis",
+  "version": "3.27.0",
+  "repository": "kemiller2002/praxis",
+  "tag": "v3.27.0",
+  "commit": "6bf2188ee1188538a0c8078fde17f18275876845",
+  "releaseStage": "stable",
+  "lifecycleState": "active",
+  "distributionClass": "self-contained-native-cli",
+  "executable": "praxis",
+  "compatibilityAliases": [
+    "ros"
+  ],
+  "provides": [
+    {
+      "id": "agent.identity",
+      "contractVersion": 1
+    },
+    {
+      "id": "engineering.metrics",
+      "contractVersion": 1
+    }
+  ],
+  "distributions": [
+    {
+      "mechanism": "github-release",
+      "package": null,
+      "url": "https://github.com/kemiller2002/praxis/releases/tag/v3.27.0"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "praxis-linux-x64.tar.gz",
+      "purpose": "executable",
+      "platform": "linux-x64",
+      "sha256": "d4d888ec1cbed589e6628381d683f6f5b0fe1c95a1f640b3a59145eb825ae275",
+      "mediaType": "application/gzip"
+    },
+    {
+      "name": "praxis-linux-musl-x64.tar.gz",
+      "purpose": "executable",
+      "platform": "linux-musl-x64",
+      "sha256": "e879e87518a5b8fefb9b581a7f3530917ac5691a6325300cac08e5067c42f825",
+      "mediaType": "application/gzip"
+    },
+    {
+      "name": "praxis-linux-arm64.tar.gz",
+      "purpose": "executable",
+      "platform": "linux-arm64",
+      "sha256": "d8347d8897ae51aed29c62f554cd3b89d0eeaf4d49afc284a7ada8c17cdbabee",
+      "mediaType": "application/gzip"
+    },
+    {
+      "name": "praxis-osx-x64.tar.gz",
+      "purpose": "executable",
+      "platform": "osx-x64",
+      "sha256": "22c7f022ceacb02c4cef6f2709ab3aa632caec1d3491f8107a00bd7e5f743c84",
+      "mediaType": "application/gzip"
+    },
+    {
+      "name": "praxis-osx-arm64.tar.gz",
+      "purpose": "executable",
+      "platform": "osx-arm64",
+      "sha256": "49885e9dd8aa17449c8997c92707ea9d754cab6de6f080b3e8cda1fa29433179",
+      "mediaType": "application/gzip"
+    },
+    {
+      "name": "praxis-win-x64.zip",
+      "purpose": "executable",
+      "platform": "win-x64",
+      "sha256": "4b55434155308d4be54db93ddbcfc0bce0514fb8f197eeb3cb938d8b3007cfa5",
+      "mediaType": "application/zip"
+    },
+    {
+      "name": "native-checksums.txt",
+      "purpose": "checksums",
+      "platform": null,
+      "sha256": "24f37b06fc9f033bd8a4106f4cf8b39e29d1679e97a333406b1f24db62d941bc",
+      "mediaType": "text/plain"
+    }
+  ]
+}
