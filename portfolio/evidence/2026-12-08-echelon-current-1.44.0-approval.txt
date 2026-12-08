@@ -1,0 +1,11 @@
+echelon-current 1.44.0 approval evidence (2026-12-08T14:02:40.817Z)
+set: sets/echelon-current/1.44.0.json sha256 9e0252972c98ac9a4ed7f73a80d2b65e5f512e3c58ee4312292e99f65437b0d7 (approved)
+channel linux-x64.json sha256 80854f5294ccf80c9b3607051e20b4e853c56510f5ff52046468ea3bac27d34a (= vendored set qualified in conditor#154)
+REG-RU-007 vs released Conditor v0.10.34: PASS https://github.com/kemiller2002/echelon-registry/actions/runs/48071093646/job/147510962363
+Conditor qualification: conditor#154 merged 8829ef4, released v0.10.34 (tag 05ad80d), registered echelon-registry#137
+local conformance:
+  validate-release-sets:   current: echelon-current@1.44.0 approved, 20 record(s), 5 self-tests
+  validate-release-metadata:   records carrying releasedAt or migrationNotes: 0
+  validate-manifest-references:   self-test: 3 findings on a tree with dangling references, as expected
+  validate-staleness-policy:   echelon-current declares a policy: false
+  validate-capability-pairing: Capability pairing PASS

@@ -1,0 +1,37 @@
+{
+  "schema": "echelon.release/v2",
+  "systemId": "folio",
+  "version": "0.4.3",
+  "repository": "kemiller2002/folio",
+  "tag": "v0.4.3",
+  "commit": "645c2685ec2ad346ebfbfa38ca914905e8515b9c",
+  "releaseStage": "stable",
+  "lifecycleState": "active",
+  "distributionClass": "web-package",
+  "executable": null,
+  "compatibilityAliases": [],
+  "provides": [],
+  "distributions": [
+    {
+      "mechanism": "github-release",
+      "package": "@echelon-foundry/print-components",
+      "url": "https://github.com/kemiller2002/folio/releases/tag/v0.4.3"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "echelon-foundry-print-components-0.4.3.tgz",
+      "purpose": "package",
+      "platform": null,
+      "sha256": "e5a30bce399602bc9b7f3d8f9940bf7297f9b7ddbbca09825f35bc3aad279518",
+      "mediaType": "application/gzip"
+    },
+    {
+      "name": "checksums.txt",
+      "purpose": "checksums",
+      "platform": null,
+      "sha256": "9c8fd6423f108e8e170f29d5c62d7aebd5cef97836b3cc08946a0d1a6ff08b9c",
+      "mediaType": "text/plain"
+    }
+  ]
+}
