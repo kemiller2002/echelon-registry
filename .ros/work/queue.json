@@ -2309,6 +2309,27 @@
       },
       "source": "manual",
       "sourceReference": null
+    },
+    {
+      "id": "WI-0109",
+      "title": "Register Conditor 0.10.34 (qualifies Praxis 3.27.0 and the echelon-current 1.44.0 kickoff set)",
+      "description": null,
+      "tags": [],
+      "priority": "medium",
+      "status": "complete",
+      "attachments": [],
+      "createdAt": "2026-12-08T13:53:29.776Z",
+      "updatedAt": "2026-12-08T13:55:52.595Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
     }
   ]
 }

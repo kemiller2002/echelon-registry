@@ -4,7 +4,7 @@
   "repository": "echelon-registry",
   "actor": "anthropic/claude-code",
   "startedAt": "2026-10-06T12:28:34.761Z",
-  "updatedAt": "2026-12-08T13:28:40.6950000\u002B00:00",
+  "updatedAt": "2026-12-08T13:55:52.595Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -4319,6 +4319,47 @@
         }
       },
       "completedAt": "2026-12-08T13:22:59.777Z"
+    },
+    {
+      "id": "WI-0109",
+      "type": "task",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "releases/conditor/0.10.34.release.json"
+        },
+        {
+          "type": "tests",
+          "path": "portfolio/evidence/2026-12-08-conditor-0.10.34-registration.txt"
+        }
+      ],
+      "updatedAt": "2026-12-08T13:55:52.595Z",
+      "telemetryExecutionIds": [
+        "EXE-20261208T135335499Z-c94816af"
+      ],
+      "latestCheckpoint": {
+        "id": "0809e4b5b49a728c03adc94d",
+        "recordedAt": "2026-12-08T13:55:51.045Z",
+        "executionId": "EXE-20261208T135335499Z-c94816af",
+        "repository": "echelon-registry",
+        "branch": "claude/register-conditor-0.10.34",
+        "commit": "7065dc4cfa0d089eba96a39607d22150f120da9a",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/echelon-registry.git"
+        },
+        "remoteBranch": "claude/register-conditor-0.10.34",
+        "remoteCommit": "7065dc4cfa0d089eba96a39607d22150f120da9a",
+        "summary": "Conditor 0.10.34 release record registered as byte copy; conformance passes",
+        "nextAction": "Open PR and merge after CI",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-08T13:55:52.595Z"
     }
   ]
 }
