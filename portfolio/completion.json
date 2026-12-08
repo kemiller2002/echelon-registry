@@ -1,0 +1,1023 @@
+{
+  "schema": "echelon.portfolio-completion/v1",
+  "classification": "public",
+  "program": {
+    "id": "PCP-001",
+    "updatedOn": "2026-12-08",
+    "coordination": "Each repository stays authoritative for its requirements, work items and evidence; this file projects them. Validate and render with tools/portfolio.",
+    "continuation": [
+      "build and test every not-assessed system and record its baseline",
+      "promote echelon-current after release intake (REG-RU-007)",
+      "register Vitium, Causa, Specula, Unbound, Knowledge Store and aevor-virtual or record why not",
+      "detect vendored Echelon copies in conditor drift"
+    ]
+  },
+  "systems": [
+    {
+      "system": "aegis",
+      "repository": "kemiller2002/aegis",
+      "deliveryType": "library",
+      "authentication": [
+        "library-no-direct-auth"
+      ],
+      "fidesIntegration": "not-applicable",
+      "baseline": {
+        "commit": "4accaa861f803a126e849a7b21748640636520c4",
+        "observedOn": "2026-12-08",
+        "observedBy": "local SDK 8.0.428 build+test and GitHub Actions on main (dotnet, dotnet-declared-sdk, quality, validate)",
+        "build": "pass",
+        "tests": {
+          "passed": 349,
+          "failed": 0
+        }
+      },
+      "requirements": "partial",
+      "implementation": "partial",
+      "acceptance": "incomplete",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [
+        {
+          "id": "AEG-CORE-033",
+          "class": "dependency",
+          "requirement": "declared fault boundaries are validated by Praxis",
+          "evidence": [
+            "kemiller2002/aegis:docs/aegis/REQUIREMENTS-STATUS.md"
+          ],
+          "dependencies": [
+            "praxis"
+          ],
+          "requiredInput": "Praxis validates aegis-boundaries.json",
+          "nextAction": "open a Praxis work item for boundary validation",
+          "usableWork": "declaration and BoundaryTests exist"
+        },
+        {
+          "id": "AEG-LOG-044",
+          "class": "dependency",
+          "requirement": "SDE/Ordo consumes persistence-state proposals",
+          "evidence": [
+            "kemiller2002/aegis:docs/aegis/REQUIREMENTS-STATUS.md"
+          ],
+          "dependencies": [
+            "ordo"
+          ],
+          "requiredInput": "an Ordo (formerly SDE) consumer for Aegis proposals",
+          "nextAction": "reconcile the SDE reference with Ordo and decide ownership",
+          "usableWork": "proposals are emitted"
+        },
+        {
+          "id": "AEG-DB-ADAPTERS",
+          "class": "dependency",
+          "requirement": "database Store.T adapters (AEG-LOG-010, AEG-LOG-037, AEG-ADD-052 enforcement)",
+          "evidence": [
+            "kemiller2002/aegis:research/decisions/DF-AEGIS-2026-DBBD--aegis-repository-scope.md"
+          ],
+          "requiredInput": "an owning system for database adapters (candidate: Arca or Strata)",
+          "nextAction": "record ownership in the Registry and create the adapter work item there",
+          "usableWork": "GitHub reference adapter"
+        },
+        {
+          "id": "WI-0013",
+          "class": "technical",
+          "requirement": "CI batching per Praxis GV-CI-BATCH-001 (issue #7)",
+          "evidence": [
+            "kemiller2002/aegis:.ros/work/queue.json"
+          ],
+          "requiredInput": "none",
+          "nextAction": "implement against build.yml, dokimos.yml, praxis-validation.yml; close PR #8 as obsolete"
+        }
+      ],
+      "evidence": [
+        "kemiller2002/aegis:.ros/executions/EXE-20261208T101017288Z-516c248b/evidence/test-results-2.trx",
+        "kemiller2002/aegis:docs/aegis/REQUIREMENTS-STATUS.md",
+        "nuget EchelonFoundry.Aegis.Core 2.0.2 nuspec repository commit 711e026"
+      ],
+      "release": {
+        "version": "2.0.2",
+        "location": "https://www.nuget.org/packages/EchelonFoundry.Aegis.Core/2.0.2"
+      }
+    },
+    {
+      "system": "arca",
+      "repository": "kemiller2002/arca",
+      "deliveryType": "library",
+      "authentication": [
+        "library-no-direct-auth"
+      ],
+      "fidesIntegration": "not-applicable",
+      "baseline": {
+        "commit": "ba3c77c3d4ee1282254bef1fe27d7c983ac14972",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "chrona",
+      "repository": "kemiller2002/chrona",
+      "deliveryType": "application",
+      "authentication": [
+        "authentication-required",
+        "admin-authentication-required"
+      ],
+      "fidesIntegration": "unknown",
+      "baseline": {
+        "commit": "9d0a3bc8ba2bb04b2110b4fed1e4b31fcedc3346",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "clarity-service",
+      "repository": "kemiller2002/clarity-service",
+      "deliveryType": "hosted-service",
+      "authentication": [],
+      "fidesIntegration": "unknown",
+      "baseline": {
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "unknown",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08"
+      },
+      "blockers": [
+        {
+          "id": "PCP-ACCESS-clarity-service",
+          "class": "missing-access",
+          "requirement": "inspect, build and verify the repository",
+          "evidence": [
+            "inventory 2026-12-08: git ls-remote refused through the session proxy"
+          ],
+          "requiredInput": "grant this program's agents read/push access to kemiller2002/clarity-service",
+          "nextAction": "re-run the inventory and baseline once access exists"
+        }
+      ],
+      "evidence": [],
+      "notes": "repository not reachable by the 2026-12-08 inventory; nothing about it is verified"
+    },
+    {
+      "system": "communication-engineering",
+      "repository": "kemiller2002/communication-engineering",
+      "deliveryType": "discipline",
+      "authentication": [
+        "local-cli-no-fides"
+      ],
+      "fidesIntegration": "not-applicable",
+      "baseline": {
+        "commit": "eb7ef981023c8a0d300677e736d07d114c868829",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "conditor",
+      "repository": "kemiller2002/conditor",
+      "deliveryType": "cli",
+      "authentication": [
+        "local-cli-no-fides",
+        "service-workload-identity"
+      ],
+      "fidesIntegration": "not-applicable",
+      "baseline": {
+        "commit": "76c7a91ada88c1985c0c654ac50f266b4c564ec7",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "dokimos",
+      "repository": "kemiller2002/dokimos",
+      "deliveryType": "cli",
+      "authentication": [
+        "local-cli-no-fides",
+        "public-anonymous"
+      ],
+      "fidesIntegration": "not-applicable",
+      "baseline": {
+        "commit": "3cbb1dfa7cfdb609b9dab7292251e965901ae081",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "echelon-theme",
+      "repository": "kemiller2002/echelon-design-system",
+      "deliveryType": "library",
+      "authentication": [
+        "library-no-direct-auth"
+      ],
+      "fidesIntegration": "not-applicable",
+      "baseline": {
+        "commit": "ffcaf9a51823f5f68a2e3b9794152488d0dedf3b",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "fides",
+      "repository": "kemiller2002/fides",
+      "deliveryType": "hosted-service",
+      "authentication": [
+        "mixed-public-protected",
+        "service-workload-identity"
+      ],
+      "fidesIntegration": "integrated",
+      "baseline": {
+        "commit": "11123bf082fa7e5aedf394e3e0415e98a3e673e6",
+        "observedOn": "2026-12-08",
+        "observedBy": "local SDK 10.0.404 build+test and GitHub Actions on PR #49 (14 checks)",
+        "build": "pass",
+        "tests": {
+          "passed": 753,
+          "failed": 0
+        }
+      },
+      "requirements": "partial",
+      "implementation": "partial",
+      "acceptance": "deployment-blocked",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [
+        {
+          "id": "FIDES-OPERATOR-CONFIG",
+          "class": "missing-operator-configuration",
+          "requirement": "production exchange deployment",
+          "evidence": [
+            "kemiller2002/fides:docs/hosting/AWS.md"
+          ],
+          "requiredInput": "per-environment GitHub App (expiring user tokens, callback URLs, Contents rw, Metadata r) with client id/secret; AWS account+region; exchange domain, ACM certificate, DNS; S3 package bucket; deploy identity with CAPABILITY_IAM; Secrets Manager secrets (client secret, binding key, sealing key); exchange configuration; alarm e-mail",
+          "nextAction": "operator supplies inputs, then run the documented deployment and smoke tests",
+          "usableWork": "release artifacts, deployment templates and validation tooling"
+        },
+        {
+          "id": "FIDES-LIVE-GITHUB",
+          "class": "missing-infrastructure",
+          "requirement": "verification against live GitHub (WI-0043, WI-0055, WI-0057, WI-0066)",
+          "evidence": [
+            "kemiller2002/fides:.ros/work/queue.json"
+          ],
+          "requiredInput": "a test GitHub App and account",
+          "nextAction": "run the live verification work items once a test App exists"
+        },
+        {
+          "id": "FIDES-LAMBDA-TIMEOUT",
+          "class": "technical",
+          "requirement": "sign-in completes within the exchange timeout",
+          "evidence": [
+            "review 2026-12-08: >=4 sequential GitHub calls at 10 s each vs 15 s Lambda timeout"
+          ],
+          "requiredInput": "none",
+          "nextAction": "bound total provider time below the function timeout and revoke on abort; add a test"
+        },
+        {
+          "id": "FIDES-ORG-MEMBERS-PERMISSION",
+          "class": "technical",
+          "requirement": "tenanted applications can list organization memberships",
+          "evidence": [
+            "kemiller2002/fides:docs/hosting/AWS.md says to grant no organization permissions"
+          ],
+          "requiredInput": "none",
+          "nextAction": "verify whether GET /user/memberships/orgs needs Members: read and correct the documentation"
+        }
+      ],
+      "evidence": [
+        "kemiller2002/fides#49",
+        "kemiller2002/fides:.ros/work/queue.json WI-0074"
+      ],
+      "release": {
+        "version": "0.3.0",
+        "location": "https://github.com/kemiller2002/fides/releases"
+      }
+    },
+    {
+      "system": "folio",
+      "repository": "kemiller2002/folio",
+      "deliveryType": "library",
+      "authentication": [
+        "library-no-direct-auth"
+      ],
+      "fidesIntegration": "not-applicable",
+      "baseline": {
+        "commit": "645c2685ec2ad346ebfbfa38ca914905e8515b9c",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "forma",
+      "repository": "kemiller2002/forma",
+      "deliveryType": "library",
+      "authentication": [
+        "library-no-direct-auth",
+        "public-anonymous"
+      ],
+      "fidesIntegration": "not-applicable",
+      "baseline": {
+        "commit": "598702c9821e8b142670368ef5949ccf8901e256",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "behind",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "forma-studio",
+      "repository": "kemiller2002/forma-studio",
+      "deliveryType": "application",
+      "authentication": [
+        "public-anonymous"
+      ],
+      "fidesIntegration": "not-applicable",
+      "baseline": {
+        "commit": "8cf78deaee806fde4a832145cda7a58d4b728c95",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "framework-templates",
+      "repository": "kemiller2002/Framework-templates",
+      "deliveryType": "discipline",
+      "authentication": [],
+      "fidesIntegration": "unknown",
+      "baseline": {
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "unknown",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08"
+      },
+      "blockers": [
+        {
+          "id": "PCP-ACCESS-framework-templates",
+          "class": "missing-access",
+          "requirement": "inspect, build and verify the repository",
+          "evidence": [
+            "inventory 2026-12-08: git ls-remote refused through the session proxy"
+          ],
+          "requiredInput": "grant this program's agents read/push access to kemiller2002/Framework-templates",
+          "nextAction": "re-run the inventory and baseline once access exists"
+        }
+      ],
+      "evidence": [],
+      "notes": "repository not reachable by the 2026-12-08 inventory; nothing about it is verified"
+    },
+    {
+      "system": "helix-note",
+      "repository": "kemiller2002/helix-note-application",
+      "deliveryType": "application",
+      "authentication": [],
+      "fidesIntegration": "unknown",
+      "baseline": {
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "unknown",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08"
+      },
+      "blockers": [
+        {
+          "id": "PCP-ACCESS-helix-note",
+          "class": "missing-access",
+          "requirement": "inspect, build and verify the repository",
+          "evidence": [
+            "inventory 2026-12-08: git ls-remote refused through the session proxy"
+          ],
+          "requiredInput": "grant this program's agents read/push access to kemiller2002/helix-note-application",
+          "nextAction": "re-run the inventory and baseline once access exists"
+        }
+      ],
+      "evidence": [],
+      "notes": "repository not reachable by the 2026-12-08 inventory; nothing about it is verified"
+    },
+    {
+      "system": "iter",
+      "repository": "kemiller2002/iter",
+      "deliveryType": "library",
+      "authentication": [
+        "library-no-direct-auth"
+      ],
+      "fidesIntegration": "not-applicable",
+      "baseline": {
+        "commit": "d0094ad5c8ab9b7bc3fb1d9718b805de7e97cc9f",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "limen",
+      "repository": "kemiller2002/limen",
+      "deliveryType": "library",
+      "authentication": [
+        "library-no-direct-auth"
+      ],
+      "fidesIntegration": "not-applicable",
+      "baseline": {
+        "commit": "3eac4206c2531ca932c94aaf646fbb45d4fb674f",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "behind",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "limen-fsharp",
+      "repository": "kemiller2002/limen",
+      "deliveryType": "library",
+      "authentication": [
+        "library-no-direct-auth"
+      ],
+      "fidesIntegration": "not-applicable",
+      "baseline": {
+        "commit": "3eac4206c2531ca932c94aaf646fbb45d4fb674f",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "behind",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "mercatus",
+      "repository": "kemiller2002/mercatus",
+      "deliveryType": "application",
+      "authentication": [
+        "local-cli-no-fides"
+      ],
+      "fidesIntegration": "not-applicable",
+      "baseline": {
+        "commit": "52665453892b7174e07dadfc1c20ddbeb29577d6",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "ordo",
+      "repository": "kemiller2002/ordo",
+      "deliveryType": "cli",
+      "authentication": [
+        "local-cli-no-fides"
+      ],
+      "fidesIntegration": "not-applicable",
+      "baseline": {
+        "commit": "ced30e37b7cf8b5df1a9083f4d3a1d37bbdb5910",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "percepta",
+      "repository": "kemiller2002/percepta",
+      "deliveryType": "cli",
+      "authentication": [
+        "local-cli-no-fides",
+        "library-no-direct-auth"
+      ],
+      "fidesIntegration": "not-applicable",
+      "baseline": {
+        "commit": "3a9e03f41f03520776d73ce80b7cec8dd301d9db",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "percepta-semantic",
+      "repository": "kemiller2002/percepta",
+      "deliveryType": "library",
+      "authentication": [
+        "library-no-direct-auth"
+      ],
+      "fidesIntegration": "not-applicable",
+      "baseline": {
+        "commit": "3a9e03f41f03520776d73ce80b7cec8dd301d9db",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "praxis",
+      "repository": "kemiller2002/praxis",
+      "deliveryType": "cli",
+      "authentication": [
+        "local-cli-no-fides",
+        "service-workload-identity"
+      ],
+      "fidesIntegration": "not-applicable",
+      "baseline": {
+        "commit": "1ddcb55229a5e8d1901186640eaf254a34ed2a3a",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "behind",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "project-administration",
+      "repository": "kemiller2002/project-administration",
+      "deliveryType": "website",
+      "authentication": [
+        "public-anonymous",
+        "local-cli-no-fides",
+        "service-workload-identity"
+      ],
+      "fidesIntegration": "not-applicable",
+      "baseline": {
+        "commit": "8ce2e368586cfb38bf4fa72a84504df710959230",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "ros-worker-daemon",
+      "repository": "kemiller2002/ROS-WorkerDaemon",
+      "deliveryType": "hosted-service",
+      "authentication": [],
+      "fidesIntegration": "unknown",
+      "baseline": {
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "unknown",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08"
+      },
+      "blockers": [
+        {
+          "id": "PCP-ACCESS-ros-worker-daemon",
+          "class": "missing-access",
+          "requirement": "inspect, build and verify the repository",
+          "evidence": [
+            "inventory 2026-12-08: git ls-remote refused through the session proxy"
+          ],
+          "requiredInput": "grant this program's agents read/push access to kemiller2002/ROS-WorkerDaemon",
+          "nextAction": "re-run the inventory and baseline once access exists"
+        }
+      ],
+      "evidence": [],
+      "notes": "repository not reachable by the 2026-12-08 inventory; nothing about it is verified"
+    },
+    {
+      "system": "signal",
+      "repository": "kemiller2002/signal",
+      "deliveryType": "application",
+      "authentication": [
+        "mixed-public-protected",
+        "admin-authentication-required"
+      ],
+      "fidesIntegration": "unknown",
+      "baseline": {
+        "commit": "20afb0f699539168b24405bf3ea0c8a2ffc30ada",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "strata",
+      "repository": "kemiller2002/strata",
+      "deliveryType": "library",
+      "authentication": [
+        "library-no-direct-auth"
+      ],
+      "fidesIntegration": "not-applicable",
+      "baseline": {
+        "commit": "df8aeecc5e8d23d88515b10082d139f5ab02592a",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "summa",
+      "repository": "kemiller2002/summa",
+      "deliveryType": "application",
+      "authentication": [
+        "authentication-required"
+      ],
+      "fidesIntegration": "unknown",
+      "baseline": {
+        "commit": "969acd1da260a5405e6e94cdcd036fac0e4526b5",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "summa-contracts",
+      "repository": "kemiller2002/summa",
+      "deliveryType": "library",
+      "authentication": [
+        "library-no-direct-auth"
+      ],
+      "fidesIntegration": "not-applicable",
+      "baseline": {
+        "commit": "969acd1da260a5405e6e94cdcd036fac0e4526b5",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "tekmerion",
+      "repository": "kemiller2002/tekmerion",
+      "deliveryType": "application",
+      "authentication": [
+        "local-cli-no-fides",
+        "public-anonymous"
+      ],
+      "fidesIntegration": "not-applicable",
+      "baseline": {
+        "commit": "a45afa47460f8a403b149d43dcff0b5388f83a55",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "tutela",
+      "repository": "kemiller2002/tutela",
+      "deliveryType": "cli",
+      "authentication": [
+        "local-cli-no-fides"
+      ],
+      "fidesIntegration": "not-applicable",
+      "baseline": {
+        "commit": "b06c2b95f8a806eadd7c77c8eb50012a851e9cb7",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "vigila",
+      "repository": "kemiller2002/vigila",
+      "deliveryType": "application",
+      "authentication": [
+        "authentication-required"
+      ],
+      "fidesIntegration": "pending",
+      "baseline": {
+        "commit": "54b2b1566967915851d2dfefa54a163fa042a81e",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    },
+    {
+      "system": "visual-engineering",
+      "repository": "kemiller2002/visual-engineering",
+      "deliveryType": "discipline",
+      "authentication": [
+        "local-cli-no-fides"
+      ],
+      "fidesIntegration": "not-applicable",
+      "baseline": {
+        "commit": "9ff02ac7c9ee23d7eeb2ef5a4b665a426ec42f19",
+        "observedOn": "2026-12-08",
+        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
+        "build": "not-run"
+      },
+      "requirements": "unknown",
+      "implementation": "unknown",
+      "acceptance": "not-assessed",
+      "modernization": {
+        "status": "current",
+        "channel": "echelon-current 1.43.0",
+        "observedOn": "2026-12-08",
+        "driftReport": "conditor drift --json (conditor main@76c7a91)"
+      },
+      "blockers": [],
+      "evidence": []
+    }
+  ],
+  "sessions": [
+    {
+      "date": "2026-12-08",
+      "workItems": [
+        "aegis:WI-0012",
+        "fides:WI-0074",
+        "echelon-registry:WI-0102"
+      ],
+      "pullRequests": [
+        "kemiller2002/aegis#31 merged",
+        "kemiller2002/fides#49 merged"
+      ],
+      "decisions": [],
+      "releases": [],
+      "deployments": [],
+      "blockersOpened": [
+        "fides:FIDES-OPERATOR-CONFIG"
+      ],
+      "nextActions": [
+        "promote echelon-current",
+        "modernize drifting consumers"
+      ]
+    }
+  ]
+}
