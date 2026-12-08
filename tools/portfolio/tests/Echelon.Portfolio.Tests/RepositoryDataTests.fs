@@ -54,3 +54,13 @@ let ``generated markdown views are current`` () =
 
     check "portfolio/repositories.json" "portfolio/generated/repositories.md" Render.repositoriesMarkdown
     check "portfolio/initiatives.json" "portfolio/generated/initiatives.md" Render.initiativesMarkdown
+    check "portfolio/completion.json" "portfolio/generated/completion.md" Completion.markdown
+
+[<Fact>]
+let ``committed completion program passes its gates`` () =
+    let program, parse = Completion.parse (load "portfolio/completion.json")
+    let systems = Schema.parseSystems (load "registry/systems-v2.json")
+    let errors =
+        parse @ Completion.all (DateOnly(2026, 12, 8)) systems program
+        |> List.filter (fun d -> d.Severity = Domain.Blocking)
+    Assert.True(List.isEmpty errors, sprintf "%A" errors)

@@ -72,13 +72,31 @@ let private metrics (p: Portfolio) =
         n provisional (n - provisional) p.PrivateAggregateCount (List.length p.Initiatives)
         (List.length p.Initiatives - List.length withNon)
 
+/// The completion program is optional until a repository adopts it; once
+/// portfolio/completion.json exists it is validated with everything else.
+let private completionDiagnostics root today (systems: SystemIdentity list) =
+    let path = Path.Combine(root, "portfolio/completion.json")
+
+    if not (File.Exists path) then
+        []
+    else
+        match read path |> Result.bind parseObject with
+        | Error e -> [ diagnostic "CP001" Blocking "portfolio/completion.json" e ]
+        | Ok doc ->
+            let program, parseDiags = Completion.parse doc
+            parseDiags @ Completion.all today systems program
+
 let private validate root today =
     match loadPortfolio root with
     | Error e ->
         eprintfn "error: %s" e
         2
     | Ok(portfolio, parseDiags) ->
-        let diags = parseDiags @ Rules.all today portfolio
+        let diags =
+            parseDiags
+            @ Rules.all today portfolio
+            @ completionDiagnostics root today portfolio.Systems
+
         diags |> List.iter print
         metrics portfolio
         if Rules.hasErrors diags then 1 else 0
@@ -89,6 +107,10 @@ let private renderAll root check =
     let outputs =
         [ "portfolio/repositories.json", "portfolio/generated/repositories.md", Render.repositoriesMarkdown
           "portfolio/initiatives.json", "portfolio/generated/initiatives.md", Render.initiativesMarkdown ]
+        @ (if File.Exists(p "portfolio/completion.json") then
+               [ "portfolio/completion.json", "portfolio/generated/completion.md", Completion.markdown ]
+           else
+               [])
 
     let results =
         outputs

@@ -6,5 +6,6 @@
     <Compile Include="Rules.fs" />
     <Compile Include="Projection.fs" />
     <Compile Include="Render.fs" />
+    <Compile Include="Completion.fs" />
   </ItemGroup>
 </Project>

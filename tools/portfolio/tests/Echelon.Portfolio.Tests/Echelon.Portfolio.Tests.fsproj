@@ -7,6 +7,7 @@
     <Compile Include="RuleTests.fs" />
     <Compile Include="ProjectionTests.fs" />
     <Compile Include="PropertyTests.fs" />
+    <Compile Include="CompletionTests.fs" />
     <Compile Include="RepositoryDataTests.fs" />
   </ItemGroup>
   <ItemGroup>
