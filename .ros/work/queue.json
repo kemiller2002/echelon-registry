@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "repository": "echelon-registry",
-  "nextSeq": 102,
+  "nextSeq": 103,
   "items": [
     {
       "id": "WI-0001",
@@ -2152,6 +2152,27 @@
       "attachments": [],
       "createdAt": "2026-12-03T09:49:45.403Z",
       "updatedAt": "2026-12-03T09:52:58Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0102",
+      "title": "Register Praxis 3.26.1, Forma 1.3.1, Folio 0.4.3, Limen F# 0.9.1 and Echelon theme 1.1.3; propose echelon-current 1.44.0 with the REG-RU-007-eligible releases",
+      "description": null,
+      "tags": [],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-08T10:25:06.706Z",
+      "updatedAt": "2026-12-08T10:25:15Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
