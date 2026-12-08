@@ -107,3 +107,4 @@
 | WI-0102 | Portfolio completion program: evidence-gated completion projection (portfolio/completion.json) validated and rendered by tools/portfolio | complete |  | medium |
 | WI-0103 | Portfolio completion follow-up: correct the modernization snapshot by erratum and update Fides blockers | complete |  | medium |
 | WI-0104 | Register Conditor 0.10.33 (qualifies Praxis 3.26.1, Forma 1.3.1, Folio 0.4.3, Echelon theme 1.1.3) | complete |  | medium |
+| WI-0105 | Record build/test baselines for 26 not-assessed systems in the completion projection | complete |  | medium |

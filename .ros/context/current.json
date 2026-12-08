@@ -4,7 +4,7 @@
   "repository": "echelon-registry",
   "actor": "anthropic/claude-code",
   "startedAt": "2026-10-06T12:28:34.761Z",
-  "updatedAt": "2026-12-08T11:27:24.642Z",
+  "updatedAt": "2026-12-08T12:47:16.127Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -4185,6 +4185,47 @@
         }
       },
       "completedAt": "2026-12-08T11:27:24.642Z"
+    },
+    {
+      "id": "WI-0105",
+      "type": "task",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "portfolio/evidence/2026-12-08-baselines.json"
+        },
+        {
+          "type": "tests",
+          "path": "/tmp/claude-0/s/089935512306/scratchpad/wi0105/t.trx"
+        }
+      ],
+      "updatedAt": "2026-12-08T12:47:16.127Z",
+      "telemetryExecutionIds": [
+        "EXE-20261208T124709597Z-f76ed7ac"
+      ],
+      "latestCheckpoint": {
+        "id": "0fc5fd2ddbf068a0929605a9",
+        "recordedAt": "2026-12-08T12:47:12.624Z",
+        "executionId": "EXE-20261208T124709597Z-f76ed7ac",
+        "repository": "echelon-registry",
+        "branch": "claude/portfolio-baselines",
+        "commit": "89ee859f5ea73cd8add1205c79128574c1d082d2",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/echelon-registry.git"
+        },
+        "remoteBranch": "claude/portfolio-baselines",
+        "remoteCommit": "89ee859f5ea73cd8add1205c79128574c1d082d2",
+        "summary": "baselines recorded in completion.json with evidence file",
+        "nextAction": "complete and open PR",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-08T12:47:16.127Z"
     }
   ]
 }
