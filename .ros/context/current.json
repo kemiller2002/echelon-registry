@@ -4,7 +4,7 @@
   "repository": "echelon-registry",
   "actor": "anthropic/claude-code",
   "startedAt": "2026-10-06T12:28:34.761Z",
-  "updatedAt": "2026-12-08T13:55:52.595Z",
+  "updatedAt": "2026-12-08T14:04:10.604Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -4271,10 +4271,19 @@
     {
       "id": "WI-0108",
       "type": "task",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-08T13:28:40.695Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "sets/echelon-current/1.44.0.json"
+        },
+        {
+          "type": "tests",
+          "path": "portfolio/evidence/2026-12-08-echelon-current-1.44.0-approval.txt"
+        }
+      ],
+      "updatedAt": "2026-12-08T14:04:10.604Z",
       "telemetryExecutionIds": [
         "EXE-20261208T132841489Z-69e1a2b9"
       ],
@@ -4297,7 +4306,8 @@
           "status": "verified",
           "mechanism": "git-remote-observation"
         }
-      }
+      },
+      "completedAt": "2026-12-08T14:04:10.604Z"
     },
     {
       "id": "WI-0107",

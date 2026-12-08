@@ -110,5 +110,5 @@
 | WI-0105 | Record build/test baselines for 26 not-assessed systems in the completion projection | complete |  | medium |
 | WI-0106 | Withdraw the false FORMA-CI-SITE-BUILD blocker | complete |  | medium |
 | WI-0107 | Register Praxis 3.27.0 (completion-gate negative controls, shared release v2) | complete |  | medium |
-| WI-0108 | Cut echelon-current 1.44.0 (replaces #130): register Praxis 3.26.1, Forma 1.3.1, Folio 0.4.3, Limen F# 0.9.1, Echelon theme 1.1.3; select Fides 0.3.0, Dokimos 0.12.0, Strata 0.1.2, Limen F# 0.9.1 | active |  | medium |
+| WI-0108 | Cut echelon-current 1.44.0 (replaces #130): register Praxis 3.26.1, Forma 1.3.1, Folio 0.4.3, Limen F# 0.9.1, Echelon theme 1.1.3; select Fides 0.3.0, Dokimos 0.12.0, Strata 0.1.2, Limen F# 0.9.1 | complete |  | medium |
 | WI-0109 | Register Conditor 0.10.34 (qualifies Praxis 3.27.0 and the echelon-current 1.44.0 kickoff set) | complete |  | medium |
