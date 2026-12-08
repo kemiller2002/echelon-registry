@@ -109,4 +109,4 @@
 | WI-0104 | Register Conditor 0.10.33 (qualifies Praxis 3.26.1, Forma 1.3.1, Folio 0.4.3, Echelon theme 1.1.3) | complete |  | medium |
 | WI-0105 | Record build/test baselines for 26 not-assessed systems in the completion projection | complete |  | medium |
 | WI-0106 | Withdraw the false FORMA-CI-SITE-BUILD blocker | complete |  | medium |
-| WI-0107 | Register Praxis 3.27.0 (completion-gate negative controls, shared release v2) | ready |  | medium |
+| WI-0107 | Register Praxis 3.27.0 (completion-gate negative controls, shared release v2) | complete |  | medium |
