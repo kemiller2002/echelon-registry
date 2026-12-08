@@ -1,0 +1,11 @@
+{
+  "schema": "echelon.portfolio-evidence-erratum/v1",
+  "classification": "public",
+  "recordedOn": "2026-12-08",
+  "corrects": "portfolio/evidence/2026-12-08-modernization-snapshot.json",
+  "field": "method",
+  "statement": "Conditor does not detect vendored copies; those rows are scan-only.",
+  "correction": "The statement is wrong. Conditor.Core NugetFeed.loadAll/verify checks each vendor/nuget feed against its conditor.nuget-feed-lock and the Registry sha256 digests, and it detected a deliberately tampered package in a negative control run on 2026-12-08. The vendoredCopies rows remain file-scan findings; Conditor's feed verification is a separate, stronger check. Copied limen-wasm.js files are application glue, not vendored components.",
+  "followUp": "kemiller2002/fides vendor/nuget/limen-fsharp.lock is hand-written (WI-0031) and omits EchelonFoundry.Limen.Store; Conditor feed verification reports it non-canonical. Recorded as blocker FIDES-FEED-LOCK in portfolio/completion.json.",
+  "originalUnchanged": true
+}
