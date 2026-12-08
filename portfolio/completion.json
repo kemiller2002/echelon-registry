@@ -302,12 +302,12 @@
       ],
       "fidesIntegration": "integrated",
       "baseline": {
-        "commit": "11123bf082fa7e5aedf394e3e0415e98a3e673e6",
+        "commit": "7e47e99d2045415132d39d4ca4d0ee1f2eb72042",
         "observedOn": "2026-12-08",
-        "observedBy": "local SDK 10.0.404 build+test and GitHub Actions on PR #49 (14 checks)",
+        "observedBy": "GitHub Actions on PR #50 (15 checks) and the agent build at dc24d7d, merged as 7e47e99",
         "build": "pass",
         "tests": {
-          "passed": 753,
+          "passed": 783,
           "failed": 0
         }
       },
@@ -343,16 +343,6 @@
           "nextAction": "run the live verification work items once a test App exists"
         },
         {
-          "id": "FIDES-LAMBDA-TIMEOUT",
-          "class": "technical",
-          "requirement": "sign-in completes within the exchange timeout",
-          "evidence": [
-            "review 2026-12-08: >=4 sequential GitHub calls at 10 s each vs 15 s Lambda timeout"
-          ],
-          "requiredInput": "none",
-          "nextAction": "bound total provider time below the function timeout and revoke on abort; add a test"
-        },
-        {
           "id": "FIDES-FEED-LOCK",
           "class": "technical",
           "requirement": "vendored Limen F# feed is canonical and Conditor-verifiable",
@@ -367,7 +357,8 @@
       "evidence": [
         "kemiller2002/fides#49",
         "kemiller2002/fides:.ros/work/queue.json WI-0074",
-        "GitHub REST docs: GET /user/memberships/orgs needs no permissions for GitHub App user tokens (FIDES-ORG-MEMBERS-PERMISSION closed; kemiller2002/fides#50 cites it in docs/hosting/AWS.md)"
+        "GitHub REST docs: GET /user/memberships/orgs needs no permissions for GitHub App user tokens (FIDES-ORG-MEMBERS-PERMISSION closed; kemiller2002/fides#50 cites it in docs/hosting/AWS.md)",
+        "kemiller2002/fides#50 merged as 7e47e99: one exchange time budget below the Lambda timeout, revocation within a reserve (FIDES-LAMBDA-TIMEOUT closed; 783 passed, 0 failed; WI-0075)"
       ],
       "release": {
         "version": "0.3.0",
