@@ -1,0 +1,52 @@
+{
+  "schema": "echelon.release/v2",
+  "systemId": "limen-fsharp",
+  "version": "0.9.1",
+  "repository": "kemiller2002/limen",
+  "tag": "v0.9.1",
+  "commit": "743cdb9be8971c0a3a250906a6e2e112170dfae0",
+  "releaseStage": "stable",
+  "lifecycleState": "active",
+  "distributionClass": "nuget-library",
+  "executable": null,
+  "compatibilityAliases": [],
+  "provides": [],
+  "distributions": [
+    {
+      "mechanism": "github-release",
+      "url": "https://github.com/kemiller2002/limen/releases/tag/v0.9.1"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "EchelonFoundry.Limen.Contract.0.9.1.nupkg",
+      "purpose": "package",
+      "platform": null,
+      "sha256": "4d30d6e563b57163ff53a85a56537b924bbe757ae9b4e5ee36487d70613a73d2"
+    },
+    {
+      "name": "EchelonFoundry.Limen.Guest.0.9.1.nupkg",
+      "purpose": "package",
+      "platform": null,
+      "sha256": "58c3b32abc4ff8b0944c5c447ae74f0f971ec2885374dd5f8482acc4fa26993f"
+    },
+    {
+      "name": "EchelonFoundry.Limen.Routing.0.9.1.nupkg",
+      "purpose": "package",
+      "platform": null,
+      "sha256": "3aea16f67b43ef5edc2b7b55fea7b20f247d19d19ac5077064625b974ffb84ec"
+    },
+    {
+      "name": "EchelonFoundry.Limen.Store.0.9.1.nupkg",
+      "purpose": "package",
+      "platform": null,
+      "sha256": "816845b7aaf8578247e24fe92d6d02d500fa7ce762661fa5d8dffce949c1e696"
+    },
+    {
+      "name": "checksums.txt",
+      "purpose": "checksums",
+      "platform": null,
+      "sha256": "5a7b029750781c1dc0807c5d74f5289839ab0c56c9431017dfea39e122d33c9b"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "echelon.release/v2",
+  "systemId": "praxis",
+  "version": "3.26.1",
+  "repository": "kemiller2002/praxis",
+  "tag": "v3.26.1",
+  "commit": "ca0a2fa2a23685937b20a53b0c3fdfd7644be58d",
+  "releaseStage": "stable",
+  "lifecycleState": "active",
+  "distributionClass": "self-contained-native-cli",
+  "executable": "praxis",
+  "compatibilityAliases": [
+    "ros"
+  ],
+  "provides": [
+    {
+      "id": "agent.identity",
+      "contractVersion": 1
+    },
+    {
+      "id": "engineering.metrics",
+      "contractVersion": 1
+    }
+  ],
+  "distributions": [
+    {
+      "mechanism": "github-release",
+      "url": "https://github.com/kemiller2002/praxis/releases/tag/v3.26.1"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "native-checksums.txt",
+      "purpose": "checksums",
+      "platform": null,
+      "sha256": "9d528ddc456658b326c6afb4467174ae7169a799cc78d5ccb9270df633864204"
+    },
+    {
+      "name": "praxis-linux-arm64.tar.gz",
+      "purpose": "executable",
+      "platform": "linux-arm64",
+      "sha256": "0b6ccda2fbd41156da3a004fc0556b2ae5e98a19a771622a0afff2e1feb475ea"
+    },
+    {
+      "name": "praxis-linux-musl-x64.tar.gz",
+      "purpose": "executable",
+      "platform": "linux-musl-x64",
+      "sha256": "c3bceac74982939e5b9e58b389482c39690bc83a463be1a9215bd18c03c3363d"
+    },
+    {
+      "name": "praxis-linux-x64.tar.gz",
+      "purpose": "executable",
+      "platform": "linux-x64",
+      "sha256": "eab0c9ec4643c479cc518677c3e4db5c47703511ffa80cf6cb05a394dd8f4f4d"
+    },
+    {
+      "name": "praxis-osx-arm64.tar.gz",
+      "purpose": "executable",
+      "platform": "osx-arm64",
+      "sha256": "45c45df91008cd11cf538f9adaaeaaeb3950d7a8edcbd8ad90459543f4068a2f"
+    },
+    {
+      "name": "praxis-osx-x64.tar.gz",
+      "purpose": "executable",
+      "platform": "osx-x64",
+      "sha256": "a2983fdaf134f94745642de51927b5da4b6de66dd29014c0009c5a0677c9032c"
+    },
+    {
+      "name": "praxis-win-x64.zip",
+      "purpose": "executable",
+      "platform": "win-x64",
+      "sha256": "d455b984c1aca16512146aa4a4df49049f0b08132777f041fb93f574bfdf748b"
+    }
+  ]
+}

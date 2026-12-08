@@ -322,6 +322,12 @@
       "sha256": "c5bf0df99823aaf1f3d2fc0f11f56cc92f266952df4733e32f18719a56f9b285"
     },
     {
+      "systemId": "dokimos",
+      "version": "0.12.0",
+      "manifest": "releases/dokimos/0.12.0.release.json",
+      "sha256": "e932ac1bf8922c142a881f1a1f85d12dad7c33af0c252f598f22e4d6d415820e"
+    },
+    {
       "systemId": "visual-engineering",
       "version": "1.0.0",
       "manifest": "releases/visual-engineering/1.0.0.release.json",
@@ -502,6 +508,12 @@
       "sha256": "262bf735e8af934a5d104cad910e34d55e8ffcf310696f8604560bc73eb8ab04"
     },
     {
+      "systemId": "strata",
+      "version": "0.1.2",
+      "manifest": "releases/strata/0.1.2.release.json",
+      "sha256": "440b4dc3da770d3e38d0374ae6f03874095b9110b41cf89d76f1b2cd553bfdcf"
+    },
+    {
       "systemId": "arca",
       "version": "0.1.0",
       "manifest": "releases/arca/0.1.0.release.json",
@@ -574,6 +586,12 @@
       "sha256": "0ef2204d8ec298e6d930ce11d66629794486a5e31367959d7f9dbd39468b6a2a"
     },
     {
+      "systemId": "fides",
+      "version": "0.3.0",
+      "manifest": "releases/fides/0.3.0.release.json",
+      "sha256": "9df28fecd436a288cf5baefe85fa9d003fd8116bdfce1d1a034ba1b92df0137d"
+    },
+    {
       "systemId": "summa-contracts",
       "version": "0.1.0",
       "manifest": "releases/summa-contracts/0.1.0.release.json",
@@ -608,14 +626,20 @@
       "version": "0.9.0",
       "manifest": "releases/limen-fsharp/0.9.0.release.json",
       "sha256": "d8aec120fdaff6bb2a9dcd6e4d79b8a92d69f8cc0227de1c6b7166c6c3b8ce3a"
+    },
+    {
+      "systemId": "limen-fsharp",
+      "version": "0.9.1",
+      "manifest": "releases/limen-fsharp/0.9.1.release.json",
+      "sha256": "c16f68bb8338a008f304f8ad110e3434dc3d4e9e12fa27ff07676182c7a486ca"
     }
   ],
   "profiles": [
     {
       "id": "echelon-current",
-      "version": "1.43.0",
+      "version": "1.44.0",
       "manifest": "profiles/echelon-current.profile.json",
-      "sha256": "4b4f2c6b865a5ef83c0bc30adb1f752332dc8c7fda0551d7f52fa1bd05d68c3e"
+      "sha256": "f0c67f5c0090b51a477f7507ac228ed0f23a5f1dd416e8333b5fcb250775d8ce"
     }
   ]
 }

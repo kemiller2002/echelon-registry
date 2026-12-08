@@ -2,8 +2,8 @@
   "schema": "echelon.resolved-release-set/v1",
   "profile": {
     "id": "echelon-current",
-    "version": "1.43.0",
-    "sha256": "4b4f2c6b865a5ef83c0bc30adb1f752332dc8c7fda0551d7f52fa1bd05d68c3e"
+    "version": "1.44.0",
+    "sha256": "f0c67f5c0090b51a477f7507ac228ed0f23a5f1dd416e8333b5fcb250775d8ce"
   },
   "platform": "osx-arm64",
   "resolver": {
@@ -11,7 +11,7 @@
     "version": "0.1.0"
   },
   "catalogSnapshot": {
-    "sha256": "1f584946d69819dfa1983260b7a13cd3c819dd3a42bf1618a5ec18cdc11c82d4"
+    "sha256": "c93aba610c2790794bb922ea51658e34b4275995e38feefb4614b8f48d18b61b"
   },
   "components": [
     {
@@ -162,10 +162,10 @@
       "systemId": "dokimos",
       "role": "repository-lifecycle",
       "required": true,
-      "version": "0.11.1",
+      "version": "0.12.0",
       "repository": "kemiller2002/dokimos",
-      "tag": "dokimos-v0.11.1",
-      "commit": "fecbe0c51dda4d87a78e43a034c38c00e6045c7b",
+      "tag": "dokimos-v0.12.0",
+      "commit": "3cbb1dfa7cfdb609b9dab7292251e965901ae081",
       "releaseStage": "stable",
       "lifecycleState": "active",
       "distributionClass": "self-contained-native-cli",
@@ -176,25 +176,25 @@
       },
       "releaseManifest": {
         "schema": "echelon.release/v2",
-        "sha256": "c5bf0df99823aaf1f3d2fc0f11f56cc92f266952df4733e32f18719a56f9b285"
+        "sha256": "e932ac1bf8922c142a881f1a1f85d12dad7c33af0c252f598f22e4d6d415820e"
       },
       "distribution": {
         "mechanism": "github-release",
         "package": null,
-        "url": "https://github.com/kemiller2002/dokimos/releases/tag/dokimos-v0.11.1"
+        "url": "https://github.com/kemiller2002/dokimos/releases/tag/dokimos-v0.12.0"
       },
       "artifacts": [
         {
           "name": "dokimos-osx-arm64.tar.gz",
           "purpose": "executable",
           "platform": "osx-arm64",
-          "sha256": "e77ae0c9b538f3b046fa2c93e7edb5fb610f02a1f02fe0955551366d0f0175b0"
+          "sha256": "c1d813626d54be06c1a69be8260a5ece6bea6f088a5b065f0e67f2ece74032be"
         },
         {
           "name": "dokimos-checksums.txt",
           "purpose": "checksums",
           "platform": null,
-          "sha256": "c3b301b8c3678a0d335cf5412e86705cca4ddf3f797e32743525432fd1783a40"
+          "sha256": "a64e69666b7632e6cc5007772c78ce65244c7d996b93d5fd72ee444b108d97e5"
         },
         {
           "name": "LICENSE",
@@ -442,10 +442,10 @@
       "systemId": "strata",
       "role": "repository-lifecycle",
       "required": false,
-      "version": "0.1.1",
+      "version": "0.1.2",
       "repository": "kemiller2002/strata",
-      "tag": "v0.1.1",
-      "commit": "f650d91e2930dfcbe82a1d2c52d8c5245e0f9996",
+      "tag": "v0.1.2",
+      "commit": "df8aeecc5e8d23d88515b10082d139f5ab02592a",
       "releaseStage": "stable",
       "lifecycleState": "active",
       "distributionClass": "self-contained-native-cli",
@@ -456,25 +456,25 @@
       },
       "releaseManifest": {
         "schema": "echelon.release/v2",
-        "sha256": "262bf735e8af934a5d104cad910e34d55e8ffcf310696f8604560bc73eb8ab04"
+        "sha256": "440b4dc3da770d3e38d0374ae6f03874095b9110b41cf89d76f1b2cd553bfdcf"
       },
       "distribution": {
         "mechanism": "github-release",
         "package": null,
-        "url": "https://github.com/kemiller2002/strata/releases/tag/v0.1.1"
+        "url": "https://github.com/kemiller2002/strata/releases/tag/v0.1.2"
       },
       "artifacts": [
         {
           "name": "strata-osx-arm64.tar.gz",
           "purpose": "executable",
           "platform": "osx-arm64",
-          "sha256": "e0f50e7d792e72aff320d6cf4b082d0e5842ee6e89e5b82aea3bfea626ad8e69"
+          "sha256": "89406506cb630aabd62b82b3bd6ec2a8dd8478ef163305cd3fc0c8ee2cc236f2"
         },
         {
           "name": "native-checksums.txt",
           "purpose": "checksums",
           "platform": null,
-          "sha256": "fc42113dfbeb48f361cd2b402c1a3a5dbdcd3c38c35034e2856544f7d618a1fe"
+          "sha256": "f8975a6b4aec55806c55584e4feb72fb150691972ddf92d5acbf9757a5255a6f"
         }
       ]
     },
@@ -530,53 +530,59 @@
       "systemId": "fides",
       "role": "project-binding",
       "required": false,
-      "version": "0.2.0",
+      "version": "0.3.0",
       "repository": "kemiller2002/fides",
-      "tag": "v0.2.0",
-      "commit": "dea13cef62b0bd34e2d4295659b4965da87f2698",
+      "tag": "v0.3.0",
+      "commit": "c15e9c00c49b2f242eb8d280253c7cbdba9f43d1",
       "releaseStage": "stable",
       "lifecycleState": "active",
       "distributionClass": "nuget-library",
       "executable": null,
       "releaseManifest": {
         "schema": "echelon.release/v2",
-        "sha256": "0ef2204d8ec298e6d930ce11d66629794486a5e31367959d7f9dbd39468b6a2a"
+        "sha256": "9df28fecd436a288cf5baefe85fa9d003fd8116bdfce1d1a034ba1b92df0137d"
       },
       "distribution": {
         "mechanism": "github-release",
         "package": null,
-        "url": "https://github.com/kemiller2002/fides/releases/tag/v0.2.0"
+        "url": "https://github.com/kemiller2002/fides/releases/tag/v0.3.0"
       },
       "artifacts": [
         {
-          "name": "EchelonFoundry.Fides.0.2.0.nupkg",
+          "name": "EchelonFoundry.Fides.0.3.0.nupkg",
           "purpose": "package",
           "platform": null,
-          "sha256": "ee557e9285894d898f6a727b8ced968fc08c6f73bc8b3cc86bc5f5c669a31863"
+          "sha256": "7fd9ccc9e322b1037872328921898a4a6951c2ef160954eccdd0d3638f51e945"
         },
         {
-          "name": "EchelonFoundry.Fides.Arca.0.2.0.nupkg",
+          "name": "EchelonFoundry.Fides.Arca.0.3.0.nupkg",
           "purpose": "package",
           "platform": null,
-          "sha256": "c7c8df26a47d49f0385d39f1614d03837671e7b6c071baa399cab910bb42b84b"
+          "sha256": "72383596a71dd95e11ac5ae24db462c887f94ad14bda9d10e181a93452f86181"
         },
         {
-          "name": "EchelonFoundry.Fides.Client.0.2.0.nupkg",
+          "name": "EchelonFoundry.Fides.Client.0.3.0.nupkg",
           "purpose": "package",
           "platform": null,
-          "sha256": "b65efb1357cd10fcf2d9a2e2080e24cb2f488c470ba8802e6d4a578628936e95"
+          "sha256": "a057e209304a8e1af344f01a83f4cbb47140de906eccac7499bf37385a2bb75c"
         },
         {
-          "name": "EchelonFoundry.Fides.Hosting.0.2.0.nupkg",
+          "name": "EchelonFoundry.Fides.Hosting.0.3.0.nupkg",
           "purpose": "package",
           "platform": null,
-          "sha256": "53f8126e8b74002d71bd2ae539640951c5a103bcf2c6e17d33a527d75128f944"
+          "sha256": "395fca1f9ecdd36db3931f3ceed39cb66ef3bae838e4cf8cad23dc9b63238a7f"
+        },
+        {
+          "name": "fides-sbom.cdx.json",
+          "purpose": "sbom",
+          "platform": null,
+          "sha256": "272dcd356d74ecf11ff2ae9f2b6931debe9eb4a771e876bdd6e9a3614e8d3620"
         },
         {
           "name": "checksums.txt",
           "purpose": "checksums",
           "platform": null,
-          "sha256": "a32e49303d650afa60cd51f860732216afb633c103f0c4ce0cbf76c93592378d"
+          "sha256": "1463928ef1e9cc79081a1753638d901f32eec3e389539457b4b811f62ec3233a"
         }
       ]
     },
@@ -620,53 +626,53 @@
       "systemId": "limen-fsharp",
       "role": "project-binding",
       "required": false,
-      "version": "0.9.0",
+      "version": "0.9.1",
       "repository": "kemiller2002/limen",
-      "tag": "v0.9.0",
-      "commit": "96eb75fb5c5aeea41f59e7476d76e143dc35a759",
+      "tag": "v0.9.1",
+      "commit": "743cdb9be8971c0a3a250906a6e2e112170dfae0",
       "releaseStage": "stable",
       "lifecycleState": "active",
       "distributionClass": "nuget-library",
       "executable": null,
       "releaseManifest": {
         "schema": "echelon.release/v2",
-        "sha256": "d8aec120fdaff6bb2a9dcd6e4d79b8a92d69f8cc0227de1c6b7166c6c3b8ce3a"
+        "sha256": "c16f68bb8338a008f304f8ad110e3434dc3d4e9e12fa27ff07676182c7a486ca"
       },
       "distribution": {
         "mechanism": "github-release",
         "package": null,
-        "url": "https://github.com/kemiller2002/limen/releases/tag/v0.9.0"
+        "url": "https://github.com/kemiller2002/limen/releases/tag/v0.9.1"
       },
       "artifacts": [
         {
-          "name": "EchelonFoundry.Limen.Contract.0.9.0.nupkg",
+          "name": "EchelonFoundry.Limen.Contract.0.9.1.nupkg",
           "purpose": "package",
           "platform": null,
-          "sha256": "1db1ec2c19f45331b31fc0d13a876259e12efa4de7509f6ee4939567984c2817"
+          "sha256": "4d30d6e563b57163ff53a85a56537b924bbe757ae9b4e5ee36487d70613a73d2"
         },
         {
-          "name": "EchelonFoundry.Limen.Guest.0.9.0.nupkg",
+          "name": "EchelonFoundry.Limen.Guest.0.9.1.nupkg",
           "purpose": "package",
           "platform": null,
-          "sha256": "8d626c5c63d4695b866bcddc7893c7661fc495f307519d597f0e7199196be388"
+          "sha256": "58c3b32abc4ff8b0944c5c447ae74f0f971ec2885374dd5f8482acc4fa26993f"
         },
         {
-          "name": "EchelonFoundry.Limen.Routing.0.9.0.nupkg",
+          "name": "EchelonFoundry.Limen.Routing.0.9.1.nupkg",
           "purpose": "package",
           "platform": null,
-          "sha256": "278e3f221cd98aaec3bf0b3069bc222a1554eababaf66931e8baa6c2fb7561a0"
+          "sha256": "3aea16f67b43ef5edc2b7b55fea7b20f247d19d19ac5077064625b974ffb84ec"
         },
         {
-          "name": "EchelonFoundry.Limen.Store.0.9.0.nupkg",
+          "name": "EchelonFoundry.Limen.Store.0.9.1.nupkg",
           "purpose": "package",
           "platform": null,
-          "sha256": "ce71b5bbdc38704615c212b4a5955467598ed97c8d9982a9b8bac0b6b4b7bc8d"
+          "sha256": "816845b7aaf8578247e24fe92d6d02d500fa7ce762661fa5d8dffce949c1e696"
         },
         {
           "name": "checksums.txt",
           "purpose": "checksums",
           "platform": null,
-          "sha256": "91983b9587c4fdafc0aef079db8690ae0f31d9cde025fff0483b1c4515f44e35"
+          "sha256": "5a7b029750781c1dc0807c5d74f5289839ab0c56c9431017dfea39e122d33c9b"
         }
       ]
     },
@@ -737,7 +743,7 @@
       "requires": {
         "systemId": "dokimos",
         "range": "\u003E=0.7.0",
-        "selected": "0.11.1"
+        "selected": "0.12.0"
       }
     }
   ]
