@@ -1,0 +1,519 @@
+{
+  "schema": "echelon.portfolio-baseline-evidence/v1",
+  "classification": "public",
+  "observedOn": "2026-12-08",
+  "method": "Each system's canonical CI build and test steps were run in an isolated cloud container from a shallow clone of its default branch at the commit shown (no pushes, no remote changes). Build is 'pass' only when the canonical build command exited 0. Test counts come from TRX where produced, otherwise from the runner's own summary. Suites that could not complete (missing Firefox/WebKit, Playwright-pinned Chromium 1194, ghostscript, full git history, remote installers, publish steps, or a 15-minute cap) are listed per system and their counts are not included. Environment deviations: npm ci with Node 22 where CI uses npm install or Node 24.",
+  "systems": [
+    {
+      "system": "arca",
+      "repository": "kemiller2002/arca",
+      "commit": "ba3c77c3d4ee1282254bef1fe27d7c983ac14972",
+      "build": "pass",
+      "tests": {
+        "passed": 415,
+        "failed": 0,
+        "skipped": 0
+      },
+      "testOutcome": "pass",
+      "failures": [],
+      "skippedSuites": [],
+      "notes": "CI build-and-test.yml: build + test with --logger trx added. Pack/release steps not run."
+    },
+    {
+      "system": "iter",
+      "repository": "kemiller2002/iter",
+      "commit": "d0094ad5c8ab9b7bc3fb1d9718b805de7e97cc9f",
+      "build": "pass",
+      "tests": {
+        "passed": 10,
+        "failed": 0,
+        "skipped": 0
+      },
+      "testOutcome": "pass",
+      "failures": [],
+      "skippedSuites": [],
+      "notes": "Iter.Tests is a dependency-free runner invoked by dotnet test; no TRX is produced (the --logger trx flag is accepted but writes nothing). Counts read from the runner summary line in the log. measure-size/pack steps not run."
+    },
+    {
+      "system": "strata",
+      "repository": "kemiller2002/strata",
+      "commit": "df8aeecc5e8d23d88515b10082d139f5ab02592a",
+      "build": "pass",
+      "tests": {
+        "passed": 848,
+        "failed": 0,
+        "skipped": 0
+      },
+      "testOutcome": "pass",
+      "failures": [],
+      "skippedSuites": [],
+      "notes": "Live PostgreSQL tests ran against a local PostgreSQL 16 cluster (scram-sha-256, as in CI service) created under /var/lib/postgresql/echelon-baseline-pg because the scratchpad path is not traversable by the postgres user. A first run against a trust-auth cluster failed 1 test (wrong-password test cannot fail under trust auth) and a second hit a crashed server; both superseded runs are kept as evidence (logs/strata-test-trustauth.log, logs/strata-test-pgcrash.log, trx/strata-trustauth). Architecture/docs checks passed; budget-ratchet check is PR-only and was not run."
+    },
+    {
+      "system": "limen",
+      "repository": "kemiller2002/limen",
+      "commit": "3eac4206c2531ca932c94aaf646fbb45d4fb674f",
+      "build": "pass",
+      "tests": {
+        "passed": 1076,
+        "failed": 0,
+        "skipped": 0
+      },
+      "testOutcome": "pass",
+      "failures": [],
+      "skippedSuites": [
+        "ci.yml guest-engines (Rust wasm32 + browser smoke:guests/security/packs) and store-webkit jobs: not run (WebKit not installed; wasm32 Rust target not attempted)",
+        "check:scope / core-budget --verify-reference jobs: need full git history (shallow clone)",
+        "release-manifest generation/validation: release step"
+      ],
+      "notes": "Main CI job: npm ci, test:cli (TRX), build:cli, npm run check (TAP 910 node tests plus F# site engine runners that print pass/fail without counts), smoke:site:wasm (real google-chrome, passed), npm pack --dry-run (re-runs check via prepack, passed). `dotnet workload restore` ran as part of build:site:wasm."
+    },
+    {
+      "system": "limen-fsharp",
+      "repository": "kemiller2002/limen",
+      "commit": "3eac4206c2531ca932c94aaf646fbb45d4fb674f",
+      "build": "pass",
+      "tests": {
+        "passed": 650,
+        "failed": 0,
+        "skipped": 1
+      },
+      "testOutcome": "pass",
+      "failures": [],
+      "skippedSuites": [],
+      "notes": "Separate copy of the same limen commit. Ran the CI guest-bindings job (contract:check, test:guests: F#, C#, Rust bindings, sessions, F# conformance libraries, pressure) and the F# packages job (build, pack:nuget, check:nuget clean-room consumer) - all exit 0. Counts are summed from heterogeneous runner summary lines (vectors/scenario steps/cases count as passed; \"unsupported\" counts as skipped); the guest pressure runner prints PASS lines without a total and is not counted."
+    },
+    {
+      "system": "forma",
+      "repository": "kemiller2002/forma",
+      "commit": "598702c9821e8b142670368ef5949ccf8901e256",
+      "build": "pass",
+      "tests": {
+        "passed": 1723,
+        "failed": 0,
+        "skipped": 1
+      },
+      "testOutcome": "pass",
+      "failures": [
+        "CI defect: validate-forma-feature.yml calls `npm run site:build:only`, which does not exist in package.json (npm error Missing script); site:test then failed 20/53 because the site was not built. Re-run after `npm run site:build` passed 67/67 (that run is the one counted)."
+      ],
+      "skippedSuites": [
+        "Playwright firefox and webkit projects (only Chromium preinstalled; ran --project=chromium)",
+        "forma-site-validation webkit config and ui:conformance not run",
+        "reconcile/release/publish workflows (write or publish)"
+      ],
+      "notes": "CI uses `npm install --ignore-scripts=false` and Node 24; per instructions npm ci (lockfile present) and Node 22 were used. Browser suites ran against the preinstalled Playwright Chromium (/opt/pw-browsers, revision 1243, matching playwright 1.63.0); CI `playwright install` steps were skipped as instructed."
+    },
+    {
+      "system": "echelon-theme",
+      "repository": "kemiller2002/echelon-design-system",
+      "commit": "ffcaf9a51823f5f68a2e3b9794152488d0dedf3b",
+      "build": "pass",
+      "tests": {
+        "passed": 164,
+        "failed": 2,
+        "skipped": 9
+      },
+      "testOutcome": "fail",
+      "failures": [
+        "render: forced colours: borders kept (span.echelon-chip)",
+        "render: forced colours: no brand colour painted (app bar, chips, forma-button, panels keep brand colours under forced-colors)"
+      ],
+      "skippedSuites": [
+        "the 6 skips in the discover run need FORMA_SRC/FORMA_ALL_CSS and are covered by the dedicated theme and forma-hooks steps; 3 skips remain in the REQUIRE_FORMA theme-tests run"
+      ],
+      "notes": "validate.yml jobs validate, theme (pinned Forma v1.0.0 cloned and commit-checked), render (Forma 1.0.1 forma-all.css downloaded from the public release, sha256 verified; tests/visual npm ci --ignore-scripts; preinstalled Chromium) and forma-parity (Forma v0.14.0 clone + release assets) were run. Python 3.13 instead of CI 3.12. Build = theme rebuild --check and package validator. Render results: logs/eds-render/results.json."
+    },
+    {
+      "system": "folio",
+      "repository": "kemiller2002/folio",
+      "commit": "645c2685ec2ad346ebfbfa38ca914905e8515b9c",
+      "build": "pass",
+      "tests": {
+        "passed": 46,
+        "failed": 0,
+        "skipped": 1
+      },
+      "testOutcome": "fail (npm test aborted: Firefox/ghostscript unavailable)",
+      "failures": [
+        "npm test exit 1: browserType.launch: Executable does not exist at /opt/pw-browsers/firefox-1543 (environment, not code)"
+      ],
+      "skippedSuites": [
+        "npm test aborted at tests/run-machine-operability-tests.mjs: hardcodes Firefox (not installed); FOLIO_BROWSER=chromium honoured only by some runners",
+        "run-print-experiments, run-profile-fixture-tests, run-journal-fixture-tests: need Firefox",
+        "run-diagram-projection-tests, run-forma-icon-print-tests: need ghostscript (gs) which CI apt-installs; not installed here",
+        "ui:conformance and webkit/firefox site browser checks not run"
+      ],
+      "notes": "Runners executed individually after the abort: tutela-security-record, report-fixture and forma-icon tests passed; site:test:browser passed in Chromium (FOLIO_BROWSER=chromium). Counted: TAP suites only (runtime-version, ui-conformance rules, site-build); runner scripts print no counts. Browser suites ran against the preinstalled Playwright Chromium (/opt/pw-browsers, revision 1243, matching playwright 1.63.0); CI `playwright install` steps were skipped as instructed."
+    },
+    {
+      "system": "dokimos",
+      "repository": "kemiller2002/dokimos",
+      "commit": "3cbb1dfa7cfdb609b9dab7292251e965901ae081",
+      "build": "pass",
+      "tests": {
+        "passed": 750,
+        "failed": 0,
+        "skipped": 0
+      },
+      "testOutcome": "pass",
+      "failures": [],
+      "skippedSuites": [
+        "quality-gate composite action (./actions/quality-gate) not executed",
+        "action-install job (package source mapping) and site-validation job not run",
+        "ratchet baseline diff: needs base SHA history"
+      ],
+      "notes": "ci.yml build-test-gate: restore, build (log captured), identity conformance, test (TRX), validate-package (packed tool installs and reports 0.12.0), ratchet check (Verdict pass)."
+    },
+    {
+      "system": "conditor",
+      "repository": "kemiller2002/conditor",
+      "commit": "76c7a91ada88c1985c0c654ac50f266b4c564ec7",
+      "build": "pass",
+      "tests": {
+        "passed": 1802,
+        "failed": 0,
+        "skipped": 0
+      },
+      "testOutcome": "pass",
+      "failures": [],
+      "skippedSuites": [
+        "ordo-integrity-gate-qualification and chrona-praxis-lifecycle-qualification jobs: download real Ordo/Praxis/Chrona releases from GitHub and install them; not run"
+      ],
+      "notes": "Conditor.Tests is a custom runner (no TRX); counts are PASS/FAIL lines in its output (\"All Conditor tests passed.\"). CLI plan smoke, component schema conformance (jsonschema 4.26.0 in a venv) and Indy Init preset smoke steps passed."
+    },
+    {
+      "system": "tutela",
+      "repository": "kemiller2002/tutela",
+      "commit": "b06c2b95f8a806eadd7c77c8eb50012a851e9cb7",
+      "build": "pass",
+      "tests": {
+        "passed": 381,
+        "failed": 0,
+        "skipped": 0
+      },
+      "testOutcome": "pass",
+      "failures": [],
+      "skippedSuites": [
+        "Detect protected trust-root changes: needs base commit history (shallow clone)"
+      ],
+      "notes": "tutela-foundation.yml foundation job, all other run steps exit 0 (artifact validation, solution membership, build with warnings-as-errors, F# gate tests, Python oracle, CLI e2e, secret scan, traceability, lifecycle/pack checks, posture gates). The secret-scan and traceability steps write /tmp/tutela-*.json as the workflow specifies."
+    },
+    {
+      "system": "mercatus",
+      "repository": "kemiller2002/mercatus",
+      "commit": "52665453892b7174e07dadfc1c20ddbeb29577d6",
+      "build": "pass",
+      "tests": {
+        "passed": 92,
+        "failed": 0,
+        "skipped": 0
+      },
+      "testOutcome": "pass",
+      "failures": [],
+      "skippedSuites": [],
+      "notes": "build-and-test.yml (TRX added) plus repository-validation.yml modernization-gate and validate jobs. conditor-drift/echelon-foundations/limen-verify governance workflows not run."
+    },
+    {
+      "system": "summa",
+      "repository": "kemiller2002/summa",
+      "commit": "969acd1da260a5405e6e94cdcd036fac0e4526b5",
+      "build": "pass",
+      "tests": {
+        "passed": 790,
+        "failed": 0,
+        "skipped": 0
+      },
+      "testOutcome": "pass",
+      "failures": [],
+      "skippedSuites": [],
+      "notes": "build.yml build job end to end (npm ci, restore, build, test with TRX, forma-color, check:limen, build:wasm, playwright test incl. UI conformance). wasm-tools workload is not installed; WASM publish succeeds without AOT/relink optimisation. Browser suites ran against the preinstalled Playwright Chromium (/opt/pw-browsers, revision 1243, matching playwright 1.63.0); CI `playwright install` steps were skipped as instructed."
+    },
+    {
+      "system": "summa-contracts",
+      "repository": "kemiller2002/summa",
+      "commit": "969acd1da260a5405e6e94cdcd036fac0e4526b5",
+      "build": "pass",
+      "tests": {
+        "passed": 64,
+        "failed": 0,
+        "skipped": 0
+      },
+      "testOutcome": "pass",
+      "failures": [],
+      "skippedSuites": [
+        "release-contract manifest generation and Registry-schema validation; publish job (GitHub release)"
+      ],
+      "notes": "Separate copy of the summa commit. contracts-release.yml version job (simulated pull_request event) + build job: build, test (canonical console-check exit 0; TRX from a re-run with --logger trx), pack with VERSION=0.1.0. First pack attempt failed only because VERSION (a needs.version output) was unset; superseded."
+    },
+    {
+      "system": "signal",
+      "repository": "kemiller2002/signal",
+      "commit": "20afb0f699539168b24405bf3ea0c8a2ffc30ada",
+      "build": "pass",
+      "tests": {
+        "passed": 749,
+        "failed": 0,
+        "skipped": 0
+      },
+      "testOutcome": "timeout",
+      "failures": [
+        "playwright (partial, before timeout): respondent.spec.js:148 EXCEPTION ULI-L05 best-worst rows collapse at 320px/200% text",
+        "playwright (partial): ui-conformance-layout.spec.js:107 ULI-L05/L09 assessment results - locator.check timeout, label.forma-ordinal-option intercepts pointer events"
+      ],
+      "skippedSuites": [
+        "npx playwright test (216 tests, 1 worker): TIMEOUT at the 15-minute cap after ~194 tests; no reporter summary was written, so its counts are not included"
+      ],
+      "notes": "build.yml: coverage matrix check, restore, build, test (TRX), check:limen, build:wasm, ui:conformance:unit all exit 0. Browser step recorded as timeout. Browser suites ran against the preinstalled Playwright Chromium (/opt/pw-browsers, revision 1243, matching playwright 1.63.0); CI `playwright install` steps were skipped as instructed."
+    },
+    {
+      "system": "chrona",
+      "repository": "kemiller2002/chrona",
+      "commit": "9d0a3bc8ba2bb04b2110b4fed1e4b31fcedc3346",
+      "build": "pass",
+      "tests": {
+        "passed": 648,
+        "failed": 7,
+        "skipped": 0
+      },
+      "testOutcome": "fail",
+      "failures": [
+        "playwright.visual.config.js: 6 screenshot comparisons failed (every screen / candidates / sign-in at desktop and phone width)",
+        "Chrona.Tests.MeasurementIndexTests.every commit the measurement index names is in the repository's history",
+        "[chromium] › tests/visual/screens.spec.js:73:5 › at desktop width › every screen keeps its look",
+        "[chromium] › tests/visual/screens.spec.js:126:5 › at desktop width › the candidates keep their look",
+        "[chromium] › tests/visual/screens.spec.js:177:5 › at desktop width › the sign-in page keeps its look",
+        "[chromium] › tests/visual/screens.spec.js:73:5 › at phone width › every screen keeps its look ─",
+        "[chromium] › tests/visual/screens.spec.js:126:5 › at phone width › the candidates keep their look",
+        "[chromium] › tests/visual/screens.spec.js:177:5 › at phone width › the sign-in page keeps its look"
+      ],
+      "skippedSuites": [
+        "ui-conformance job re-runs the same 114-test Playwright suite (passed 114, exit 0); only its node evidence tests are counted to avoid double counting"
+      ],
+      "notes": "The 1 dotnet failure (MeasurementIndexTests: every commit the measurement index names is in history) is caused by the shallow clone; CI checks out with full history for this test. Steps 7-18 were run with START=7 after the test step stopped the job. A first ui-conformance attempt failed only because orphaned http.server processes from the signal timeout held port 4321 (logs/chrona-ui-conformance-s8-portconflict.log); superseded. Browser suites ran against the preinstalled Playwright Chromium (/opt/pw-browsers, revision 1243, matching playwright 1.63.0); CI `playwright install` steps were skipped as instructed."
+    },
+    {
+      "system": "vigila",
+      "repository": "kemiller2002/vigila",
+      "commit": "54b2b1566967915851d2dfefa54a163fa042a81e",
+      "build": "pass",
+      "tests": {
+        "passed": 322,
+        "failed": 0,
+        "skipped": 1
+      },
+      "testOutcome": "pass",
+      "failures": [],
+      "skippedSuites": [
+        "ui-conformance job re-runs the same Playwright suite (27 passed, 1 skipped, exit 0); not double counted"
+      ],
+      "notes": "build.yml build + ui-conformance jobs, all exit 0. Browser suites ran against the preinstalled Playwright Chromium (/opt/pw-browsers, revision 1243, matching playwright 1.63.0); CI `playwright install` steps were skipped as instructed."
+    },
+    {
+      "system": "ordo",
+      "repository": "kemiller2002/ordo",
+      "commit": "ced30e37b7cf8b5df1a9083f4d3a1d37bbdb5910",
+      "build": "pass",
+      "tests": {
+        "passed": 997,
+        "failed": 0,
+        "skipped": 0
+      },
+      "testOutcome": "pass",
+      "failures": [],
+      "skippedSuites": [
+        "./praxis registry check / validate: the ./praxis wrapper pipes a remote installer script into sh and installs into ~/.echelon; not run",
+        "native-release manifest generation, release publish and published-asset smoke steps"
+      ],
+      "notes": "praxis-validation.yml dotnet test steps (Complexity, Churn, Ordo, Construction; TRX added), native-release.yml build (distribution: npm run build), native bundle and local installer smoke test, and Sde.Core.Tests (distribution npm test target) all exit 0. publish.yml is gated off (vars.NPM_PUBLISH_ENABLED)."
+    },
+    {
+      "system": "percepta",
+      "repository": "kemiller2002/percepta",
+      "commit": "3a9e03f41f03520776d73ce80b7cec8dd301d9db",
+      "build": "pass",
+      "tests": {
+        "passed": 11,
+        "failed": 0,
+        "skipped": 0
+      },
+      "testOutcome": "pass",
+      "failures": [],
+      "skippedSuites": [
+        "install-browser step (equivalent of playwright install) skipped; doctor found the preinstalled Chromium and all browser steps ran"
+      ],
+      "notes": "percepta-core.yml test job steps 2-19 all exit 0 (builds, Core tests, Indy Init contract compile, doctor, adversarial experiment, binding browser tests, verify-app negative proofs, compile, fail-closed proof, visual baselines, rendered verify, status). Percepta.Core.Tests prints \"all checks passed\" without a count, so it is not counted; only the binding runner (11 checks) has a count."
+    },
+    {
+      "system": "percepta-semantic",
+      "repository": "kemiller2002/percepta",
+      "commit": "3a9e03f41f03520776d73ce80b7cec8dd301d9db",
+      "build": "pass",
+      "tests": null,
+      "testOutcome": "not-applicable",
+      "failures": [],
+      "skippedSuites": [
+        "adversarial job is the same experiment run in the percepta component (exit 0); win/osx RIDs and the no-.NET consumer smoke (apt-get on a bare image) not run",
+        "release attestation"
+      ],
+      "notes": "Separate copy of the percepta commit. percepta-semantic-build.yml package (distribution/percepta-semantic/package.sh linux-x64) and start-check (archive starts without DOTNET_ROLL_FORWARD, reports percepta 0.4.0+3a9e03f, artifact-metadata written) exit 0. No unit-test suite of its own."
+    },
+    {
+      "system": "tekmerion",
+      "repository": "kemiller2002/tekmerion",
+      "commit": "a45afa47460f8a403b149d43dcff0b5388f83a55",
+      "build": "pass",
+      "tests": {
+        "passed": 369,
+        "failed": 0,
+        "skipped": 0
+      },
+      "testOutcome": "pass",
+      "failures": [],
+      "skippedSuites": [
+        "tekmerion-slice browser navigation step (installs playwright@1.56.1 and its Chromium) not run",
+        "validate-research ui-conformance job (playwright install) not run",
+        "lifecycle runtimes job (build:all for every platform) not run"
+      ],
+      "notes": "lifecycle.yml package job, validate-research.yml validate job and tekmerion-slice.yml (ingest twice, byte-identical builds, baseline measurement) all exit 0. dotnet counts from a TRX re-run of lifecycle:test (canonical run exit 0); vitest counts from research:test reporter."
+    },
+    {
+      "system": "project-administration",
+      "repository": "kemiller2002/project-administration",
+      "commit": "8ce2e368586cfb38bf4fa72a84504df710959230",
+      "build": "pass",
+      "tests": {
+        "passed": 33,
+        "failed": 0,
+        "skipped": 0
+      },
+      "testOutcome": "partial: Playwright browser suite blocked (pinned playwright 1.56.1 needs Chromium 1194, not preinstalled)",
+      "failures": [],
+      "skippedSuites": [
+        "knowledge.yml portal browser check and ui-conformance: pinned playwright 1.56.1 needs chromium_headless_shell-1194, not preinstalled (exit 1, environment)"
+      ],
+      "notes": "installations.yml build-test job (build, test, projection check, receiving-system smoke) and knowledge.yml validate/build steps exit 0."
+    },
+    {
+      "system": "communication-engineering",
+      "repository": "kemiller2002/communication-engineering",
+      "commit": "eb7ef981023c8a0d300677e736d07d114c868829",
+      "build": "pass",
+      "tests": {
+        "passed": 20,
+        "failed": 0,
+        "skipped": 0
+      },
+      "testOutcome": "partial: Playwright browser suite blocked (pinned playwright 1.56.1 needs Chromium 1194, not preinstalled)",
+      "failures": [],
+      "skippedSuites": [
+        "ui-conformance: pinned playwright 1.56.1 needs chromium_headless_shell-1194, not preinstalled (exit 1, environment)",
+        "publish-research-site/release workflows"
+      ],
+      "notes": "communication-engineering-lifecycle.yml (context validate, lifecycle tests, packed-artifact exercise, pack dry run) and build-research-site.yml build job exit 0."
+    },
+    {
+      "system": "visual-engineering",
+      "repository": "kemiller2002/visual-engineering",
+      "commit": "9ff02ac7c9ee23d7eeb2ef5a4b665a426ec42f19",
+      "build": "pass",
+      "tests": {
+        "passed": 272,
+        "failed": 0,
+        "skipped": 0
+      },
+      "testOutcome": "pass",
+      "failures": [],
+      "skippedSuites": [],
+      "notes": "build-visual-engineering-tool.yml (dotnet, package, packed-artifact: 194/194 checks with VE_TOOL_VERSION=1.0.0-ci.1.1 / VE_CONTEXT_VERSION=0.1.1 standing in for the CI run-number versions; without them the packed check fails 1/194 on the 0.0.0-dev changelog entry), validate-research.yml, application-polish.yml and theme-measure.yml all exit 0. INCIDENT: the first validate-research pass ran its `npx playwright-core install --with-deps chromium` step (my skip filter missed playwright-core); it ran apt-get update and upgraded libasound2/libasound2-data system-wide and registered a link in /opt/pw-browsers/.links (removed); no browser was downloaded. Logs of that pass are in logs/superseded; the re-run skipped the step."
+    },
+    {
+      "system": "forma-studio",
+      "repository": "kemiller2002/forma-studio",
+      "commit": "8cf78deaee806fde4a832145cda7a58d4b728c95",
+      "build": "pass",
+      "tests": {
+        "passed": 216,
+        "failed": 0,
+        "skipped": 0
+      },
+      "testOutcome": "pass",
+      "failures": [],
+      "skippedSuites": [
+        "./ros registry check / validate / verify --strict (Echelon lifecycle state): Praxis governance, needs the remote Praxis installer; not run"
+      ],
+      "notes": "No lockfile: npm install --ignore-scripts as in CI. `npx @echelon-foundry/visual-engineering@1.0.1 init` fetched from npm. Engine build/tests, HTML determinism, WASM app build, app:test (80 Chromium tests), ULI conformance, requirements/schema validation, marketing site build all exit 0. Browser suites ran against the preinstalled Playwright Chromium (/opt/pw-browsers, revision 1243, matching playwright 1.63.0); CI `playwright install` steps were skipped as instructed."
+    },
+    {
+      "system": "praxis",
+      "repository": "kemiller2002/praxis",
+      "commit": "1ddcb55229a5e8d1901186640eaf254a34ed2a3a",
+      "build": "pass",
+      "tests": {
+        "passed": 4,
+        "failed": 0,
+        "skipped": 0
+      },
+      "testOutcome": "timeout",
+      "failures": [],
+      "skippedSuites": [
+        "F# tests (Praxis.Tests.dll, main suite): TIMEOUT at the 15-minute cap; 1542 PASS lines and 0 FAIL lines had been printed, but the runner summary line was never written, so no count is reported for it",
+        "pinned-release-validate job (installs the pinned Praxis release) and worker-checklists matrix not run",
+        "checkout-unchanged step skipped after the timeout (git status was clean when checked afterwards)"
+      ],
+      "notes": "praxis-validation.yml validate job: restore, build, Dokimos 0.7.0 provisioned from its public GitHub release (sha256 verified), main F# suite timed out, then browser suite (google-chrome, 4/4), architecture check, registry check, validate and ros alias all exit 0. Counted tests are the browser suite only. A host-side contending process (another session building praxis-base) was running during this workstream and may have slowed the suite."
+    },
+    {
+      "system": "clarity-service",
+      "repository": "kemiller2002/clarity-service",
+      "commit": null,
+      "build": "not-run",
+      "tests": null,
+      "testOutcome": "not-run",
+      "failures": [],
+      "skippedSuites": [
+        "entire system: repository was unreachable during inventory (no shallow clone under inventory/repos)"
+      ],
+      "notes": "Stays not-assessed."
+    },
+    {
+      "system": "framework-templates",
+      "repository": "kemiller2002/Framework-templates",
+      "commit": null,
+      "build": "not-run",
+      "tests": null,
+      "testOutcome": "not-run",
+      "failures": [],
+      "skippedSuites": [
+        "entire system: repository was unreachable during inventory (no shallow clone under inventory/repos)"
+      ],
+      "notes": "Stays not-assessed."
+    },
+    {
+      "system": "helix-note",
+      "repository": "kemiller2002/helix-note-application",
+      "commit": null,
+      "build": "not-run",
+      "tests": null,
+      "testOutcome": "not-run",
+      "failures": [],
+      "skippedSuites": [
+        "entire system: repository was unreachable during inventory (no shallow clone under inventory/repos)"
+      ],
+      "notes": "Stays not-assessed."
+    },
+    {
+      "system": "ros-worker-daemon",
+      "repository": "kemiller2002/ROS-WorkerDaemon",
+      "commit": null,
+      "build": "not-run",
+      "tests": null,
+      "testOutcome": "not-run",
+      "failures": [],
+      "skippedSuites": [
+        "entire system: repository was unreachable during inventory (no shallow clone under inventory/repos)"
+      ],
+      "notes": "Stays not-assessed."
+    }
+  ]
+}

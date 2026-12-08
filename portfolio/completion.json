@@ -112,8 +112,12 @@
       "baseline": {
         "commit": "ba3c77c3d4ee1282254bef1fe27d7c983ac14972",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json)",
+        "build": "pass",
+        "tests": {
+          "passed": 415,
+          "failed": 0
+        }
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -125,7 +129,9 @@
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
       "blockers": [],
-      "evidence": []
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "chrona",
@@ -139,8 +145,12 @@
       "baseline": {
         "commit": "9d0a3bc8ba2bb04b2110b4fed1e4b31fcedc3346",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json)",
+        "build": "pass",
+        "tests": {
+          "passed": 648,
+          "failed": 7
+        }
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -152,7 +162,9 @@
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
       "blockers": [],
-      "evidence": []
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "clarity-service",
@@ -197,8 +209,8 @@
       "baseline": {
         "commit": "eb7ef981023c8a0d300677e736d07d114c868829",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json); test run incomplete (partial: Playwright browser suite blocked (pinned playwright 1.56.1 needs Chromium 1194, not preinstalled)), counts not recorded",
+        "build": "pass"
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -210,7 +222,9 @@
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
       "blockers": [],
-      "evidence": []
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "conditor",
@@ -224,8 +238,12 @@
       "baseline": {
         "commit": "76c7a91ada88c1985c0c654ac50f266b4c564ec7",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json)",
+        "build": "pass",
+        "tests": {
+          "passed": 1802,
+          "failed": 0
+        }
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -237,7 +255,9 @@
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
       "blockers": [],
-      "evidence": []
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "dokimos",
@@ -251,8 +271,12 @@
       "baseline": {
         "commit": "3cbb1dfa7cfdb609b9dab7292251e965901ae081",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json)",
+        "build": "pass",
+        "tests": {
+          "passed": 750,
+          "failed": 0
+        }
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -264,7 +288,9 @@
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
       "blockers": [],
-      "evidence": []
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "echelon-theme",
@@ -277,8 +303,12 @@
       "baseline": {
         "commit": "ffcaf9a51823f5f68a2e3b9794152488d0dedf3b",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json)",
+        "build": "pass",
+        "tests": {
+          "passed": 164,
+          "failed": 2
+        }
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -289,8 +319,21 @@
         "observedOn": "2026-12-08",
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
-      "blockers": [],
-      "evidence": []
+      "blockers": [
+        {
+          "id": "THEME-FORCED-COLOURS",
+          "class": "technical",
+          "requirement": "Echelon theme honours forced-colors mode (chips keep borders; brand colours are not painted)",
+          "evidence": [
+            "portfolio/evidence/2026-12-08-baselines.json"
+          ],
+          "requiredInput": "none",
+          "nextAction": "reproduce the 2 render failures on the CI runner; fix the theme or record that headless forced-colors emulation differs"
+        }
+      ],
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "fides",
@@ -376,8 +419,8 @@
       "baseline": {
         "commit": "645c2685ec2ad346ebfbfa38ca914905e8515b9c",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json); test run incomplete (fail (npm test aborted: Firefox/ghostscript unavailable)), counts not recorded",
+        "build": "pass"
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -389,7 +432,9 @@
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
       "blockers": [],
-      "evidence": []
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "forma",
@@ -403,8 +448,12 @@
       "baseline": {
         "commit": "598702c9821e8b142670368ef5949ccf8901e256",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json)",
+        "build": "pass",
+        "tests": {
+          "passed": 1723,
+          "failed": 0
+        }
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -415,8 +464,21 @@
         "observedOn": "2026-12-08",
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
-      "blockers": [],
-      "evidence": []
+      "blockers": [
+        {
+          "id": "FORMA-CI-SITE-BUILD",
+          "class": "technical",
+          "requirement": "validate-forma-feature.yml builds the site before site:test",
+          "evidence": [
+            "portfolio/evidence/2026-12-08-baselines.json"
+          ],
+          "requiredInput": "none",
+          "nextAction": "the workflow calls npm run site:build:only, which package.json does not define; add the script or call the existing build script"
+        }
+      ],
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "forma-studio",
@@ -429,8 +491,12 @@
       "baseline": {
         "commit": "8cf78deaee806fde4a832145cda7a58d4b728c95",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json)",
+        "build": "pass",
+        "tests": {
+          "passed": 216,
+          "failed": 0
+        }
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -442,7 +508,9 @@
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
       "blockers": [],
-      "evidence": []
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "framework-templates",
@@ -519,8 +587,12 @@
       "baseline": {
         "commit": "d0094ad5c8ab9b7bc3fb1d9718b805de7e97cc9f",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json)",
+        "build": "pass",
+        "tests": {
+          "passed": 10,
+          "failed": 0
+        }
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -532,7 +604,9 @@
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
       "blockers": [],
-      "evidence": []
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "limen",
@@ -545,8 +619,12 @@
       "baseline": {
         "commit": "3eac4206c2531ca932c94aaf646fbb45d4fb674f",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json)",
+        "build": "pass",
+        "tests": {
+          "passed": 1076,
+          "failed": 0
+        }
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -558,7 +636,9 @@
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
       "blockers": [],
-      "evidence": []
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "limen-fsharp",
@@ -571,8 +651,12 @@
       "baseline": {
         "commit": "3eac4206c2531ca932c94aaf646fbb45d4fb674f",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json)",
+        "build": "pass",
+        "tests": {
+          "passed": 650,
+          "failed": 0
+        }
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -584,7 +668,9 @@
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
       "blockers": [],
-      "evidence": []
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "mercatus",
@@ -597,8 +683,12 @@
       "baseline": {
         "commit": "52665453892b7174e07dadfc1c20ddbeb29577d6",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json)",
+        "build": "pass",
+        "tests": {
+          "passed": 92,
+          "failed": 0
+        }
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -610,7 +700,9 @@
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
       "blockers": [],
-      "evidence": []
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "ordo",
@@ -623,8 +715,12 @@
       "baseline": {
         "commit": "ced30e37b7cf8b5df1a9083f4d3a1d37bbdb5910",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json)",
+        "build": "pass",
+        "tests": {
+          "passed": 997,
+          "failed": 0
+        }
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -636,7 +732,9 @@
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
       "blockers": [],
-      "evidence": []
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "percepta",
@@ -650,8 +748,12 @@
       "baseline": {
         "commit": "3a9e03f41f03520776d73ce80b7cec8dd301d9db",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json)",
+        "build": "pass",
+        "tests": {
+          "passed": 11,
+          "failed": 0
+        }
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -663,7 +765,9 @@
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
       "blockers": [],
-      "evidence": []
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "percepta-semantic",
@@ -676,8 +780,8 @@
       "baseline": {
         "commit": "3a9e03f41f03520776d73ce80b7cec8dd301d9db",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json)",
+        "build": "pass"
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -689,7 +793,9 @@
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
       "blockers": [],
-      "evidence": []
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "praxis",
@@ -703,8 +809,8 @@
       "baseline": {
         "commit": "1ddcb55229a5e8d1901186640eaf254a34ed2a3a",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json); test run incomplete (timeout), counts not recorded",
+        "build": "pass"
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -716,7 +822,9 @@
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
       "blockers": [],
-      "evidence": []
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "project-administration",
@@ -731,8 +839,8 @@
       "baseline": {
         "commit": "8ce2e368586cfb38bf4fa72a84504df710959230",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json); test run incomplete (partial: Playwright browser suite blocked (pinned playwright 1.56.1 needs Chromium 1194, not preinstalled)), counts not recorded",
+        "build": "pass"
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -744,7 +852,9 @@
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
       "blockers": [],
-      "evidence": []
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "ros-worker-daemon",
@@ -790,8 +900,8 @@
       "baseline": {
         "commit": "20afb0f699539168b24405bf3ea0c8a2ffc30ada",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json); test run incomplete (timeout), counts not recorded",
+        "build": "pass"
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -802,8 +912,21 @@
         "observedOn": "2026-12-08",
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
-      "blockers": [],
-      "evidence": []
+      "blockers": [
+        {
+          "id": "SIGNAL-ULI-L05",
+          "class": "technical",
+          "requirement": "respondent and assessment screens satisfy ULI-L05/L09 at 320px with 200% text",
+          "evidence": [
+            "portfolio/evidence/2026-12-08-baselines.json"
+          ],
+          "requiredInput": "none",
+          "nextAction": "investigate the 2 Playwright failures observed before the browser-suite timeout (best-worst rows collapse; forma-ordinal-option intercepts clicks)"
+        }
+      ],
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "strata",
@@ -816,8 +939,12 @@
       "baseline": {
         "commit": "df8aeecc5e8d23d88515b10082d139f5ab02592a",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json)",
+        "build": "pass",
+        "tests": {
+          "passed": 848,
+          "failed": 0
+        }
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -829,7 +956,9 @@
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
       "blockers": [],
-      "evidence": []
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "summa",
@@ -842,8 +971,12 @@
       "baseline": {
         "commit": "969acd1da260a5405e6e94cdcd036fac0e4526b5",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json)",
+        "build": "pass",
+        "tests": {
+          "passed": 790,
+          "failed": 0
+        }
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -855,7 +988,9 @@
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
       "blockers": [],
-      "evidence": []
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "summa-contracts",
@@ -868,8 +1003,12 @@
       "baseline": {
         "commit": "969acd1da260a5405e6e94cdcd036fac0e4526b5",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json)",
+        "build": "pass",
+        "tests": {
+          "passed": 64,
+          "failed": 0
+        }
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -881,7 +1020,9 @@
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
       "blockers": [],
-      "evidence": []
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "tekmerion",
@@ -895,8 +1036,12 @@
       "baseline": {
         "commit": "a45afa47460f8a403b149d43dcff0b5388f83a55",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json)",
+        "build": "pass",
+        "tests": {
+          "passed": 369,
+          "failed": 0
+        }
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -908,7 +1053,9 @@
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
       "blockers": [],
-      "evidence": []
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "tutela",
@@ -921,8 +1068,12 @@
       "baseline": {
         "commit": "b06c2b95f8a806eadd7c77c8eb50012a851e9cb7",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json)",
+        "build": "pass",
+        "tests": {
+          "passed": 381,
+          "failed": 0
+        }
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -934,7 +1085,9 @@
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
       "blockers": [],
-      "evidence": []
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "vigila",
@@ -947,8 +1100,12 @@
       "baseline": {
         "commit": "54b2b1566967915851d2dfefa54a163fa042a81e",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json)",
+        "build": "pass",
+        "tests": {
+          "passed": 322,
+          "failed": 0
+        }
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -960,7 +1117,9 @@
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
       "blockers": [],
-      "evidence": []
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     },
     {
       "system": "visual-engineering",
@@ -973,8 +1132,12 @@
       "baseline": {
         "commit": "9ff02ac7c9ee23d7eeb2ef5a4b665a426ec42f19",
         "observedOn": "2026-12-08",
-        "observedBy": "inventory: git ls-remote + shallow clone (not built)",
-        "build": "not-run"
+        "observedBy": "canonical CI steps run in an isolated container (portfolio/evidence/2026-12-08-baselines.json)",
+        "build": "pass",
+        "tests": {
+          "passed": 272,
+          "failed": 0
+        }
       },
       "requirements": "unknown",
       "implementation": "unknown",
@@ -986,7 +1149,9 @@
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
       "blockers": [],
-      "evidence": []
+      "evidence": [
+        "portfolio/evidence/2026-12-08-baselines.json"
+      ]
     }
   ],
   "sessions": [
