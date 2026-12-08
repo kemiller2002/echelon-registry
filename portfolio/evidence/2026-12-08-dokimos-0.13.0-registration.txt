@@ -1,0 +1,9 @@
+Dokimos 0.13.0 registration evidence (2026-12-08T14:25:26.916Z)
+tag dokimos-v0.13.0 -> 304f9bb6c5534c6044571ffbea6aa0e116979cec (release run 48080285385 success; dokimos#84 merged 304f9bb, includes dokimos#83)
+dokimos-linux-x64.tar.gz: OK
+record sha256 31706668af189ab628653f5d8f5f0be308e2e619f9f4f71b5b6e5139dca87c81 (byte copy of dokimos.release.json asset)
+  validate-release-metadata:   records carrying releasedAt or migrationNotes: 0
+  validate-manifest-references:   self-test: 3 findings on a tree with dangling references, as expected
+  validate-staleness-policy:   echelon-current declares a policy: false
+  validate-release-sets:   current: echelon-current@1.44.0 approved, 20 record(s), 5 self-tests
+  validate-capability-pairing: Capability pairing PASS
