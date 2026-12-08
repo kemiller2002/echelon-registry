@@ -32,6 +32,9 @@ let private released =
       DeployedCommit = None
       DeploymentVerifiedOn = None
       Acceptance = "complete-released"
+      Modernization = "current"
+      DriftReport = Some "example/aegis:conditor drift --json @ 3c24723"
+      VersionExceptions = []
       Blockers = []
       Evidence = [ "example/aegis:.ros/executions/x/evidence/test-results.trx" ] }
 
@@ -185,7 +188,8 @@ let private document =
       "baseline": { "commit": "3c24723", "observedOn": "2026-11-25", "build": "pass", "tests": { "passed": 349, "failed": 0 } },
       "requirements": "complete", "implementation": "complete",
       "release": { "version": "2.0.2", "location": "nuget" },
-      "acceptance": "complete-released", "evidence": ["e"], "blockers": [] }
+      "acceptance": "complete-released", "evidence": ["e"], "blockers": [],
+      "modernization": { "status": "current", "driftReport": "conditor drift", "channel": "echelon-current 1.43.0" } }
   ]
 }"""
 
@@ -222,3 +226,37 @@ let ``rendering is deterministic and reports no percentage`` () =
     Assert.Equal(a, Completion.markdown doc)
     Assert.DoesNotContain("%", a)
     Assert.Contains("| complete-released | 1 |", a)
+
+[<Fact>]
+let ``a system behind the approved channel cannot be complete`` () =
+    assertRejects "CP011" [ { released with Modernization = "behind" } ]
+
+[<Fact>]
+let ``unknown modernization cannot back a completion claim`` () =
+    assertRejects "CP011" [ { released with Modernization = "unknown" } ]
+
+[<Fact>]
+let ``a completion claim without a drift report is rejected`` () =
+    assertRejects "CP011" [ { released with DriftReport = None } ]
+
+[<Fact>]
+let ``a version exception without a remediation work item is rejected`` () =
+    assertRejects
+        "CP011"
+        [ { released with
+              Modernization = "exception"
+              VersionExceptions = [ { Component = "forma"; PinnedVersion = "1.0.1"; Blocker = "REG-RU-007"; RemediationWorkItem = "" } ] } ]
+
+[<Fact>]
+let ``a documented version exception may accompany completion`` () =
+    let ds =
+        run
+            [ { released with
+                  Modernization = "exception"
+                  VersionExceptions = [ { Component = "forma"; PinnedVersion = "1.0.1"; Blocker = "Conditor does not yet qualify 1.3.1 (REG-RU-007)"; RemediationWorkItem = "conditor:WI-0200" } ] } ]
+
+    Assert.False(Rules.hasErrors ds, sprintf "%A" ds)
+
+[<Fact>]
+let ``exception status without any recorded exception is rejected`` () =
+    assertRejects "CP011" [ { released with Modernization = "exception" } ]

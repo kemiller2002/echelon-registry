@@ -55,6 +55,10 @@ module CompletionVocabulary =
     let builds = set [ "pass"; "fail"; "not-run"; "not-applicable" ]
     let statuses = set [ "complete"; "partial"; "missing"; "not-applicable"; "unknown" ]
 
+    /// Modernization state (§36), normally derived from `conditor drift --json` against the
+    /// approved channel. `exception` is allowed only with a blocker and a remediation work item.
+    let modernization = set [ "current"; "behind"; "exception"; "unknown"; "not-applicable" ]
+
     let blockerClasses =
         set
             [ "technical"
@@ -73,6 +77,12 @@ type Blocker =
       RequiredInput: string
       NextAction: string
       UsableWork: string option }
+
+type VersionException =
+    { Component: string
+      PinnedVersion: string
+      Blocker: string
+      RemediationWorkItem: string }
 
 type SystemCompletion =
     { System: string
@@ -93,6 +103,9 @@ type SystemCompletion =
       DeployedCommit: string option
       DeploymentVerifiedOn: DateOnly option
       Acceptance: string
+      Modernization: string
+      DriftReport: string option
+      VersionExceptions: VersionException list
       Blockers: Blocker list
       Evidence: string list }
 
@@ -123,6 +136,7 @@ let systemKeys =
           "release"
           "deployment"
           "acceptance"
+          "modernization"
           "blockers"
           "evidence"
           "notes" ]
@@ -131,6 +145,8 @@ let baselineKeys = set [ "commit"; "observedOn"; "observedBy"; "build"; "tests" 
 let testsKeys = set [ "passed"; "failed" ]
 let releaseKeys = set [ "version"; "location" ]
 let deploymentKeys = set [ "endpoint"; "commit"; "verifiedOn" ]
+let modernizationKeys = set [ "status"; "driftReport"; "channel"; "observedOn"; "exceptions" ]
+let exceptionKeys = set [ "component"; "pinnedVersion"; "blocker"; "remediationWorkItem" ]
 
 let blockerKeys =
     set [ "id"; "class"; "requirement"; "evidence"; "dependencies"; "attempted"; "requiredInput"; "usableWork"; "nextAction" ]
@@ -165,6 +181,7 @@ let parseSystem (o: JsonObject) : SystemCompletion * Diagnostic list =
     let tests = baseline |> Option.bind (tryObject "tests")
     let release = tryObject "release" o
     let deployment = tryObject "deployment" o
+    let modernization = tryObject "modernization" o
     let str name = tryString name o |> Option.defaultValue ""
 
     let entry =
@@ -186,6 +203,17 @@ let parseSystem (o: JsonObject) : SystemCompletion * Diagnostic list =
           DeployedCommit = deployment |> Option.bind (tryString "commit")
           DeploymentVerifiedOn = deployment |> Option.bind (tryDate "verifiedOn")
           Acceptance = str "acceptance"
+          Modernization = modernization |> Option.bind (tryString "status") |> Option.defaultValue "unknown"
+          DriftReport = modernization |> Option.bind (tryString "driftReport")
+          VersionExceptions =
+            modernization
+            |> Option.map (objects "exceptions")
+            |> Option.defaultValue []
+            |> List.map (fun e ->
+                { Component = tryString "component" e |> Option.defaultValue ""
+                  PinnedVersion = tryString "pinnedVersion" e |> Option.defaultValue ""
+                  Blocker = tryString "blocker" e |> Option.defaultValue ""
+                  RemediationWorkItem = tryString "remediationWorkItem" e |> Option.defaultValue "" })
           Blockers = objects "blockers" o |> List.map parseBlocker
           Evidence = strings "evidence" o }
 
@@ -195,6 +223,10 @@ let parseSystem (o: JsonObject) : SystemCompletion * Diagnostic list =
         @ (baseline |> Option.map (nested "tests" testsKeys $"{id}.baseline") |> Option.defaultValue [])
         @ nested "release" releaseKeys id o
         @ nested "deployment" deploymentKeys id o
+        @ nested "modernization" modernizationKeys id o
+        @ (modernization
+           |> Option.map (objects "exceptions" >> List.collect (unknownKeys exceptionKeys $"{id}.modernization.exception"))
+           |> Option.defaultValue [])
         @ (objects "blockers" o
            |> List.collect (fun b -> unknownKeys blockerKeys $"""{id}.blocker {tryString "id" b |> Option.defaultValue "?"}""" b))
 
@@ -268,6 +300,7 @@ let vocabulary (p: Program) =
         @ check CompletionVocabulary.acceptances "acceptance" s.Acceptance s.System
         @ check CompletionVocabulary.fidesIntegration "fidesIntegration" s.FidesIntegration s.System
         @ check CompletionVocabulary.builds "baseline.build" s.Build s.System
+        @ check CompletionVocabulary.modernization "modernization.status" s.Modernization s.System
         @ check CompletionVocabulary.statuses "requirements" s.Requirements s.System
         @ check CompletionVocabulary.statuses "implementation" s.Implementation s.System
         @ (s.Authentication |> List.collect (fun a -> check CompletionVocabulary.authentication "authentication" a s.System))
@@ -382,6 +415,38 @@ let authenticationConsistent (p: Program) =
            else
                []))
 
+/// CP011 the modernization acceptance gate (§36): no completion while component drift is behind
+/// or unknown, and every version exception names its blocker and remediation work item.
+let modernizationGate (p: Program) =
+    p.Systems
+    |> List.collect (fun s ->
+        let incomplete =
+            s.VersionExceptions
+            |> List.filter (fun e ->
+                [ e.Component; e.PinnedVersion; e.Blocker; e.RemediationWorkItem ]
+                |> List.exists String.IsNullOrWhiteSpace)
+            |> List.map (fun e ->
+                diagnostic "CP011" Blocking s.System $"version exception '{e.Component}' lacks component, pinnedVersion, blocker or remediationWorkItem")
+
+        let claim =
+            if not (isComplete s) then
+                []
+            else
+                match s.Modernization with
+                | "current"
+                | "not-applicable" -> []
+                | "exception" when not (List.isEmpty s.VersionExceptions) -> []
+                | "exception" -> [ diagnostic "CP011" Blocking s.System "'exception' modernization requires at least one recorded exception" ]
+                | other -> [ diagnostic "CP011" Blocking s.System $"claimed complete with modernization '{other}'" ]
+
+        let evidence =
+            if isComplete s && s.Modernization <> "not-applicable" && s.DriftReport.IsNone then
+                [ diagnostic "CP011" Blocking s.System "claimed complete without a drift report reference" ]
+            else
+                []
+
+        incomplete @ claim @ evidence)
+
 let all (today: DateOnly) (systems: SystemIdentity list) (p: Program) : Diagnostic list =
     [ registeredSystems systems p
       duplicateSystems p
@@ -391,7 +456,8 @@ let all (today: DateOnly) (systems: SystemIdentity list) (p: Program) : Diagnost
       releaseAndDeploymentRecorded p
       blockersActionable p
       baselinesWellFormed today p
-      authenticationConsistent p ]
+      authenticationConsistent p
+      modernizationGate p ]
     |> List.concat
 
 // ---------------------------------------------------------------------------------------------
@@ -427,7 +493,7 @@ let markdown (doc: JsonObject) : string =
             let observed = s.BaselineObservedOn |> Option.map (fun d -> d.ToString "yyyy-MM-dd")
             let auth = String.Join(", ", s.Authentication)
 
-            $"| `{cell s.System}` | [{cell s.Repository}](https://github.com/{cell s.Repository}) | {cell s.DeliveryType} | {cell s.Acceptance} | {cell s.Requirements} | {cell s.Implementation} | {cell s.Build} | {tests s} | {orDash sha} {orDash observed} | {cell auth} | {cell s.FidesIntegration} | {orDash s.ReleaseVersion} | {orDash s.DeploymentEndpoint} | {List.length s.Blockers} |")
+            $"| `{cell s.System}` | [{cell s.Repository}](https://github.com/{cell s.Repository}) | {cell s.DeliveryType} | {cell s.Acceptance} | {cell s.Requirements} | {cell s.Implementation} | {cell s.Build} | {tests s} | {orDash sha} {orDash observed} | {cell auth} | {cell s.FidesIntegration} | {cell s.Modernization} | {orDash s.ReleaseVersion} | {orDash s.DeploymentEndpoint} | {List.length s.Blockers} |")
 
     let blockers =
         program.Systems
@@ -462,8 +528,8 @@ let markdown (doc: JsonObject) : string =
         ""
         "## Systems"
         ""
-        "| System | Repository | Type | Acceptance | Requirements | Implementation | Build | Tests | Baseline | Authentication | Fides | Release | Endpoint | Blockers |"
-        "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |" ]
+        "| System | Repository | Type | Acceptance | Requirements | Implementation | Build | Tests | Baseline | Authentication | Fides | Modernization | Release | Endpoint | Blockers |"
+        "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |" ]
     @ rows
     @ [ ""; "## Open blockers"; "" ]
     @ (if List.isEmpty blockers then
