@@ -286,5 +286,27 @@
       "state": "enabled"
     }
   ],
-  "status": "proposed"
+  "status": "approved",
+  "approval": {
+    "by": "kemiller2002",
+    "at": "2026-12-08T13:25:50Z",
+    "statement": [
+      "Yes I approve all needed updates and merges"
+    ],
+    "decision": "Owner instruction in this session on 2026-12-08, answering the session's request: \"Do you approve echelon-current 1.44.0, including the breaking Fides 0.2.0 -> 0.3.0 move, so I can record your approval in a replacement for registry PR #130 and merge it?\". The owner answered \"Yes I approve all needed updates and merges\". The set selects exactly the move proposed in #130 and recut here: Fides 0.2.0 -> 0.3.0 (breaking: exchange time budget), Dokimos 0.12.0, Strata 0.1.2 and Limen F# 0.9.0 -> 0.9.1, with Praxis 3.26.1, Forma 1.3.1, Folio 0.4.3 and the Echelon theme 1.1.3 registered; nothing else",
+    "recordedBy": "anthropic/claude-code, on the owner's explicit instruction (\"Yes I approve all needed updates and merges\", 2026-12-08, approving echelon-current 1.44.0); recorded after REG-RU-007 passed in CI against released Conditor 0.10.34 on this exact set and Conditor qualified it (conditor#154); no VER-003 exception applies",
+    "recordedAt": "2026-12-08T14:01:54Z",
+    "evidence": [
+      {
+        "kind": "reg-ru-007",
+        "url": "https://github.com/kemiller2002/echelon-registry/actions/runs/48071093646/job/147510962363",
+        "description": "REG-RU-007 against the latest released Conditor, v0.10.34, on this exact set (head 4ba1993); distribution conformance on all five platforms (echelon-registry#136)"
+      },
+      {
+        "kind": "conditor-qualification",
+        "url": "https://github.com/kemiller2002/conditor/pull/154",
+        "description": "Conditor echelon-current 1.44.0 kickoff-set qualification (WebScaffoldTests.runKickoffSet1440 and CI job echelon-current-1-44-0-kickoff-set-qualification over the vendored 1.44.0 linux-x64 set, sha256 80854f52...; workstation install 19/19 receipts matched; Fides 0.3.0 digests matched; upgrade --current 1.43.0 -> 1.44.0 transitions only limen-fsharp 0.9.0 -> 0.9.1), CI 41/41 green on head 6931661, merged as 8829ef4 and released as v0.10.34"
+      }
+    ]
+  }
 }
