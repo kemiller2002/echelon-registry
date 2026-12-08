@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "repository": "echelon-registry",
-  "nextSeq": 107,
+  "nextSeq": 108,
   "items": [
     {
       "id": "WI-0001",
@@ -2257,6 +2257,27 @@
       "attachments": [],
       "createdAt": "2026-12-08T12:51:31.581Z",
       "updatedAt": "2026-12-08T12:52:08.961Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0107",
+      "title": "Register Praxis 3.27.0 (completion-gate negative controls, shared release v2)",
+      "description": null,
+      "tags": [],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-08T13:20:21.700Z",
+      "updatedAt": "2026-12-08T13:20:27.180Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
