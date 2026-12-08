@@ -106,3 +106,4 @@
 | WI-0101 | Register Fides 0.3.0 and Strata 0.1.2 release records | complete |  | medium |
 | WI-0102 | Portfolio completion program: evidence-gated completion projection (portfolio/completion.json) validated and rendered by tools/portfolio | complete |  | medium |
 | WI-0103 | Portfolio completion follow-up: correct the modernization snapshot by erratum and update Fides blockers | complete |  | medium |
+| WI-0104 | Register Conditor 0.10.33 (qualifies Praxis 3.26.1, Forma 1.3.1, Folio 0.4.3, Echelon theme 1.1.3) | complete |  | medium |
