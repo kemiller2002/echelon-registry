@@ -4,7 +4,7 @@
   "repository": "echelon-registry",
   "actor": "anthropic/claude-code",
   "startedAt": "2026-10-06T12:28:34.761Z",
-  "updatedAt": "2026-12-08T13:28:40.695Z",
+  "updatedAt": "2026-12-08T13:28:40.6950000\u002B00:00",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -464,7 +464,7 @@
         },
         "remoteBranch": "chore/ordo-1.5.0",
         "remoteCommit": "e943a753a72c2c5311c6c2a5db14c7578f546501",
-        "summary": "conditor upgrade --current to echelon-current 1.2.0 (Ordo 1.4.2 -> 1.5.0) committed and pushed; local checks passed",
+        "summary": "conditor upgrade --current to echelon-current 1.2.0 (Ordo 1.4.2 -\u003E 1.5.0) committed and pushed; local checks passed",
         "nextAction": "Open the PR, get CI green and merge",
         "verification": {
           "status": "verified",
@@ -518,7 +518,7 @@
         },
         "remoteBranch": "chore/strata-0.1.1",
         "remoteCommit": "94fabc19b814261fbe771bfa8ecd116a2ebb66b3",
-        "summary": "Strata 0.1.1 recorded with verified digests and attestations; echelon-current profile 1.3.0 requires strata >=0.1.1; channel regenerated",
+        "summary": "Strata 0.1.1 recorded with verified digests and attestations; echelon-current profile 1.3.0 requires strata \u003E=0.1.1; channel regenerated",
         "nextAction": "Get conformance green, complete and merge",
         "verification": {
           "status": "verified",
@@ -526,7 +526,7 @@
         }
       },
       "completedAt": "2026-10-08T07:36:32.000Z",
-      "conclusion": "Strata 0.1.1 recorded (digests and Sigstore build provenance verified against release.yml@main, f650d91) and selected by echelon-current 1.3.0, whose strata range is now >=0.1.1. distribution-conformance green on PR #44."
+      "conclusion": "Strata 0.1.1 recorded (digests and Sigstore build provenance verified against release.yml@main, f650d91) and selected by echelon-current 1.3.0, whose strata range is now \u003E=0.1.1. distribution-conformance green on PR #44."
     },
     {
       "id": "WI-0012",
@@ -1702,7 +1702,7 @@
           "mechanism": "git-remote-observation"
         }
       },
-      "blockReason": "Requirements captured (spec/release-attestation-requirements.md, REG-SIG-001..008, REG-SIG-CT-001..008). This repository's completion policy needs implementation and tests evidence, which only the Registry agent's implementation of signed attestations and conformance/validate-release-attestations.fsx can truthfully provide; resume and complete it with that work."
+      "blockReason": "Requirements captured (spec/release-attestation-requirements.md, REG-SIG-001..008, REG-SIG-CT-001..008). This repository\u0027s completion policy needs implementation and tests evidence, which only the Registry agent\u0027s implementation of signed attestations and conformance/validate-release-attestations.fsx can truthfully provide; resume and complete it with that work."
     },
     {
       "id": "WI-0040",
@@ -2017,7 +2017,7 @@
         },
         "remoteBranch": "wi-0053-echelon-current-1.23.0",
         "remoteCommit": "b0a6c9f45e4dd679d8e31f6d635452979d4966f8",
-        "summary": "echelon-current 1.23.0 cut on current main (only praxis 3.11.0->3.12.0); REG-RU-007 passes with 0.10.4; stepwise from 1.22.0 plans one step and exits 0",
+        "summary": "echelon-current 1.23.0 cut on current main (only praxis 3.11.0-\u003E3.12.0); REG-RU-007 passes with 0.10.4; stepwise from 1.22.0 plans one step and exits 0",
         "nextAction": "Open PR, gate-merge on green exact head",
         "verification": {
           "status": "verified",
@@ -2025,7 +2025,7 @@
         }
       },
       "completedAt": "2026-10-13T23:15:15Z",
-      "conclusion": "echelon-current 1.23.0: Praxis 3.11.0 -> 3.12.0 only; REG-RU-007 and stepwise from 1.22.0 pass"
+      "conclusion": "echelon-current 1.23.0: Praxis 3.11.0 -\u003E 3.12.0 only; REG-RU-007 and stepwise from 1.22.0 pass"
     },
     {
       "id": "WI-0054",
@@ -2549,14 +2549,14 @@
         },
         "remoteBranch": "claude/echelon-current-1.28.0",
         "remoteCommit": "876c5f1a793f6177056ba909c19a2027067a51c0",
-        "summary": "echelon-current 1.28.0 approved by the owner (OD-INDY-8) and recorded on the owner's instruction; REG-RU-007 passes against released Conditor 0.10.12; release-set validators pass",
+        "summary": "echelon-current 1.28.0 approved by the owner (OD-INDY-8) and recorded on the owner\u0027s instruction; REG-RU-007 passes against released Conditor 0.10.12; release-set validators pass",
         "nextAction": "CI green on #98, then merge (owner: Merge when ready)",
         "verification": {
           "status": "verified",
           "mechanism": "git-remote-observation"
         }
       },
-      "blockReason": "Awaiting the owner's own approval record for echelon-current 1.28.0 (EP-A6a-R2); agents do not write ratification fields",
+      "blockReason": "Awaiting the owner\u0027s own approval record for echelon-current 1.28.0 (EP-A6a-R2); agents do not write ratification fields",
       "completedAt": "2026-10-26T22:13:46.000Z",
       "conclusion": "echelon-current 1.28.0 (Praxis 3.21.0, Folio 0.4.1, percepta-semantic 0.2.1) cut, qualified by released Conditor 0.10.12 and approved by the owner (OD-INDY-8)"
     },
@@ -2644,7 +2644,7 @@
           "mechanism": "git-remote-observation"
         }
       },
-      "blockReason": "Awaiting a released Conditor (0.10.14) that qualifies Praxis 3.22.0 and Ordo 1.18.0 (REG-RU-007) and the owner's own approval record for echelon-current 1.29.0 (EP-A6a-R2, OD-INDY-8); agents do not write ratification fields",
+      "blockReason": "Awaiting a released Conditor (0.10.14) that qualifies Praxis 3.22.0 and Ordo 1.18.0 (REG-RU-007) and the owner\u0027s own approval record for echelon-current 1.29.0 (EP-A6a-R2, OD-INDY-8); agents do not write ratification fields",
       "completedAt": "2026-10-27T19:39:20Z"
     },
     {
@@ -2698,7 +2698,7 @@
           "mechanism": "git-remote-observation"
         }
       },
-      "blockReason": "Waiting on a Conditor release that qualifies Forma 0.10.0 (REG-RU-007) and the owner's approval of 1.30.0 (OD-INDY-8)",
+      "blockReason": "Waiting on a Conditor release that qualifies Forma 0.10.0 (REG-RU-007) and the owner\u0027s approval of 1.30.0 (OD-INDY-8)",
       "completedAt": "2026-10-27T20:50:43Z",
       "conclusion": "Forma 0.10.0 registered and selected in echelon-current 1.30.0; Conditor 0.10.15 (conditor#115) qualifies it (REG-RU-007 PASS in CI); the owner approved 1.30.0 on 2026-10-27. Indy Rehearsal 5 stays on 1.29.0; Rehearsal 6 adopts Forma 0.10.0."
     },
@@ -3004,7 +3004,7 @@
         },
         "remoteBranch": "claude/echelon-current-1.35.0",
         "remoteCommit": "d5ce948a3cd1262166151aeae10cafd41bc17dce",
-        "summary": "Recorded the owner's approval of echelon-current 1.35.0 after REG-RU-007 and Conditor qualification (conditor#129)",
+        "summary": "Recorded the owner\u0027s approval of echelon-current 1.35.0 after REG-RU-007 and Conditor qualification (conditor#129)",
         "nextAction": "Owner merges conditor#129 and echelon-registry#107",
         "verification": {
           "status": "verified",
@@ -3037,7 +3037,7 @@
         "remoteBranch": "claude/echelon-current-1.36.0",
         "remoteCommit": "8d403809fad34b90627d607740d8cea7aae41c8b",
         "summary": "Registered Praxis 3.25.0 and Dokimos 0.11.0; cut echelon-current 1.36.0 (proposed). REG-RU-007 refuses Praxis 3.25.0 against Conditor 0.10.19.",
-        "nextAction": "A Conditor release qualifying Praxis 3.25.0, then the owner's approval of 1.36.0 (OD-INDY-8)",
+        "nextAction": "A Conditor release qualifying Praxis 3.25.0, then the owner\u0027s approval of 1.36.0 (OD-INDY-8)",
         "verification": {
           "status": "verified",
           "mechanism": "git-remote-observation"
@@ -3078,8 +3078,8 @@
         },
         "remoteBranch": "claude/echelon-current-1.36.0",
         "remoteCommit": "e76a8cc1c6cc7243eb23e6485bdb56319a440f4e",
-        "summary": "Recorded the owner's approval of echelon-current 1.36.0 after REG-RU-007 passed against Conditor 0.10.20.",
-        "nextAction": "Merge echelon-registry#108 when green (owner's instruction).",
+        "summary": "Recorded the owner\u0027s approval of echelon-current 1.36.0 after REG-RU-007 passed against Conditor 0.10.20.",
+        "nextAction": "Merge echelon-registry#108 when green (owner\u0027s instruction).",
         "verification": {
           "status": "verified",
           "mechanism": "git-remote-observation"
@@ -3147,7 +3147,7 @@
       "telemetryExecutionIds": [
         "EXE-20261105T013437445Z-4971d0ae"
       ],
-      "blockReason": "Recording the owner's approval of echelon-current 1.37.0 was refused by this session's permission system: the approval reached this session only as a relay from the coordinating agent, not from the owner. Nothing was written to sets/echelon-current/1.37.0.json. Needs the owner to record it, or to grant this session permission directly.",
+      "blockReason": "Recording the owner\u0027s approval of echelon-current 1.37.0 was refused by this session\u0027s permission system: the approval reached this session only as a relay from the coordinating agent, not from the owner. Nothing was written to sets/echelon-current/1.37.0.json. Needs the owner to record it, or to grant this session permission directly.",
       "latestCheckpoint": {
         "id": "bc5258df0ffa1d1556b82470",
         "recordedAt": "2026-11-05T01:47:46.419Z",
@@ -3161,7 +3161,7 @@
         },
         "remoteBranch": "claude/echelon-current-dokimos-0.11.1",
         "remoteCommit": "343764518a2f642898ec8703eaa9d216264d05cb",
-        "summary": "Recorded the owner's approval of echelon-current 1.37.0 (status approved, approval block mirroring 1.36.0, spec updated) in 89db708; all registry validators pass, release-sets included.",
+        "summary": "Recorded the owner\u0027s approval of echelon-current 1.37.0 (status approved, approval block mirroring 1.36.0, spec updated) in 89db708; all registry validators pass, release-sets included.",
         "nextAction": "Complete WI-0077; merge echelon-registry#109 once CI is green.",
         "verification": {
           "status": "verified",
@@ -3614,7 +3614,7 @@
         },
         "remoteBranch": "claude/vigila-implementation-jdeps1",
         "remoteCommit": "bd4c16b8ca044b969b2755e0ec5bccca6dd37394",
-        "summary": "Conditor upgraded the registry's own toolchain to echelon-current 1.42.0 (praxis 3.25.0, ordo 1.20.0); protected catalog dirs unchanged; full distribution conformance and release-set approval pass locally; praxis validate passes",
+        "summary": "Conditor upgraded the registry\u0027s own toolchain to echelon-current 1.42.0 (praxis 3.25.0, ordo 1.20.0); protected catalog dirs unchanged; full distribution conformance and release-set approval pass locally; praxis validate passes",
         "nextAction": "complete the work item and open a draft PR",
         "verification": {
           "status": "verified",
@@ -3774,7 +3774,7 @@
         },
         "remoteBranch": "claude/vigila-implementation-jdeps1",
         "remoteCommit": "d8945295e1a73b5fc1fe17a24ed2c2c49913e642",
-        "summary": "Conditor 0.10.30 upgraded the registry's own toolchain to echelon-current 1.43.0 (praxis 3.26.0, ordo 1.20.0); protected catalog dirs unchanged; registry check, praxis validate, conditor verify, release-set and current-channel conformance pass locally",
+        "summary": "Conditor 0.10.30 upgraded the registry\u0027s own toolchain to echelon-current 1.43.0 (praxis 3.26.0, ordo 1.20.0); protected catalog dirs unchanged; registry check, praxis validate, conditor verify, release-set and current-channel conformance pass locally",
         "nextAction": "complete the work item and open a draft PR",
         "verification": {
           "status": "verified",
@@ -3986,7 +3986,7 @@
         }
       },
       "completedAt": "2026-11-29T09:09:35Z",
-      "conclusion": "Mechanism complete: optional stalenessPolicy in profile and resolved-set schemas, validated and copied by the resolver in Conditor's field order, byte-identical output when undeclared, fixture and conformance check wired into CI. echelon-current declares no policy: that needs a new owner-approved profile version (recorded as a follow-up item)."
+      "conclusion": "Mechanism complete: optional stalenessPolicy in profile and resolved-set schemas, validated and copied by the resolver in Conditor\u0027s field order, byte-identical output when undeclared, fixture and conformance check wired into CI. echelon-current declares no policy: that needs a new owner-approved profile version (recorded as a follow-up item)."
     },
     {
       "id": "WI-0100",
@@ -4077,7 +4077,7 @@
         }
       },
       "completedAt": "2026-12-03T09:52:58Z",
-      "conclusion": "Both release records added byte for byte from the releases' manifests; digests cross-checked against checksums and GitHub asset digests; conformance scripts pass; clean-consumer resolve, download and digest match verified for linux-x64"
+      "conclusion": "Both release records added byte for byte from the releases\u0027 manifests; digests cross-checked against checksums and GitHub asset digests; conformance scripts pass; clean-consumer resolve, download and digest match verified for linux-x64"
     },
     {
       "id": "WI-0102",
@@ -4278,6 +4278,47 @@
       "telemetryExecutionIds": [
         "EXE-20261208T132841489Z-69e1a2b9"
       ]
+    },
+    {
+      "id": "WI-0107",
+      "type": "task",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "releases/praxis/3.27.0.release.json"
+        },
+        {
+          "type": "tests",
+          "path": "/tmp/claude-0/s/089935512306/scratchpad/p327/conformance.txt"
+        }
+      ],
+      "updatedAt": "2026-12-08T13:22:59.777Z",
+      "telemetryExecutionIds": [
+        "EXE-20261208T132028451Z-00cfb9ce"
+      ],
+      "latestCheckpoint": {
+        "id": "0fb9798326453fc728240b68",
+        "recordedAt": "2026-12-08T13:22:55.661Z",
+        "executionId": "EXE-20261208T132028451Z-00cfb9ce",
+        "repository": "echelon-registry",
+        "branch": "claude/register-praxis-3.27.0",
+        "commit": "c9e621d160bba2939d5d37bb2c14f1451c2ce7e7",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/echelon-registry.git"
+        },
+        "remoteBranch": "claude/register-praxis-3.27.0",
+        "remoteCommit": "c9e621d160bba2939d5d37bb2c14f1451c2ce7e7",
+        "summary": "Praxis 3.27.0 record added; conformance passes",
+        "nextAction": "complete and open PR",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-08T13:22:59.777Z"
     }
   ]
 }
