@@ -4400,7 +4400,27 @@
       "updatedAt": "2026-12-08T14:25:25.596Z",
       "telemetryExecutionIds": [
         "EXE-20261208T142526360Z-e1a62bbf"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "8135a7cf816d7b2e5859cb49",
+        "recordedAt": "2026-12-08T14:26:37.991Z",
+        "executionId": "EXE-20261208T142526360Z-e1a62bbf",
+        "repository": "echelon-registry",
+        "branch": "claude/register-dokimos-0.13.0",
+        "commit": "746c6001ccf5f499dfbca51d338a4116e2b7a013",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/echelon-registry.git"
+        },
+        "remoteBranch": "claude/register-dokimos-0.13.0",
+        "remoteCommit": "746c6001ccf5f499dfbca51d338a4116e2b7a013",
+        "summary": "Dokimos 0.13.0 record registered as byte copy; conformance passes",
+        "nextAction": "complete and open PR",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      }
     }
   ]
 }
