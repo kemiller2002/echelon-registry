@@ -464,20 +464,10 @@
         "observedOn": "2026-12-08",
         "driftReport": "conditor drift --json (conditor main@76c7a91)"
       },
-      "blockers": [
-        {
-          "id": "FORMA-CI-SITE-BUILD",
-          "class": "technical",
-          "requirement": "validate-forma-feature.yml builds the site before site:test",
-          "evidence": [
-            "portfolio/evidence/2026-12-08-baselines.json"
-          ],
-          "requiredInput": "none",
-          "nextAction": "the workflow calls npm run site:build:only, which package.json does not define; add the script or call the existing build script"
-        }
-      ],
+      "blockers": [],
       "evidence": [
-        "portfolio/evidence/2026-12-08-baselines.json"
+        "portfolio/evidence/2026-12-08-baselines.json",
+        "FORMA-CI-SITE-BUILD withdrawn: validate-forma-feature.yml checks out feature/component-showcase-site (8876f7b), whose package.json defines site:build:only; it runs only when the workflow file changes and its last 3 runs succeeded. The baseline ran it against main by mistake."
       ]
     },
     {
