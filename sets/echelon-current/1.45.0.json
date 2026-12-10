@@ -286,5 +286,27 @@
       "state": "enabled"
     }
   ],
-  "status": "proposed"
+  "status": "approved",
+  "approval": {
+    "by": "kemiller2002",
+    "at": "2026-12-10T12:54:00Z",
+    "statement": [
+      "Approve"
+    ],
+    "decision": "Owner instruction in this session on 2026-12-10, answering the session's request: \"Do you approve echelon-current 1.45.0 for recording on registry PR #139 and merging?\", asked after listing the set's exact changes. The owner answered \"Approve\". The set moves exactly five selections from 1.44.0: Praxis 3.26.0 -> 3.27.1, Dokimos 0.12.0 -> 0.13.0, Forma 1.0.1 -> 1.3.1, Folio 0.4.1 -> 0.4.3 (licence changes from MIT to PolyForm-Noncommercial; selected on the owner's earlier instruction \"Take the most current version of folio.\") and the Echelon theme 1.1.0 -> 1.1.3 (UNLICENSED); nothing else",
+    "recordedBy": "anthropic/claude-code, on the owner's explicit instruction (\"Approve\", 2026-12-10, approving echelon-current 1.45.0); recorded after REG-RU-007 passed in CI against released Conditor 0.10.35 on this exact set and Conditor qualified it (conditor#156); no VER-003 exception applies",
+    "recordedAt": "2026-12-10T12:54:43Z",
+    "evidence": [
+      {
+        "kind": "reg-ru-007",
+        "url": "https://github.com/kemiller2002/echelon-registry/actions/runs/48114334654/job/148993361490",
+        "description": "REG-RU-007 against the latest released Conditor, v0.10.35, on this exact set (head 5ac3eba); distribution conformance on all five platforms (echelon-registry#139)"
+      },
+      {
+        "kind": "conditor-qualification",
+        "url": "https://github.com/kemiller2002/conditor/pull/156",
+        "description": "Conditor qualification of Praxis 3.27.1 and the echelon-current 1.45.0 kickoff set (runKickoffSet1450, CI jobs echelon-registry-139-qualification and echelon-current-1-45-0-kickoff-set-qualification over the vendored 1.45.0 linux-x64 set); CI 43/43 green on head 0fc95fd, merged as 598c70e and released as v0.10.35"
+      }
+    ]
+  }
 }

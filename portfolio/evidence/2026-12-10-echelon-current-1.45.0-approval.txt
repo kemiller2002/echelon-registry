@@ -1,0 +1,12 @@
+echelon-current 1.45.0 approval evidence (2026-12-10)
+Owner (kemiller2002) was asked in session: "Do you approve echelon-current 1.45.0 for recording on registry PR #139 and merging?"
+after the session listed the exact changes from 1.44.0:
+  Praxis 3.26.0 -> 3.27.1; Dokimos 0.12.0 -> 0.13.0; Forma 1.0.1 -> 1.3.1;
+  Folio 0.4.1 -> 0.4.3 (licence MIT -> PolyForm-Noncommercial, per owner's "Take the most current version of folio.");
+  Echelon theme 1.1.0 -> 1.1.3 (UNLICENSED).
+Owner answered: "Approve"
+An earlier attempt to record this set's approval from the 2026-12-08 1.44.0 answer was blocked and not used.
+REG-RU-007 against Conditor v0.10.35: https://github.com/kemiller2002/echelon-registry/actions/runs/48114334654/job/148993361490 (PASS)
+Conditor qualification: https://github.com/kemiller2002/conditor/pull/156 (released v0.10.35, registered by echelon-registry#140)
+Local conformance after recording: validate-release-sets PASS (echelon-current@1.45.0 approved), capability pairing PASS,
+manifest references PASS, release metadata PASS.
