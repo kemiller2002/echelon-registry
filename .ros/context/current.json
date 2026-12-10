@@ -4441,7 +4441,27 @@
       "updatedAt": "2026-12-10T07:58:25.988Z",
       "telemetryExecutionIds": [
         "EXE-20261210T075828462Z-f2f0a01a"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "4bb758c7e53735d1a3cd31df",
+        "recordedAt": "2026-12-10T07:59:33.323Z",
+        "executionId": "EXE-20261210T075828462Z-f2f0a01a",
+        "repository": "echelon-registry",
+        "branch": "claude/register-conditor-0.10.35",
+        "commit": "abc7fdcc25f22d3325b9ed8d4a6b9c268f4d7e00",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/echelon-registry.git"
+        },
+        "remoteBranch": "claude/register-conditor-0.10.35",
+        "remoteCommit": "abc7fdcc25f22d3325b9ed8d4a6b9c268f4d7e00",
+        "summary": "Conditor 0.10.35 release record added as byte copy; conformance passes",
+        "nextAction": "Complete WI-0112 and merge",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      }
     }
   ]
 }
