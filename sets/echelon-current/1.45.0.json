@@ -1,0 +1,312 @@
+{
+  "schema": "echelon.release-set/v1",
+  "channel": "echelon-current",
+  "profile": {
+    "id": "echelon-current",
+    "version": "1.45.0",
+    "path": "profiles/echelon-current.profile.json",
+    "sha256": "5fb32bd16d2c30fdfd8ad431c849eb8e998a57dc12c2db765c9519e896367b7b"
+  },
+  "catalogSnapshot": {
+    "path": "snapshots/echelon-current.catalog.json",
+    "sha256": "65cce819e55b45649504a7929bfc9f2929a4244e8cdaba7dc01bcd6e1d00a79f"
+  },
+  "channelIndex": {
+    "path": "channels/echelon-current/channel.json",
+    "sha256": "18bf273aae981102ed3c1a8251313fd3f04adc986d3129c2129f2fa7a3f16eca"
+  },
+  "platforms": [
+    {
+      "platform": "linux-x64",
+      "path": "channels/echelon-current/linux-x64.json",
+      "sha256": "46a15f4826c90cf390433c1ad07f909ec7647a399d9ccb125ed8c7c9517998c8"
+    },
+    {
+      "platform": "linux-arm64",
+      "path": "channels/echelon-current/linux-arm64.json",
+      "sha256": "b2d2b293a7df602cc814e7ad9d7003dae817661b0eeacb1e23fe0ed580a94126"
+    },
+    {
+      "platform": "osx-x64",
+      "path": "channels/echelon-current/osx-x64.json",
+      "sha256": "3a0affccef231c7d90f152ccc788c985c1cb83ba31c426862e626f06bb8a70b5"
+    },
+    {
+      "platform": "osx-arm64",
+      "path": "channels/echelon-current/osx-arm64.json",
+      "sha256": "398a27053a73e9fc273a3f9e500ae9a2afdc82e267ac138af514428303195a33"
+    },
+    {
+      "platform": "win-x64",
+      "path": "channels/echelon-current/win-x64.json",
+      "sha256": "e7684b5be06f72c48ce3aa13b5ecb4385ac6b90a0349a4ae55f70bb9c565bc58"
+    }
+  ],
+  "components": [
+    {
+      "systemId": "praxis",
+      "version": "3.27.1",
+      "releaseManifestSha256": "720044e3901ea19825098f34e986b6874596a6a30aa3bfc4fbf983f4ca2acb84",
+      "platforms": [
+        "linux-x64",
+        "linux-arm64",
+        "osx-x64",
+        "osx-arm64",
+        "win-x64"
+      ]
+    },
+    {
+      "systemId": "ordo",
+      "version": "1.20.0",
+      "releaseManifestSha256": "ac58cf8b42542ad3ad3cb3d5e9e95abaf660e3dcef5b84f85a6b52b7255563c0",
+      "platforms": [
+        "linux-x64",
+        "linux-arm64",
+        "osx-x64",
+        "osx-arm64",
+        "win-x64"
+      ]
+    },
+    {
+      "systemId": "percepta",
+      "version": "0.1.0",
+      "releaseManifestSha256": "07b6291c63ff25e6b669edb8c845e48ba76831b6a6133efa4ad3a390439b1b2b",
+      "platforms": [
+        "linux-x64",
+        "linux-arm64",
+        "osx-x64",
+        "osx-arm64",
+        "win-x64"
+      ]
+    },
+    {
+      "systemId": "percepta-semantic",
+      "version": "0.4.0",
+      "releaseManifestSha256": "07e4e640816e480b456ad3ce6e3562cc7aae8717a75db5683a2addcac02b1ee8",
+      "platforms": [
+        "linux-x64",
+        "linux-arm64",
+        "osx-x64",
+        "osx-arm64",
+        "win-x64"
+      ]
+    },
+    {
+      "systemId": "dokimos",
+      "version": "0.13.0",
+      "releaseManifestSha256": "31706668af189ab628653f5d8f5f0be308e2e619f9f4f71b5b6e5139dca87c81",
+      "platforms": [
+        "linux-x64",
+        "linux-arm64",
+        "osx-x64",
+        "osx-arm64",
+        "win-x64"
+      ]
+    },
+    {
+      "systemId": "visual-engineering",
+      "version": "1.0.1",
+      "releaseManifestSha256": "23ab4fdb38d3fc7827519cc3c29df88c950211db1d53d114c53f36a662a0dbda",
+      "platforms": [
+        "linux-x64",
+        "linux-arm64",
+        "osx-x64",
+        "osx-arm64",
+        "win-x64"
+      ]
+    },
+    {
+      "systemId": "communication-engineering",
+      "version": "1.0.0",
+      "releaseManifestSha256": "d4b79053301635b6335caf81c2ca28b0721cca4a78967501be820a8eb7118296",
+      "platforms": [
+        "linux-x64",
+        "linux-arm64",
+        "osx-x64",
+        "osx-arm64",
+        "win-x64"
+      ]
+    },
+    {
+      "systemId": "tutela",
+      "version": "0.1.0",
+      "releaseManifestSha256": "5db1e8a1f039ae88b2b9426c7cbeec1783b40e29d58b0dfd40dfa90104a3c4ba",
+      "platforms": [
+        "linux-x64",
+        "linux-arm64",
+        "osx-x64",
+        "osx-arm64",
+        "win-x64"
+      ]
+    },
+    {
+      "systemId": "aegis",
+      "version": "2.0.2",
+      "releaseManifestSha256": "ec8d1004560e9735901d966574ac0f220344a2161cac696b59c2a22b463d5f5c",
+      "platforms": [
+        "linux-x64",
+        "linux-arm64",
+        "osx-x64",
+        "osx-arm64",
+        "win-x64"
+      ]
+    },
+    {
+      "systemId": "limen",
+      "version": "0.9.1",
+      "releaseManifestSha256": "54f088e76880308b2db1f7d447ad946d95d1a7f384893f0da2ae63937f6a1655",
+      "platforms": [
+        "linux-x64",
+        "linux-arm64",
+        "osx-x64",
+        "osx-arm64",
+        "win-x64"
+      ]
+    },
+    {
+      "systemId": "forma",
+      "version": "1.3.1",
+      "releaseManifestSha256": "11553a381968e08f3743ae87b95f62fe1eae712bfa42fe8431f2d760bd37fa83",
+      "platforms": [
+        "linux-x64",
+        "linux-arm64",
+        "osx-x64",
+        "osx-arm64",
+        "win-x64"
+      ]
+    },
+    {
+      "systemId": "folio",
+      "version": "0.4.3",
+      "releaseManifestSha256": "dd339a47a2d1b15515ac3776c840c430a794a2dfc0eb4a8a48ccc2397e7dbacc",
+      "platforms": [
+        "linux-x64",
+        "linux-arm64",
+        "osx-x64",
+        "osx-arm64",
+        "win-x64"
+      ]
+    },
+    {
+      "systemId": "strata",
+      "version": "0.1.2",
+      "releaseManifestSha256": "440b4dc3da770d3e38d0374ae6f03874095b9110b41cf89d76f1b2cd553bfdcf",
+      "platforms": [
+        "linux-x64",
+        "osx-x64",
+        "osx-arm64",
+        "win-x64"
+      ]
+    },
+    {
+      "systemId": "arca",
+      "version": "0.7.1",
+      "releaseManifestSha256": "2816bf4728ccd150b48593f5b496c46d9e25be97406f696fe65c62e27e16a27a",
+      "platforms": [
+        "linux-x64",
+        "linux-arm64",
+        "osx-x64",
+        "osx-arm64",
+        "win-x64"
+      ]
+    },
+    {
+      "systemId": "fides",
+      "version": "0.3.0",
+      "releaseManifestSha256": "9df28fecd436a288cf5baefe85fa9d003fd8116bdfce1d1a034ba1b92df0137d",
+      "platforms": [
+        "linux-x64",
+        "linux-arm64",
+        "osx-x64",
+        "osx-arm64",
+        "win-x64"
+      ]
+    },
+    {
+      "systemId": "summa-contracts",
+      "version": "0.1.0",
+      "releaseManifestSha256": "b952e4c667bc83aae23092397e8de3bcd75ecd2a6d59ef7d1047f2f5d094bcfe",
+      "platforms": [
+        "linux-x64",
+        "linux-arm64",
+        "osx-x64",
+        "osx-arm64",
+        "win-x64"
+      ]
+    },
+    {
+      "systemId": "limen-fsharp",
+      "version": "0.9.1",
+      "releaseManifestSha256": "c16f68bb8338a008f304f8ad110e3434dc3d4e9e12fa27ff07676182c7a486ca",
+      "platforms": [
+        "linux-x64",
+        "linux-arm64",
+        "osx-x64",
+        "osx-arm64",
+        "win-x64"
+      ]
+    },
+    {
+      "systemId": "echelon-theme",
+      "version": "1.1.3",
+      "releaseManifestSha256": "581e7af5ebcf757e02087427870a5149c7f9c44de213f996017e4511aff9e8e2",
+      "platforms": [
+        "linux-x64",
+        "linux-arm64",
+        "osx-x64",
+        "osx-arm64",
+        "win-x64"
+      ]
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "verified-completion-attested",
+      "platform": "linux-x64",
+      "state": "enabled"
+    },
+    {
+      "id": "verified-completion-attested",
+      "platform": "linux-arm64",
+      "state": "enabled"
+    },
+    {
+      "id": "verified-completion-attested",
+      "platform": "osx-x64",
+      "state": "enabled"
+    },
+    {
+      "id": "verified-completion-attested",
+      "platform": "osx-arm64",
+      "state": "enabled"
+    },
+    {
+      "id": "verified-completion-attested",
+      "platform": "win-x64",
+      "state": "enabled"
+    }
+  ],
+  "status": "approved",
+  "approval": {
+    "by": "kemiller2002",
+    "at": "2026-12-10T12:54:00Z",
+    "statement": [
+      "Approve"
+    ],
+    "decision": "Owner instruction in this session on 2026-12-10, answering the session's request: \"Do you approve echelon-current 1.45.0 for recording on registry PR #139 and merging?\", asked after listing the set's exact changes. The owner answered \"Approve\". The set moves exactly five selections from 1.44.0: Praxis 3.26.0 -> 3.27.1, Dokimos 0.12.0 -> 0.13.0, Forma 1.0.1 -> 1.3.1, Folio 0.4.1 -> 0.4.3 (licence changes from MIT to PolyForm-Noncommercial; selected on the owner's earlier instruction \"Take the most current version of folio.\") and the Echelon theme 1.1.0 -> 1.1.3 (UNLICENSED); nothing else",
+    "recordedBy": "anthropic/claude-code, on the owner's explicit instruction (\"Approve\", 2026-12-10, approving echelon-current 1.45.0); recorded after REG-RU-007 passed in CI against released Conditor 0.10.35 on this exact set and Conditor qualified it (conditor#156); no VER-003 exception applies",
+    "recordedAt": "2026-12-10T12:54:43Z",
+    "evidence": [
+      {
+        "kind": "reg-ru-007",
+        "url": "https://github.com/kemiller2002/echelon-registry/actions/runs/48114334654/job/148993361490",
+        "description": "REG-RU-007 against the latest released Conditor, v0.10.35, on this exact set (head 5ac3eba); distribution conformance on all five platforms (echelon-registry#139)"
+      },
+      {
+        "kind": "conditor-qualification",
+        "url": "https://github.com/kemiller2002/conditor/pull/156",
+        "description": "Conditor qualification of Praxis 3.27.1 and the echelon-current 1.45.0 kickoff set (runKickoffSet1450, CI jobs echelon-registry-139-qualification and echelon-current-1-45-0-kickoff-set-qualification over the vendored 1.45.0 linux-x64 set); CI 43/43 green on head 0fc95fd, merged as 598c70e and released as v0.10.35"
+      }
+    ]
+  }
+}

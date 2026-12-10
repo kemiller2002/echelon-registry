@@ -184,6 +184,12 @@
       "sha256": "87754d1831a82a742b63804705eb3c03c9acda34f7c69d9a1760ba9107efc299"
     },
     {
+      "systemId": "praxis",
+      "version": "3.27.1",
+      "manifest": "releases/praxis/3.27.1.release.json",
+      "sha256": "720044e3901ea19825098f34e986b6874596a6a30aa3bfc4fbf983f4ca2acb84"
+    },
+    {
       "systemId": "ordo",
       "version": "1.4.0",
       "manifest": "releases/ordo/1.4.0.release.json",
@@ -328,6 +334,12 @@
       "sha256": "e932ac1bf8922c142a881f1a1f85d12dad7c33af0c252f598f22e4d6d415820e"
     },
     {
+      "systemId": "dokimos",
+      "version": "0.13.0",
+      "manifest": "releases/dokimos/0.13.0.release.json",
+      "sha256": "31706668af189ab628653f5d8f5f0be308e2e619f9f4f71b5b6e5139dca87c81"
+    },
+    {
       "systemId": "visual-engineering",
       "version": "1.0.0",
       "manifest": "releases/visual-engineering/1.0.0.release.json",
@@ -466,6 +478,12 @@
       "sha256": "9ba65daedb5171c3bd369ae34d01ef8e1b159e1d3f0f6a3db3e58db5abae5774"
     },
     {
+      "systemId": "forma",
+      "version": "1.3.1",
+      "manifest": "releases/forma/1.3.1.release.json",
+      "sha256": "11553a381968e08f3743ae87b95f62fe1eae712bfa42fe8431f2d760bd37fa83"
+    },
+    {
       "systemId": "folio",
       "version": "0.3.0",
       "manifest": "releases/folio/0.3.0.release.json",
@@ -484,6 +502,12 @@
       "sha256": "d453d980ce7f81e3c5bd227e34bd8d287417ea79ca09aa97ae9fdc56a28c6880"
     },
     {
+      "systemId": "folio",
+      "version": "0.4.3",
+      "manifest": "releases/folio/0.4.3.release.json",
+      "sha256": "dd339a47a2d1b15515ac3776c840c430a794a2dfc0eb4a8a48ccc2397e7dbacc"
+    },
+    {
       "systemId": "echelon-theme",
       "version": "1.0.0",
       "manifest": "releases/echelon-theme/1.0.0.release.json",
@@ -494,6 +518,12 @@
       "version": "1.1.0",
       "manifest": "releases/echelon-theme/1.1.0.release.json",
       "sha256": "7909ed0a38348327efd46ae4bdaf72d626550b46071e5d788a1e021bacc3d295"
+    },
+    {
+      "systemId": "echelon-theme",
+      "version": "1.1.3",
+      "manifest": "releases/echelon-theme/1.1.3.release.json",
+      "sha256": "581e7af5ebcf757e02087427870a5149c7f9c44de213f996017e4511aff9e8e2"
     },
     {
       "systemId": "strata",
@@ -640,6 +670,12 @@
       "version": "1.44.0",
       "manifest": "profiles/echelon-current.profile.json",
       "sha256": "f0c67f5c0090b51a477f7507ac228ed0f23a5f1dd416e8333b5fcb250775d8ce"
+    },
+    {
+      "id": "echelon-current",
+      "version": "1.45.0",
+      "manifest": "profiles/echelon-current.profile.json",
+      "sha256": "5fb32bd16d2c30fdfd8ad431c849eb8e998a57dc12c2db765c9519e896367b7b"
     }
   ]
 }

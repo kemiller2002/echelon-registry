@@ -113,4 +113,5 @@
 | WI-0108 | Cut echelon-current 1.44.0 (replaces #130): register Praxis 3.26.1, Forma 1.3.1, Folio 0.4.3, Limen F# 0.9.1, Echelon theme 1.1.3; select Fides 0.3.0, Dokimos 0.12.0, Strata 0.1.2, Limen F# 0.9.1 | complete |  | medium |
 | WI-0109 | Register Conditor 0.10.34 (qualifies Praxis 3.27.0 and the echelon-current 1.44.0 kickoff set) | complete |  | medium |
 | WI-0110 | Register Dokimos 0.13.0 (CI-policy-conformant managed workflow; verification candidate falls back to git HEAD) | complete |  | medium |
+| WI-0111 | Register Praxis 3.27.1 and cut echelon-current 1.45.0: Praxis 3.27.1, Dokimos 0.13.0, Forma 1.3.1, Folio 0.4.3, Echelon theme 1.1.3 | complete |  | medium |
 | WI-0112 | Register Conditor 0.10.35 | complete |  | medium |
