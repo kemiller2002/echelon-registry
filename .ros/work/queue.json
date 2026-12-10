@@ -2358,10 +2358,10 @@
       "description": null,
       "tags": [],
       "priority": "medium",
-      "status": "ready",
+      "status": "complete",
       "attachments": [],
       "createdAt": "2026-12-08T17:04:59.993Z",
-      "updatedAt": "2026-12-08T17:05:02.145Z",
+      "updatedAt": "2026-12-10T12:55:50.204Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",
