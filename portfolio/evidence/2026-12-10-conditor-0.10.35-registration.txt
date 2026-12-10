@@ -1,0 +1,12 @@
+Conditor v0.10.35 registration evidence (2026-12-10T07:59:29.782Z)
+tag v0.10.35 -> 1017e69313dce0b75ac34813a0b61ca2258ed468 (Release v0.10.35, parent 598c70e = merge of conditor#156)
+release run: https://github.com/kemiller2002/conditor/actions/runs/48499341429 (workflow_dispatch release, success)
+checksums.txt conditor-linux-x64: 8289ce7e42b034a37dc55b2da96f63a5c825c77d940772a4cc58fc59768ad71a matches downloaded asset
+echelon-release.json sha256: 8c8c4011abe6a4111c0437ac22eb2a3cb9f3d78ca2e50532ececb30f426d650a (byte copy of release asset, commit field 1017e69)
+qualifies: Praxis 3.27.1 and the echelon-current 1.45.0 kickoff set (echelon-registry#139)
+conformance:
+  validate-release-metadata:   records carrying releasedAt or migrationNotes: 0
+  validate-manifest-references: PASS
+  validate-staleness-policy:   echelon-current declares a policy: false
+  validate-release-sets:       PASS, current echelon-current@1.44.0 approved, 20 record(s)
+  validate-capability-pairing: PASS
