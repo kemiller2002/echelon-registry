@@ -115,4 +115,4 @@
 | WI-0110 | Register Dokimos 0.13.0 (CI-policy-conformant managed workflow; verification candidate falls back to git HEAD) | complete |  | medium |
 | WI-0111 | Register Praxis 3.27.1 and cut echelon-current 1.45.0: Praxis 3.27.1, Dokimos 0.13.0, Forma 1.3.1, Folio 0.4.3, Echelon theme 1.1.3 | complete |  | medium |
 | WI-0112 | Register Conditor 0.10.35 | complete |  | medium |
-| WI-0113 | Register Fides 0.4.0 and propose echelon-current 1.46.0 | ready |  | medium |
+| WI-0113 | Register Fides 0.4.0 and propose echelon-current 1.46.0 | complete |  | medium |
