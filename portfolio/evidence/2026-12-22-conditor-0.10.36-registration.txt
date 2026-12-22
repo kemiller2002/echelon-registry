@@ -1,0 +1,15 @@
+Conditor v0.10.36 registration evidence (2026-12-22T18:19:09.000Z)
+tag v0.10.36 -> 7bfe62978fc6fba02bb98892ff4c26282c494790 (Release v0.10.36, parent 36f1be4 = merge of conditor#157)
+release run: https://github.com/kemiller2002/conditor/actions/runs/51132542158 (workflow_dispatch release, success on attempt 2;
+  attempt 1 failed only in publish (linux-musl-arm64) at "Attest binary provenance" with "InternalError: error retrieving identity token";
+  that job alone was re-run once)
+checksums.txt conditor-linux-x64: 06d5f6608ffc08007bbb6fb26cafd697aad02a44466fbe880e61c36aee777425 matches downloaded asset
+gh attestation verify conditor-linux-x64 (signer workflow kemiller2002/conditor/.github/workflows/release.yml): exit 0
+echelon-release.json sha256: d02930516b8794f103cdef20fefd576db2c3820254f037b6a2033086fac7c573 (byte copy of release asset, commit field 7bfe629)
+qualifies: the echelon-current 1.46.0 kickoff set (echelon-registry#141; WebScaffoldTests.runKickoffSet1460). No qualified version added or removed.
+local validate-conditor-qualification against the v0.10.36 binary on this branch: PASS (5 platforms)
+conformance (last line of each validator):
+  release-metadata:   records carrying releasedAt or migrationNotes: 0
+  manifest-references:   self-test: 3 findings on a tree with dangling references, as expected
+  release-sets: EP-A6a: sets/echelon-current/1.46.0.json: echelon-current 1.46.0 is selected as current but is not approved (EP-A6a-R2)
+  capability-pairing: Capability pairing PASS
