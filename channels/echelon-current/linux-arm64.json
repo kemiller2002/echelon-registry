@@ -2,8 +2,8 @@
   "schema": "echelon.resolved-release-set/v1",
   "profile": {
     "id": "echelon-current",
-    "version": "1.45.0",
-    "sha256": "5fb32bd16d2c30fdfd8ad431c849eb8e998a57dc12c2db765c9519e896367b7b"
+    "version": "1.46.0",
+    "sha256": "f652fbc9724b30dd086f1ef0c712654a2c709a1841494dd5e3b51c502107f843"
   },
   "platform": "linux-arm64",
   "resolver": {
@@ -11,7 +11,7 @@
     "version": "0.1.0"
   },
   "catalogSnapshot": {
-    "sha256": "65cce819e55b45649504a7929bfc9f2929a4244e8cdaba7dc01bcd6e1d00a79f"
+    "sha256": "33dcad9b80b8591427dbfa64b4b354d6f2629ec61c4aaed4394d39f08fcb8059"
   },
   "components": [
     {
@@ -490,59 +490,65 @@
       "systemId": "fides",
       "role": "project-binding",
       "required": false,
-      "version": "0.3.0",
+      "version": "0.4.0",
       "repository": "kemiller2002/fides",
-      "tag": "v0.3.0",
-      "commit": "c15e9c00c49b2f242eb8d280253c7cbdba9f43d1",
+      "tag": "v0.4.0",
+      "commit": "8ee7d8deed4502d1aafe6d285d1ac43c79ed34d9",
       "releaseStage": "stable",
       "lifecycleState": "active",
       "distributionClass": "nuget-library",
       "executable": null,
       "releaseManifest": {
         "schema": "echelon.release/v2",
-        "sha256": "9df28fecd436a288cf5baefe85fa9d003fd8116bdfce1d1a034ba1b92df0137d"
+        "sha256": "927720f597a80020f7fa1ad7880baa7d616985466ef9edb9bb831de522d3a060"
       },
       "distribution": {
         "mechanism": "github-release",
         "package": null,
-        "url": "https://github.com/kemiller2002/fides/releases/tag/v0.3.0"
+        "url": "https://github.com/kemiller2002/fides/releases/tag/v0.4.0"
       },
       "artifacts": [
         {
-          "name": "EchelonFoundry.Fides.0.3.0.nupkg",
+          "name": "EchelonFoundry.Fides.0.4.0.nupkg",
           "purpose": "package",
           "platform": null,
-          "sha256": "7fd9ccc9e322b1037872328921898a4a6951c2ef160954eccdd0d3638f51e945"
+          "sha256": "5f5ec1ea24a43f14b19bb6bf2d0f949d410cc630b9886a935d1318c0ab413cc0"
         },
         {
-          "name": "EchelonFoundry.Fides.Arca.0.3.0.nupkg",
+          "name": "EchelonFoundry.Fides.Arca.0.4.0.nupkg",
           "purpose": "package",
           "platform": null,
-          "sha256": "72383596a71dd95e11ac5ae24db462c887f94ad14bda9d10e181a93452f86181"
+          "sha256": "648a24e8d40d53a4c3205d7792c1512be0676c3e480391e5e5043d4f2acd6747"
         },
         {
-          "name": "EchelonFoundry.Fides.Client.0.3.0.nupkg",
+          "name": "EchelonFoundry.Fides.Authority.0.4.0.nupkg",
           "purpose": "package",
           "platform": null,
-          "sha256": "a057e209304a8e1af344f01a83f4cbb47140de906eccac7499bf37385a2bb75c"
+          "sha256": "d157528b850fc94647b9a91c102219312cf63d78c72dae4533aa0c5511c5e7af"
         },
         {
-          "name": "EchelonFoundry.Fides.Hosting.0.3.0.nupkg",
+          "name": "EchelonFoundry.Fides.Client.0.4.0.nupkg",
           "purpose": "package",
           "platform": null,
-          "sha256": "395fca1f9ecdd36db3931f3ceed39cb66ef3bae838e4cf8cad23dc9b63238a7f"
+          "sha256": "1fef89035fe9a1c89fbefd7e6b697d7a88ec9846901e4031f22d38677811b544"
+        },
+        {
+          "name": "EchelonFoundry.Fides.Hosting.0.4.0.nupkg",
+          "purpose": "package",
+          "platform": null,
+          "sha256": "e06076bb40652393790f93c8717b1d9bcb44adf863b8bb70567278d6a21c8009"
         },
         {
           "name": "fides-sbom.cdx.json",
           "purpose": "sbom",
           "platform": null,
-          "sha256": "272dcd356d74ecf11ff2ae9f2b6931debe9eb4a771e876bdd6e9a3614e8d3620"
+          "sha256": "c2f543253a32d4a835bb3d3eed7524689836821710d2b0dbddbea9b17aa7cd0d"
         },
         {
           "name": "checksums.txt",
           "purpose": "checksums",
           "platform": null,
-          "sha256": "1463928ef1e9cc79081a1753638d901f32eec3e389539457b4b811f62ec3233a"
+          "sha256": "41d43ee2b994ddc3dffe5021aba01da7629a93b9c0af83e5e2ad42702fdfb4cd"
         }
       ]
     },

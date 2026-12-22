@@ -1,0 +1,85 @@
+{
+  "schema": "echelon.release/v2",
+  "systemId": "fides",
+  "version": "0.4.0",
+  "repository": "kemiller2002/fides",
+  "tag": "v0.4.0",
+  "commit": "8ee7d8deed4502d1aafe6d285d1ac43c79ed34d9",
+  "releaseStage": "stable",
+  "lifecycleState": "active",
+  "distributionClass": "nuget-library",
+  "executable": null,
+  "compatibilityAliases": [],
+  "provides": [],
+  "distributions": [
+    {
+      "mechanism": "github-release",
+      "package": null,
+      "url": "https://github.com/kemiller2002/fides/releases/tag/v0.4.0"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "EchelonFoundry.Fides.0.4.0.nupkg",
+      "purpose": "package",
+      "platform": null,
+      "sha256": "5f5ec1ea24a43f14b19bb6bf2d0f949d410cc630b9886a935d1318c0ab413cc0",
+      "mediaType": "application/zip"
+    },
+    {
+      "name": "EchelonFoundry.Fides.Arca.0.4.0.nupkg",
+      "purpose": "package",
+      "platform": null,
+      "sha256": "648a24e8d40d53a4c3205d7792c1512be0676c3e480391e5e5043d4f2acd6747",
+      "mediaType": "application/zip"
+    },
+    {
+      "name": "EchelonFoundry.Fides.Authority.0.4.0.nupkg",
+      "purpose": "package",
+      "platform": null,
+      "sha256": "d157528b850fc94647b9a91c102219312cf63d78c72dae4533aa0c5511c5e7af",
+      "mediaType": "application/zip"
+    },
+    {
+      "name": "EchelonFoundry.Fides.Client.0.4.0.nupkg",
+      "purpose": "package",
+      "platform": null,
+      "sha256": "1fef89035fe9a1c89fbefd7e6b697d7a88ec9846901e4031f22d38677811b544",
+      "mediaType": "application/zip"
+    },
+    {
+      "name": "EchelonFoundry.Fides.Hosting.0.4.0.nupkg",
+      "purpose": "package",
+      "platform": null,
+      "sha256": "e06076bb40652393790f93c8717b1d9bcb44adf863b8bb70567278d6a21c8009",
+      "mediaType": "application/zip"
+    },
+    {
+      "name": "fides-exchange-linux-arm64.zip",
+      "purpose": "application",
+      "platform": "linux-arm64",
+      "sha256": "25394c63eb9f2b03daa5b63fb3e2aa88cd63c54b3cfeac2db5f94151f205b794",
+      "mediaType": "application/zip"
+    },
+    {
+      "name": "fides-sbom.cdx.json",
+      "purpose": "sbom",
+      "platform": null,
+      "sha256": "c2f543253a32d4a835bb3d3eed7524689836821710d2b0dbddbea9b17aa7cd0d",
+      "mediaType": "application/vnd.cyclonedx\u002Bjson"
+    },
+    {
+      "name": "checksums.txt",
+      "purpose": "checksums",
+      "platform": null,
+      "sha256": "41d43ee2b994ddc3dffe5021aba01da7629a93b9c0af83e5e2ad42702fdfb4cd",
+      "mediaType": "text/plain"
+    }
+  ],
+  "evidence": {
+    "sbom": {
+      "artifactName": "fides-sbom.cdx.json",
+      "sha256": "c2f543253a32d4a835bb3d3eed7524689836821710d2b0dbddbea9b17aa7cd0d"
+    }
+  }
+}
