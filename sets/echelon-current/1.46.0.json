@@ -286,5 +286,27 @@
       "state": "enabled"
     }
   ],
-  "status": "proposed"
+  "status": "approved",
+  "approval": {
+    "by": "kemiller2002",
+    "at": "2026-12-22T17:58:19Z",
+    "statement": [
+      "Approved"
+    ],
+    "decision": "Owner instruction in this session on 2026-12-22, answering the session's request: \"Do you approve echelon-current 1.46.0 (Fides 0.3.0 → 0.4.0, nothing else) for recording on echelon-registry PR 141 and merging?\". The owner answered \"Approved\". The set moves exactly one selection from 1.45.0: Fides 0.3.0 -> 0.4.0. When the session reported that no Conditor qualification existed yet, the owner instructed \"Kick off conditor\" (2026-12-22).",
+    "recordedBy": "anthropic/claude-code, on the owner's explicit instruction (\"Approved\", 2026-12-22, approving echelon-current 1.46.0); recorded after REG-RU-007 passed in CI against released Conditor 0.10.36 on this exact set and Conditor qualified it (conditor#157); no VER-003 exception applies",
+    "recordedAt": "2026-12-22T18:22:41Z",
+    "evidence": [
+      {
+        "kind": "reg-ru-007",
+        "url": "https://github.com/kemiller2002/echelon-registry/actions/runs/51134330260/job/157913079002",
+        "description": "REG-RU-007 against the latest released Conditor, v0.10.36, on this exact set (head 4dc9407); distribution conformance on all five platforms (echelon-registry#141)"
+      },
+      {
+        "kind": "conditor-qualification",
+        "url": "https://github.com/kemiller2002/conditor/pull/157",
+        "description": "Conditor echelon-current 1.46.0 kickoff-set qualification (WebScaffoldTests.runKickoffSet1460 over the vendored 1.46.0 linux-x64 set, sha256 d47e5626...; Fides 0.4.0 digests matched; no descriptor selection or native tool moves from 1.45.0). No new environment-install CI job was added: every native tool is the one 1.45.0's job installs. CI 42/42 green on head 1131255, merged as 36f1be4 and released as v0.10.36 (release run 51132542158, second attempt)"
+      }
+    ]
+  }
 }
