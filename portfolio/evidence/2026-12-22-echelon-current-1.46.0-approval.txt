@@ -1,0 +1,11 @@
+echelon-current 1.46.0 approval evidence (2026-12-22)
+Owner (kemiller2002) was asked in session: "Do you approve echelon-current 1.46.0 (Fides 0.3.0 → 0.4.0, nothing else) for recording on echelon-registry PR 141 and merging?"
+Owner answered: "Approved" (2026-12-22T17:58:19Z)
+The session then reported that no Conditor qualification existed for this set; the owner instructed: "Kick off conditor".
+The set moves exactly one selection from 1.45.0: Fides 0.3.0 -> 0.4.0.
+REG-RU-007 against Conditor v0.10.36: https://github.com/kemiller2002/echelon-registry/actions/runs/51134330260/job/157913079002 (PASS, head 4dc9407)
+Conditor qualification: https://github.com/kemiller2002/conditor/pull/157 (runKickoffSet1460; released v0.10.36, registered on this PR)
+  No new environment-install CI job was added in Conditor: every native tool in 1.46.0 is the one 1.45.0's job installs.
+Local conformance after recording: validate-release-sets PASS (echelon-current@1.46.0 approved, 22 records), capability pairing PASS,
+manifest references PASS, release metadata PASS, current channel PASS.
+Not covered: Fides 0.4.0's central authority is not live-verified (Fides WI-0077); registration says nothing about production readiness.

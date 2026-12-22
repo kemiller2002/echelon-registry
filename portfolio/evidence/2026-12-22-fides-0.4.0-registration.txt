@@ -1,0 +1,10 @@
+Fides 0.4.0 registration evidence (2026-12-22)
+Release: https://github.com/kemiller2002/fides/releases/tag/v0.4.0 (tag v0.4.0 -> 8ee7d8deed4502d1aafe6d285d1ac43c79ed34d9, merge of kemiller2002/fides#52)
+Release workflow: https://github.com/kemiller2002/fides/actions/runs/51123075121 (PASS; its own checksum, attestation and published-asset verification steps passed; nuget.org push skipped, NUGET_USER unset)
+releases/fides/0.4.0.release.json is the published echelon-release.json, byte for byte (sha256 927720f597a80020f7fa1ad7880baa7d616985466ef9edb9bb831de522d3a060).
+All eight published assets were downloaded in the registering session and each SHA-256 equals the manifest's.
+gh attestation verify EchelonFoundry.Fides.Authority.0.4.0.nupkg --repo kemiller2002/fides: 1 attestation, workflow .github/workflows/release.yml at refs/heads/main. The other assets were not individually re-verified here; the release workflow verified them.
+New in this release: package EchelonFoundry.Fides.Authority (five packages, was four).
+Not live-verified: Fides 0.4.0's central authority has not run against real GitHub or AWS (Fides FID-CEN-019).
+echelon-current 1.46.0 is generated as proposed: it moves exactly one selection from 1.45.0, Fides 0.3.0 -> 0.4.0. Not approved at the time of writing.
+Local conformance: validate-current-channel PASS, capability pairing PASS, manifest references PASS, release metadata PASS; validate-release-sets refuses 1.46.0 until approved (EP-A6a-R2). REG-RU-007 not run locally.

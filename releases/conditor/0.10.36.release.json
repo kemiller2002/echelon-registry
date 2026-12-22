@@ -1,0 +1,86 @@
+{
+  "schema": "echelon.release/v2",
+  "systemId": "conditor",
+  "version": "0.10.36",
+  "repository": "kemiller2002/conditor",
+  "tag": "v0.10.36",
+  "commit": "7bfe62978fc6fba02bb98892ff4c26282c494790",
+  "releaseStage": "stable",
+  "lifecycleState": "active",
+  "distributionClass": "self-contained-native-cli",
+  "executable": "conditor",
+  "compatibilityAliases": [],
+  "provides": [],
+  "distributions": [
+    {
+      "mechanism": "github-release",
+      "package": null,
+      "url": "https://github.com/kemiller2002/conditor/releases/tag/v0.10.36"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "conditor-linux-x64",
+      "purpose": "executable",
+      "platform": "linux-x64",
+      "sha256": "06d5f6608ffc08007bbb6fb26cafd697aad02a44466fbe880e61c36aee777425",
+      "mediaType": "application/octet-stream"
+    },
+    {
+      "name": "conditor-linux-arm64",
+      "purpose": "executable",
+      "platform": "linux-arm64",
+      "sha256": "fbc693e1a299a787e64f473b676c4fd7ae049a682b18887f734ff8c2f803bdeb",
+      "mediaType": "application/octet-stream"
+    },
+    {
+      "name": "conditor-linux-musl-x64",
+      "purpose": "executable",
+      "platform": "linux-musl-x64",
+      "sha256": "a2f17ed4253ae5d3adf822a92efdeda422ebe76bf0c88dadbe41ddf3d661b4fa",
+      "mediaType": "application/octet-stream"
+    },
+    {
+      "name": "conditor-linux-musl-arm64",
+      "purpose": "executable",
+      "platform": "linux-musl-arm64",
+      "sha256": "5c293d34b0df836d593ef3301e6ff6f23399c3e5805d276affe650bceecb8ce2",
+      "mediaType": "application/octet-stream"
+    },
+    {
+      "name": "conditor-osx-x64",
+      "purpose": "executable",
+      "platform": "osx-x64",
+      "sha256": "aaeea5f7c30c46cd52f3d847d8ecf63220e9befd2f265037b07a320a8bb71585",
+      "mediaType": "application/octet-stream"
+    },
+    {
+      "name": "conditor-osx-arm64",
+      "purpose": "executable",
+      "platform": "osx-arm64",
+      "sha256": "079b0329f56844ed9c406e2f487f8971f2a36eef450276f3a4ddca004c8063e9",
+      "mediaType": "application/octet-stream"
+    },
+    {
+      "name": "conditor-win-x64.exe",
+      "purpose": "executable",
+      "platform": "win-x64",
+      "sha256": "dee6b26721c10b3193f35458d4224b29b0e890ab7d16576bc1f851ce52c7faee",
+      "mediaType": "application/vnd.microsoft.portable-executable"
+    },
+    {
+      "name": "conditor-win-arm64.exe",
+      "purpose": "executable",
+      "platform": "win-arm64",
+      "sha256": "03b5a25b769ca2486de0c4f41ec2d98374f9336bb6eaa5567af174bb9073000d",
+      "mediaType": "application/vnd.microsoft.portable-executable"
+    },
+    {
+      "name": "checksums.txt",
+      "purpose": "checksums",
+      "platform": null,
+      "sha256": "bad861c6ceb952e788fd9d4d308488384b98937b9eb9b42c2f21ede35d3de897",
+      "mediaType": "text/plain"
+    }
+  ]
+}

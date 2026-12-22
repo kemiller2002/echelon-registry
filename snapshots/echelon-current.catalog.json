@@ -622,6 +622,12 @@
       "sha256": "9df28fecd436a288cf5baefe85fa9d003fd8116bdfce1d1a034ba1b92df0137d"
     },
     {
+      "systemId": "fides",
+      "version": "0.4.0",
+      "manifest": "releases/fides/0.4.0.release.json",
+      "sha256": "927720f597a80020f7fa1ad7880baa7d616985466ef9edb9bb831de522d3a060"
+    },
+    {
       "systemId": "summa-contracts",
       "version": "0.1.0",
       "manifest": "releases/summa-contracts/0.1.0.release.json",
@@ -673,9 +679,9 @@
     },
     {
       "id": "echelon-current",
-      "version": "1.45.0",
+      "version": "1.46.0",
       "manifest": "profiles/echelon-current.profile.json",
-      "sha256": "5fb32bd16d2c30fdfd8ad431c849eb8e998a57dc12c2db765c9519e896367b7b"
+      "sha256": "f652fbc9724b30dd086f1ef0c712654a2c709a1841494dd5e3b51c502107f843"
     }
   ]
 }
