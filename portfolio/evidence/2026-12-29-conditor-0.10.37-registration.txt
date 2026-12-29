@@ -1,0 +1,8 @@
+Conditor v0.10.37 registration evidence (2026-12-29T16:23:26Z)
+tag v0.10.37 -> 6f1d2d75c01198dd84e7ea68f9fb4b3b22f3a6f1 (Release v0.10.37, parent c3a7b57 = merge of conditor#162)
+release run: https://github.com/kemiller2002/conditor/actions/runs/52562091851 (workflow_dispatch release, success)
+checksums.txt conditor-linux-x64: ea496f760f18d77374c551c3a1dfc29df0ae74aeab664dd9ccd86d63db53f54a matches the downloaded asset; every checksum in checksums.txt equals the manifest's
+gh attestation verify conditor-linux-x64: exit 0
+echelon-release.json sha256: 5aa4a9746dee94431934556c3716e94bd54c0ab8aeff15032910ecbbc2d9b3fb (byte copy of the release asset, commit field 6f1d2d7)
+qualifies: Forma 2.2.1 and the echelon-current 1.47.0 kickoff set (echelon-registry#142)
+local validate-conditor-qualification against the v0.10.37 binary on this branch: PASS (5 platforms)

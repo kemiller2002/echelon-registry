@@ -1,0 +1,9 @@
+Forma 2.2.1 registration evidence (2026-12-29)
+Release: https://github.com/kemiller2002/forma/releases/tag/v2.2.1 (tag v2.2.1 -> 20c8282046200254ed2323f23cac3a1f9bf9cb7d)
+The release publishes no echelon-release.json (HTTP 404), so releases/forma/2.2.1.release.json is written in the shape of 1.3.1's record.
+The five recorded assets were downloaded in the registering session and hashed. forma-marketing.css and forma-all.css match the release's own forma-marketing.sha256.
+The package tarball's sha512 equals the integrity npm publishes for @echelon-foundry/design-system 2.2.1. Build-provenance attestation was not checked.
+Forma 2.0.0 is a major release: it removes or renames no class, attribute or token, but changes layouts and refuses some markup its checker accepted (forma CHANGELOG.md).
+Consumer trial: a private consumer application's browser suite passed on 2.2.1 apart from its own pinned-version assertion; 31 of 34 compared screens were identical to 1.3.1.
+echelon-current 1.47.0 is generated as proposed. It moves exactly one selection from 1.46.0, Forma 1.3.1 -> 2.2.1, and widens the profile's Forma range from <2.0.0 to <3.0.0. Not approved at the time of writing.
+Local conformance: validate-current-channel, capability pairing, manifest references, release metadata and staleness policy PASS. validate-release-sets refuses 1.47.0 until approved (EP-A6a-R2). REG-RU-007 refuses it against released Conditor 0.10.36, which qualifies Forma up to 1.3.1.

@@ -2414,6 +2414,27 @@
       },
       "source": "manual",
       "sourceReference": null
+    },
+    {
+      "id": "WI-0114",
+      "title": "Register Forma 2.2.1 and propose echelon-current 1.47.0",
+      "description": "Owner instruction 2026-12-29: \"Update the registry also if need be. Move to the most current components that are built.\" Forma is the only channel component whose newest release the channel does not select.",
+      "tags": [],
+      "priority": "medium",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-29T15:13:04Z",
+      "updatedAt": "2026-12-29T15:13:04Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "owner",
+      "sourceReference": null
     }
   ]
 }
