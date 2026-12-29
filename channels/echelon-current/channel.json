@@ -3,38 +3,38 @@
   "id": "echelon-current",
   "profile": {
     "id": "echelon-current",
-    "version": "1.46.0",
-    "sha256": "f652fbc9724b30dd086f1ef0c712654a2c709a1841494dd5e3b51c502107f843"
+    "version": "1.47.0",
+    "sha256": "ac44777471badfdd394f1c53f3f6c70da036016fa525d05cb7c0019df4055cfe"
   },
   "catalogSnapshot": {
     "path": "snapshots/echelon-current.catalog.json",
-    "sha256": "33dcad9b80b8591427dbfa64b4b354d6f2629ec61c4aaed4394d39f08fcb8059"
+    "sha256": "5d5e74f80f9648f94f2b6b63320a3461feaad23b45053bf5be684b7e64317dfe"
   },
   "platforms": [
     {
       "platform": "linux-x64",
       "path": "channels/echelon-current/linux-x64.json",
-      "sha256": "d47e562690f361ef023a080bf527c225c487929c7ec5fe1974efb5ef8a8ca35d"
+      "sha256": "be390ace370bdea1f54927fbb609dadffb1991034fb0f47c29fb738dde4d46ab"
     },
     {
       "platform": "linux-arm64",
       "path": "channels/echelon-current/linux-arm64.json",
-      "sha256": "2089d25786a677070d6a98333932b940c2be5bbf97acdd43b94fe5b183df4a09"
+      "sha256": "b85061c7d663c3c0173fc464763388213b68ba824b398b4035da140a07e3e8ba"
     },
     {
       "platform": "osx-x64",
       "path": "channels/echelon-current/osx-x64.json",
-      "sha256": "aa3290edc319f8c85388b3b64e034b13e535366eadd55fe354e6bad0bad3802f"
+      "sha256": "c5ccd9c0d041c8f28fb92e935042ed6e0a5923fc00989473485cdbfa71b0123d"
     },
     {
       "platform": "osx-arm64",
       "path": "channels/echelon-current/osx-arm64.json",
-      "sha256": "3ba878415a07112b8be88a9dc01693f0ec18ff5901ceb916abc21878b88dd5dc"
+      "sha256": "a8cc0a6b267f954301ddb0e832db3cc265eeb0c151ecba65d5bcd761f779a121"
     },
     {
       "platform": "win-x64",
       "path": "channels/echelon-current/win-x64.json",
-      "sha256": "13e91f4b32ac488cf9eefcf5754fb3b0a16f0952a11056efddd3de54a9128386"
+      "sha256": "032f72c8628b307b7bc26e4452336a8935474b1f10116fe0d7405f6546c59e2f"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schema": "echelon.resolved-release-set/v1",
   "profile": {
     "id": "echelon-current",
-    "version": "1.46.0",
-    "sha256": "f652fbc9724b30dd086f1ef0c712654a2c709a1841494dd5e3b51c502107f843"
+    "version": "1.47.0",
+    "sha256": "ac44777471badfdd394f1c53f3f6c70da036016fa525d05cb7c0019df4055cfe"
   },
   "platform": "win-x64",
   "resolver": {
@@ -11,7 +11,7 @@
     "version": "0.1.0"
   },
   "catalogSnapshot": {
-    "sha256": "33dcad9b80b8591427dbfa64b4b354d6f2629ec61c4aaed4394d39f08fcb8059"
+    "sha256": "5d5e74f80f9648f94f2b6b63320a3461feaad23b45053bf5be684b7e64317dfe"
   },
   "components": [
     {
@@ -370,35 +370,35 @@
       "systemId": "forma",
       "role": "project-binding",
       "required": true,
-      "version": "1.3.1",
+      "version": "2.2.1",
       "repository": "kemiller2002/forma",
-      "tag": "v1.3.1",
-      "commit": "598702c9821e8b142670368ef5949ccf8901e256",
+      "tag": "v2.2.1",
+      "commit": "20c8282046200254ed2323f23cac3a1f9bf9cb7d",
       "releaseStage": "stable",
       "lifecycleState": "active",
       "distributionClass": "web-package",
       "executable": null,
       "releaseManifest": {
         "schema": "echelon.release/v2",
-        "sha256": "11553a381968e08f3743ae87b95f62fe1eae712bfa42fe8431f2d760bd37fa83"
+        "sha256": "ea8435b460dffc44e8e5442af5ec80e0ea9f496025bcb9ace0f5a981e9a686fe"
       },
       "distribution": {
         "mechanism": "github-release",
         "package": "@echelon-foundry/design-system",
-        "url": "https://github.com/kemiller2002/forma/releases/tag/v1.3.1"
+        "url": "https://github.com/kemiller2002/forma/releases/tag/v2.2.1"
       },
       "artifacts": [
         {
-          "name": "echelon-foundry-design-system-1.3.1.tgz",
+          "name": "echelon-foundry-design-system-2.2.1.tgz",
           "purpose": "package",
           "platform": null,
-          "sha256": "18ca14fbb08d9fe09c233adbf2e712ecf05ea11a6a06418cd6ea37fb4ea27c04"
+          "sha256": "79d7a63b2ecb3667a71168a9c31ff885863532200b27009a178f1f0244e6ac51"
         },
         {
           "name": "forma-marketing.sha256",
           "purpose": "checksums",
           "platform": null,
-          "sha256": "ae5f021e2cee921875fffaf6560a07992d5c1f06d9a3fddb1c0bad2ca77d81b2"
+          "sha256": "7b55f4f53bda0726864bb7c14538135377f8dbc0706477e024e890b0904e2cee"
         }
       ]
     },

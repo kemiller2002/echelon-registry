@@ -1,0 +1,53 @@
+{
+  "schema": "echelon.release/v2",
+  "systemId": "forma",
+  "version": "2.2.1",
+  "repository": "kemiller2002/forma",
+  "tag": "v2.2.1",
+  "commit": "20c8282046200254ed2323f23cac3a1f9bf9cb7d",
+  "releaseStage": "stable",
+  "lifecycleState": "active",
+  "distributionClass": "web-package",
+  "executable": null,
+  "compatibilityAliases": [],
+  "provides": [],
+  "distributions": [
+    {
+      "mechanism": "github-release",
+      "package": "@echelon-foundry/design-system",
+      "url": "https://github.com/kemiller2002/forma/releases/tag/v2.2.1"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "echelon-foundry-design-system-2.2.1.tgz",
+      "purpose": "package",
+      "platform": null,
+      "sha256": "79d7a63b2ecb3667a71168a9c31ff885863532200b27009a178f1f0244e6ac51"
+    },
+    {
+      "name": "forma-all.css",
+      "purpose": "bundle",
+      "platform": null,
+      "sha256": "39a75510a86ac891e752953ed2d11a79c162819c6b6f3ab1eab4cd84f09c87bf"
+    },
+    {
+      "name": "forma-marketing.css",
+      "purpose": "bundle",
+      "platform": null,
+      "sha256": "f214c3b62ac50c14270fde2791361e2231db4a230e5f13054df1235759ddc5ec"
+    },
+    {
+      "name": "forma-marketing.manifest.json",
+      "purpose": "bundle",
+      "platform": null,
+      "sha256": "95393269e2d3d93876cec487194683aeba24a319a6fe12da0dddd5c228ae8377"
+    },
+    {
+      "name": "forma-marketing.sha256",
+      "purpose": "checksums",
+      "platform": null,
+      "sha256": "7b55f4f53bda0726864bb7c14538135377f8dbc0706477e024e890b0904e2cee"
+    }
+  ]
+}
