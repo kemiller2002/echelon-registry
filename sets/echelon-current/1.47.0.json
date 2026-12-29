@@ -286,5 +286,27 @@
       "state": "enabled"
     }
   ],
-  "status": "proposed"
+  "status": "approved",
+  "approval": {
+    "by": "kemiller2002",
+    "at": "2026-12-29T16:17:25Z",
+    "statement": [
+      "merge 162 once checks pass, and approve set 1.47.0"
+    ],
+    "decision": "Owner instruction in this session on 2026-12-29, answering the session's request: \"Do you approve registry set 1.47.0, and should I merge registry PR 142 once its checks pass?\". The owner answered \"merge 162 once checks pass, and approve set 1.47.0\". The set moves exactly one selection from 1.46.0: Forma 1.3.1 -> 2.2.1. Before the answer the session stated that the set offers Forma 2.2.1 to every project that follows the registry and that one application had been tested on it.",
+    "recordedBy": "anthropic/claude-code, on the owner's explicit instruction (\"merge 162 once checks pass, and approve set 1.47.0\", 2026-12-29); recorded after REG-RU-007 passed in CI against released Conditor 0.10.37 on this exact set and Conditor qualified it (conditor#162); no VER-003 exception applies",
+    "recordedAt": "2026-12-29T16:28:01Z",
+    "evidence": [
+      {
+        "kind": "reg-ru-007",
+        "url": "https://github.com/kemiller2002/echelon-registry/actions/runs/52563229832/job/162635670862",
+        "description": "REG-RU-007 against the latest released Conditor, v0.10.37, on this exact set (head c0d1b26); distribution conformance on all five platforms (echelon-registry#142)"
+      },
+      {
+        "kind": "conditor-qualification",
+        "url": "https://github.com/kemiller2002/conditor/pull/162",
+        "description": "Conditor qualification of Forma 2.2.1 and the echelon-current 1.47.0 set (WebScaffoldTests.runKickoffSet1470 over the vendored linux-x64 set, sha256 be390ace...) and a CI job, forma-2-qualification, that upgrades a 1.46.0 repository from the real release bytes. CI 44/44 green on head d308299, merged as c3a7b57 and released as v0.10.37 (release run 52562091851)"
+      }
+    ]
+  }
 }
