@@ -4564,7 +4564,27 @@
       "updatedAt": "2026-12-29T15:13:04Z",
       "telemetryExecutionIds": [
         "EXE-20261229T151305434Z-6cf95dcc"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "31f555519875fb234fd7f576",
+        "recordedAt": "2026-12-29T15:14:17Z",
+        "executionId": "EXE-20261229T151305434Z-6cf95dcc",
+        "repository": "echelon-registry",
+        "branch": "claude/lucid-mayer-mbj2nr",
+        "commit": "bae10239f85472e673342c9b20dcd85a637d6be0",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/echelon-registry"
+        },
+        "remoteBranch": "claude/lucid-mayer-mbj2nr",
+        "remoteCommit": "bae10239f85472e673342c9b20dcd85a637d6be0",
+        "summary": "Forma 2.2.1 registered and 1.47.0 proposed",
+        "nextAction": "Release a Conditor that qualifies Forma 2.2.1, then record the owner's approval",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      }
     }
   ]
 }
